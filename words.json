@@ -11854,5 +11854,9013 @@
     "pl": "die Wettervorhersagen",
     "category": "nature",
     "ur": "موسم کی پیش گوئی"
+  },
+  {
+    "de": "das Gerät",
+    "en": "device",
+    "pos": "noun",
+    "pl": "die Geräte",
+    "category": "technology",
+    "ur": "آلہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Alltag",
+    "en": "everyday life",
+    "pos": "noun",
+    "pl": "die Alltage",
+    "category": "daily",
+    "ur": "روزمرہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Möglichkeit",
+    "en": "possibility",
+    "pos": "noun",
+    "pl": "die Möglichkeiten",
+    "category": "abstract",
+    "ur": "امکان",
+    "source": "generated"
+  },
+  {
+    "de": "der Werkzeugkasten",
+    "en": "toolbox",
+    "pos": "noun",
+    "pl": "die Werkzeugkästen",
+    "category": "objects",
+    "ur": "ٹول باکس",
+    "source": "generated"
+  },
+  {
+    "de": "die Konditorei",
+    "en": "cake shop",
+    "pos": "noun",
+    "pl": "die Konditoreien",
+    "category": "places",
+    "ur": "مٹھائی کی دکان",
+    "source": "generated"
+  },
+  {
+    "de": "das Fahrzeug",
+    "en": "vehicle",
+    "pos": "noun",
+    "pl": "die Fahrzeuge",
+    "category": "transport",
+    "ur": "گاڑی",
+    "source": "generated"
+  },
+  {
+    "de": "die Epoche",
+    "en": "epoch",
+    "pos": "noun",
+    "pl": "die Epochen",
+    "category": "time",
+    "ur": "دور",
+    "source": "generated"
+  },
+  {
+    "de": "das Klima",
+    "en": "climate",
+    "pos": "noun",
+    "pl": "die Klimata",
+    "category": "nature",
+    "ur": "آب و ہوا",
+    "source": "generated"
+  },
+  {
+    "de": "das Schach",
+    "en": "chess",
+    "pos": "noun",
+    "pl": null,
+    "category": "leisure",
+    "ur": "شطرنج",
+    "source": "generated"
+  },
+  {
+    "de": "der",
+    "en": "the (m)",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "یہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Bäckerin",
+    "en": "female baker",
+    "pos": "noun",
+    "pl": "die Bäckerinnen",
+    "category": "people",
+    "ur": "خاتون بیکر",
+    "source": "generated"
+  },
+  {
+    "de": "der Sessel",
+    "en": "armchair",
+    "pos": "noun",
+    "pl": "die Sessel",
+    "category": "home",
+    "ur": "آرام کرسی",
+    "source": "generated"
+  },
+  {
+    "de": "der Kugelschreiber",
+    "en": "pen",
+    "pos": "noun",
+    "pl": "die Kugelschreiber",
+    "category": "school",
+    "ur": "قلم",
+    "source": "generated"
+  },
+  {
+    "de": "die Viertelstunde",
+    "en": "quarter hour",
+    "pos": "noun",
+    "pl": "die Viertelstunden",
+    "category": "time",
+    "ur": "چوتھائی گھنٹہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Ausstellung",
+    "en": "exhibition",
+    "pos": "noun",
+    "pl": "die Ausstellungen",
+    "category": "leisure",
+    "ur": "نمائش",
+    "source": "generated"
+  },
+  {
+    "de": "die Gewohnheit",
+    "en": "habit",
+    "pos": "noun",
+    "pl": "die Gewohnheiten",
+    "category": "daily",
+    "ur": "عادت",
+    "source": "generated"
+  },
+  {
+    "de": "die Wirklichkeit",
+    "en": "reality",
+    "pos": "noun",
+    "pl": "die Wirklichkeiten",
+    "category": "abstract",
+    "ur": "حقیقت",
+    "source": "generated"
+  },
+  {
+    "de": "die Grapefruit",
+    "en": "grapefruit",
+    "pos": "noun",
+    "pl": "die Grapefruits",
+    "category": "food",
+    "ur": "گریپ فروٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Tablette",
+    "en": "tablet",
+    "pos": "noun",
+    "pl": "die Tabletten",
+    "category": "health",
+    "ur": "گولی",
+    "source": "generated"
+  },
+  {
+    "de": "der Arbeitsspeicher",
+    "en": "RAM",
+    "pos": "noun",
+    "pl": "die Arbeitsspeicher",
+    "category": "technology",
+    "ur": "ریم",
+    "source": "generated"
+  },
+  {
+    "de": "der Schraubenschlüssel",
+    "en": "spanner",
+    "pos": "noun",
+    "pl": "die Schraubenschlüssel",
+    "category": "objects",
+    "ur": "رنچ",
+    "source": "generated"
+  },
+  {
+    "de": "die Eisdiele",
+    "en": "ice-cream parlour",
+    "pos": "noun",
+    "pl": "die Eisdielen",
+    "category": "places",
+    "ur": "آئس کریم کی دکان",
+    "source": "generated"
+  },
+  {
+    "de": "der Reisebus",
+    "en": "coach",
+    "pos": "noun",
+    "pl": "die Reisebusse",
+    "category": "transport",
+    "ur": "کوچ",
+    "source": "generated"
+  },
+  {
+    "de": "das Jahrtausend",
+    "en": "millennium",
+    "pos": "noun",
+    "pl": "die Jahrtausende",
+    "category": "time",
+    "ur": "ہزار سال",
+    "source": "generated"
+  },
+  {
+    "de": "der Klimawandel",
+    "en": "climate change",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "موسمیاتی تبدیلی",
+    "source": "generated"
+  },
+  {
+    "de": "das Kartenspiel",
+    "en": "card game",
+    "pos": "noun",
+    "pl": "die Kartenspiele",
+    "category": "leisure",
+    "ur": "تاش کا کھیل",
+    "source": "generated"
+  },
+  {
+    "de": "aufhören",
+    "en": "to stop",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "روکنا",
+    "source": "generated"
+  },
+  {
+    "de": "die",
+    "en": "the (f)",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "یہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Meeting",
+    "en": "meeting",
+    "pos": "noun",
+    "pl": "die Meetings",
+    "category": "work",
+    "ur": "میٹنگ",
+    "source": "generated"
+  },
+  {
+    "de": "die Schraube",
+    "en": "screw",
+    "pos": "noun",
+    "pl": "die Schrauben",
+    "category": "objects",
+    "ur": "پیچ",
+    "source": "generated"
+  },
+  {
+    "de": "das Kaufhaus",
+    "en": "department store",
+    "pos": "noun",
+    "pl": "die Kaufhäuser",
+    "category": "places",
+    "ur": "ڈپارٹمنٹ اسٹور",
+    "source": "generated"
+  },
+  {
+    "de": "das Fest",
+    "en": "festival",
+    "pos": "noun",
+    "pl": "die Feste",
+    "category": "leisure",
+    "ur": "تہوار",
+    "source": "generated"
+  },
+  {
+    "de": "das Verhalten",
+    "en": "behaviour",
+    "pos": "noun",
+    "pl": "die Verhalten",
+    "category": "daily",
+    "ur": "رویہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Gesellschaft",
+    "en": "society",
+    "pos": "noun",
+    "pl": "die Gesellschaften",
+    "category": "abstract",
+    "ur": "معاشرہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Brombeere",
+    "en": "blackberry",
+    "pos": "noun",
+    "pl": "die Brombeeren",
+    "category": "food",
+    "ur": "بلیک بیری",
+    "source": "generated"
+  },
+  {
+    "de": "das Fohlen",
+    "en": "foal",
+    "pos": "noun",
+    "pl": "die Fohlen",
+    "category": "animals",
+    "ur": "گھوڑے کا بچہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Kapsel",
+    "en": "capsule",
+    "pos": "noun",
+    "pl": "die Kapseln",
+    "category": "health",
+    "ur": "کیپسول",
+    "source": "generated"
+  },
+  {
+    "de": "die Unterhose",
+    "en": "underpants",
+    "pos": "noun",
+    "pl": "die Unterhosen",
+    "category": "clothes",
+    "ur": "انڈر ویئر",
+    "source": "generated"
+  },
+  {
+    "de": "der Tierarzt",
+    "en": "veterinarian",
+    "pos": "noun",
+    "pl": "die Tierärzte",
+    "category": "work",
+    "ur": "جانوروں کا ڈاکٹر",
+    "source": "generated"
+  },
+  {
+    "de": "der Inbusschlüssel",
+    "en": "Allen key",
+    "pos": "noun",
+    "pl": "die Inbusschlüssel",
+    "category": "objects",
+    "ur": "ہیکس کی",
+    "source": "generated"
+  },
+  {
+    "de": "das Café",
+    "en": "café",
+    "pos": "noun",
+    "pl": "die Cafés",
+    "category": "places",
+    "ur": "کیفے",
+    "source": "generated"
+  },
+  {
+    "de": "das Semester",
+    "en": "semester",
+    "pos": "noun",
+    "pl": "die Semester",
+    "category": "time",
+    "ur": "سمسٹر",
+    "source": "generated"
+  },
+  {
+    "de": "die Erderwärmung",
+    "en": "global warming",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "گلوبل وارمنگ",
+    "source": "generated"
+  },
+  {
+    "de": "das",
+    "en": "the (n)",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "یہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Köchin",
+    "en": "female cook",
+    "pos": "noun",
+    "pl": "die Köchinnen",
+    "category": "people",
+    "ur": "خاتون باورچی",
+    "source": "generated"
+  },
+  {
+    "de": "der Vertrag",
+    "en": "contract",
+    "pos": "noun",
+    "pl": "die Verträge",
+    "category": "work",
+    "ur": "معاہدہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Schraubendreher",
+    "en": "screwdriver",
+    "pos": "noun",
+    "pl": "die Schraubendreher",
+    "category": "objects",
+    "ur": "پیچ کسنے والا",
+    "source": "generated"
+  },
+  {
+    "de": "der Lieferwagen",
+    "en": "delivery van",
+    "pos": "noun",
+    "pl": "die Lieferwagen",
+    "category": "transport",
+    "ur": "وین",
+    "source": "generated"
+  },
+  {
+    "de": "die Ordnung",
+    "en": "order",
+    "pos": "noun",
+    "pl": "die Ordnungen",
+    "category": "daily",
+    "ur": "ترتیب",
+    "source": "generated"
+  },
+  {
+    "de": "die Kultur",
+    "en": "culture",
+    "pos": "noun",
+    "pl": "die Kulturen",
+    "category": "abstract",
+    "ur": "ثقافت",
+    "source": "generated"
+  },
+  {
+    "de": "das Küken",
+    "en": "chick",
+    "pos": "noun",
+    "pl": "die Küken",
+    "category": "animals",
+    "ur": "چوزہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Nasenloch",
+    "en": "nostril",
+    "pos": "noun",
+    "pl": "die Nasenlöcher",
+    "category": "body",
+    "ur": "نتھنا",
+    "source": "generated"
+  },
+  {
+    "de": "die Salbe",
+    "en": "ointment",
+    "pos": "noun",
+    "pl": "die Salben",
+    "category": "health",
+    "ur": "مرہم",
+    "source": "generated"
+  },
+  {
+    "de": "das Kinderzimmer",
+    "en": "children's room",
+    "pos": "noun",
+    "pl": "die Kinderzimmer",
+    "category": "home",
+    "ur": "بچوں کا کمرہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Unterhemd",
+    "en": "vest",
+    "pos": "noun",
+    "pl": "die Unterhemden",
+    "category": "clothes",
+    "ur": "بنڈی",
+    "source": "generated"
+  },
+  {
+    "de": "die Grafikkarte",
+    "en": "graphics card",
+    "pos": "noun",
+    "pl": "die Grafikkarten",
+    "category": "technology",
+    "ur": "گرافکس کارڈ",
+    "source": "generated"
+  },
+  {
+    "de": "die Wasserwaage",
+    "en": "spirit level",
+    "pos": "noun",
+    "pl": "die Wasserwaagen",
+    "category": "objects",
+    "ur": "سپirit لیول",
+    "source": "generated"
+  },
+  {
+    "de": "die Kneipe",
+    "en": "pub",
+    "pos": "noun",
+    "pl": "die Kneipen",
+    "category": "places",
+    "ur": "بار",
+    "source": "generated"
+  },
+  {
+    "de": "das Quartal",
+    "en": "quarter",
+    "pos": "noun",
+    "pl": "die Quartale",
+    "category": "time",
+    "ur": "سہ ماہی",
+    "source": "generated"
+  },
+  {
+    "de": "der Treibhauseffekt",
+    "en": "greenhouse effect",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "گرین ہاؤس اثر",
+    "source": "generated"
+  },
+  {
+    "de": "das Puzzle",
+    "en": "jigsaw",
+    "pos": "noun",
+    "pl": "die Puzzles",
+    "category": "leisure",
+    "ur": "پزل",
+    "source": "generated"
+  },
+  {
+    "de": "ausgehen",
+    "en": "to go out",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "باہر جانا",
+    "note": "du gehst aus; er geht aus",
+    "source": "generated"
+  },
+  {
+    "de": "ein",
+    "en": "a (m/n)",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "ایک",
+    "source": "generated"
+  },
+  {
+    "de": "die Kommode",
+    "en": "chest of drawers",
+    "pos": "noun",
+    "pl": "die Kommoden",
+    "category": "home",
+    "ur": "دراز",
+    "source": "generated"
+  },
+  {
+    "de": "die Rechnung",
+    "en": "invoice/bill",
+    "pos": "noun",
+    "pl": "die Rechnungen",
+    "category": "work",
+    "ur": "بل",
+    "source": "generated"
+  },
+  {
+    "de": "der Krankenwagen",
+    "en": "ambulance",
+    "pos": "noun",
+    "pl": "die Krankenwagen",
+    "category": "transport",
+    "ur": "ایمبولینس",
+    "source": "generated"
+  },
+  {
+    "de": "der Mittag",
+    "en": "noon",
+    "pos": "noun",
+    "pl": "die Mittage",
+    "category": "time",
+    "ur": "دوپہر",
+    "source": "generated"
+  },
+  {
+    "de": "die Ruhe",
+    "en": "quiet",
+    "pos": "noun",
+    "pl": null,
+    "category": "daily",
+    "ur": "سکون",
+    "source": "generated"
+  },
+  {
+    "de": "der Backenzahn",
+    "en": "molar",
+    "pos": "noun",
+    "pl": "die Backenzähne",
+    "category": "body",
+    "ur": "داڑھ",
+    "source": "generated"
+  },
+  {
+    "de": "der Verband",
+    "en": "bandage",
+    "pos": "noun",
+    "pl": "die Verbände",
+    "category": "health",
+    "ur": "پٹی",
+    "source": "generated"
+  },
+  {
+    "de": "das Badezimmer",
+    "en": "bathroom",
+    "pos": "noun",
+    "pl": "die Badezimmer",
+    "category": "home",
+    "ur": "غسل خانہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Institut",
+    "en": "institute",
+    "pos": "noun",
+    "pl": "die Institute",
+    "category": "school",
+    "ur": "انسٹیٹیوٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Erzieher",
+    "en": "educator",
+    "pos": "noun",
+    "pl": "die Erzieher",
+    "category": "work",
+    "ur": "ٹیچر",
+    "source": "generated"
+  },
+  {
+    "de": "das Mainboard",
+    "en": "motherboard",
+    "pos": "noun",
+    "pl": "die Mainboards",
+    "category": "technology",
+    "ur": "مدر بورڈ",
+    "source": "generated"
+  },
+  {
+    "de": "das Maßband",
+    "en": "tape measure",
+    "pos": "noun",
+    "pl": "die Maßbänder",
+    "category": "objects",
+    "ur": "ٹیپ",
+    "source": "generated"
+  },
+  {
+    "de": "das Bistro",
+    "en": "bistro",
+    "pos": "noun",
+    "pl": "die Bistros",
+    "category": "places",
+    "ur": "بسٹرو",
+    "source": "generated"
+  },
+  {
+    "de": "die S-Bahn",
+    "en": "suburban train",
+    "pos": "noun",
+    "pl": "die S-Bahnen",
+    "category": "transport",
+    "ur": "ایس ٹرین",
+    "source": "generated"
+  },
+  {
+    "de": "die Umweltverschmutzung",
+    "en": "pollution",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "آلودگی",
+    "source": "generated"
+  },
+  {
+    "de": "die Wanderkarte",
+    "en": "hiking map",
+    "pos": "noun",
+    "pl": "die Wanderkarten",
+    "category": "leisure",
+    "ur": "ہائیکنگ نقشہ",
+    "source": "generated"
+  },
+  {
+    "de": "eine",
+    "en": "a (f)",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "ایک",
+    "source": "generated"
+  },
+  {
+    "de": "der Daumen",
+    "en": "thumb",
+    "pos": "noun",
+    "pl": "die Daumen",
+    "category": "body",
+    "ur": "انگوٹھا",
+    "source": "generated"
+  },
+  {
+    "de": "der Bericht",
+    "en": "report",
+    "pos": "noun",
+    "pl": "die Berichte",
+    "category": "work",
+    "ur": "رپورٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Puppe",
+    "en": "doll",
+    "pos": "noun",
+    "pl": "die Puppen",
+    "category": "leisure",
+    "ur": "گڑیا",
+    "source": "generated"
+  },
+  {
+    "de": "der Einkauf",
+    "en": "purchase",
+    "pos": "noun",
+    "pl": "die Einkäufe",
+    "category": "shopping",
+    "ur": "خریداری",
+    "source": "generated"
+  },
+  {
+    "de": "der Lärm",
+    "en": "noise",
+    "pos": "noun",
+    "pl": null,
+    "category": "daily",
+    "ur": "شور",
+    "source": "generated"
+  },
+  {
+    "de": "die Politik",
+    "en": "politics",
+    "pos": "noun",
+    "pl": "die Politiken",
+    "category": "abstract",
+    "ur": "سیاست",
+    "source": "generated"
+  },
+  {
+    "de": "die Johannisbeere",
+    "en": "currant",
+    "pos": "noun",
+    "pl": "die Johannisbeeren",
+    "category": "food",
+    "ur": "کرنٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Eckzahn",
+    "en": "canine tooth",
+    "pos": "noun",
+    "pl": "die Eckzähne",
+    "category": "body",
+    "ur": "نیش",
+    "source": "generated"
+  },
+  {
+    "de": "das Pflaster",
+    "en": "plaster",
+    "pos": "noun",
+    "pl": "die Pflaster",
+    "category": "health",
+    "ur": "چپکنے والی پٹی",
+    "source": "generated"
+  },
+  {
+    "de": "das Esszimmer",
+    "en": "dining room",
+    "pos": "noun",
+    "pl": "die Esszimmer",
+    "category": "home",
+    "ur": "کھانے کا کمرہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Hausschuh",
+    "en": "slipper",
+    "pos": "noun",
+    "pl": "die Hausschuhe",
+    "category": "clothes",
+    "ur": "گھر کا جوتا",
+    "source": "generated"
+  },
+  {
+    "de": "das Seminar",
+    "en": "seminar",
+    "pos": "noun",
+    "pl": "die Seminare",
+    "category": "school",
+    "ur": "سیمینار",
+    "source": "generated"
+  },
+  {
+    "de": "der Sozialarbeiter",
+    "en": "social worker",
+    "pos": "noun",
+    "pl": "die Sozialarbeiter",
+    "category": "work",
+    "ur": "سوشل ورکر",
+    "source": "generated"
+  },
+  {
+    "de": "das Netzteil",
+    "en": "power supply",
+    "pos": "noun",
+    "pl": "die Netzteile",
+    "category": "technology",
+    "ur": "پاور سپلائی",
+    "source": "generated"
+  },
+  {
+    "de": "der Zollstock",
+    "en": "folding rule",
+    "pos": "noun",
+    "pl": "die Zollstöcke",
+    "category": "objects",
+    "ur": "فولڈنگ رولر",
+    "source": "generated"
+  },
+  {
+    "de": "die Mensa",
+    "en": "canteen",
+    "pos": "noun",
+    "pl": "die Mensen",
+    "category": "places",
+    "ur": "یونیورسٹی کینٹین",
+    "source": "generated"
+  },
+  {
+    "de": "die Lokomotive",
+    "en": "locomotive",
+    "pos": "noun",
+    "pl": "die Lokomotiven",
+    "category": "transport",
+    "ur": "لوکوموٹیو",
+    "source": "generated"
+  },
+  {
+    "de": "der Werktag",
+    "en": "working day",
+    "pos": "noun",
+    "pl": "die Werktage",
+    "category": "time",
+    "ur": "کام کا دن",
+    "source": "generated"
+  },
+  {
+    "de": "der Müll",
+    "en": "rubbish",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "کوڑا",
+    "source": "generated"
+  },
+  {
+    "de": "kein",
+    "en": "no/not a (m/n)",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کوئی نہیں",
+    "source": "generated"
+  },
+  {
+    "de": "die Möwe",
+    "en": "seagull",
+    "pos": "noun",
+    "pl": "die Möwen",
+    "category": "animals",
+    "ur": "سمندری پرندہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Wirtschaft",
+    "en": "economy",
+    "pos": "noun",
+    "pl": "die Wirtschaften",
+    "category": "abstract",
+    "ur": "معیشت",
+    "source": "generated"
+  },
+  {
+    "de": "das Zahnfleisch",
+    "en": "gum",
+    "pos": "noun",
+    "pl": null,
+    "category": "body",
+    "ur": "مسوڑھا",
+    "source": "generated"
+  },
+  {
+    "de": "die Spritze",
+    "en": "injection",
+    "pos": "noun",
+    "pl": "die Spritzen",
+    "category": "health",
+    "ur": "انجکشن",
+    "source": "generated"
+  },
+  {
+    "de": "das Arbeitszimmer",
+    "en": "study",
+    "pos": "noun",
+    "pl": "die Arbeitszimmer",
+    "category": "home",
+    "ur": "مطالعے کا کمرہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Vorlesung",
+    "en": "lecture",
+    "pos": "noun",
+    "pl": "die Vorlesungen",
+    "category": "school",
+    "ur": "لیکچر",
+    "source": "generated"
+  },
+  {
+    "de": "das Gehäuse",
+    "en": "case",
+    "pos": "noun",
+    "pl": "die Gehäuse",
+    "category": "technology",
+    "ur": "کیس",
+    "source": "generated"
+  },
+  {
+    "de": "die Kantine",
+    "en": "canteen",
+    "pos": "noun",
+    "pl": "die Kantinen",
+    "category": "places",
+    "ur": "کینٹین",
+    "source": "generated"
+  },
+  {
+    "de": "der Waggon",
+    "en": "carriage",
+    "pos": "noun",
+    "pl": "die Waggons",
+    "category": "transport",
+    "ur": "ڈبہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Ruhetag",
+    "en": "rest day",
+    "pos": "noun",
+    "pl": "die Ruhetage",
+    "category": "time",
+    "ur": "آرام کا دن",
+    "source": "generated"
+  },
+  {
+    "de": "der Abfall",
+    "en": "waste",
+    "pos": "noun",
+    "pl": "die Abfälle",
+    "category": "nature",
+    "ur": "فضلہ",
+    "source": "generated"
+  },
+  {
+    "de": "früher",
+    "en": "earlier",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "پہلے",
+    "source": "generated"
+  },
+  {
+    "de": "keine",
+    "en": "no/not a (f)",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کوئی نہیں",
+    "source": "generated"
+  },
+  {
+    "de": "die Verkäuferin",
+    "en": "female shop assistant",
+    "pos": "noun",
+    "pl": "die Verkäuferinnen",
+    "category": "people",
+    "ur": "خاتون دکاندار",
+    "source": "generated"
+  },
+  {
+    "de": "die Brust",
+    "en": "chest",
+    "pos": "noun",
+    "pl": "die Brüste",
+    "category": "body",
+    "ur": "سینہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Wissenschaft",
+    "en": "science",
+    "pos": "noun",
+    "pl": "die Wissenschaften",
+    "category": "abstract",
+    "ur": "سائنس",
+    "source": "generated"
+  },
+  {
+    "de": "der Bulle",
+    "en": "bull",
+    "pos": "noun",
+    "pl": "die Bullen",
+    "category": "animals",
+    "ur": "بیل",
+    "source": "generated"
+  },
+  {
+    "de": "der Flur",
+    "en": "hallway",
+    "pos": "noun",
+    "pl": "die Flure",
+    "category": "home",
+    "ur": "دالان",
+    "source": "generated"
+  },
+  {
+    "de": "der Dozent",
+    "en": "lecturer",
+    "pos": "noun",
+    "pl": "die Dozenten",
+    "category": "school",
+    "ur": "لیکچرر",
+    "source": "generated"
+  },
+  {
+    "de": "der Staatsanwalt",
+    "en": "prosecutor",
+    "pos": "noun",
+    "pl": "die Staatsanwälte",
+    "category": "work",
+    "ur": "پراسیکیوٹر",
+    "source": "generated"
+  },
+  {
+    "de": "der Lüfter",
+    "en": "fan",
+    "pos": "noun",
+    "pl": "die Lüfter",
+    "category": "technology",
+    "ur": "فین",
+    "source": "generated"
+  },
+  {
+    "de": "die Bohrmaschine",
+    "en": "drill",
+    "pos": "noun",
+    "pl": "die Bohrmaschinen",
+    "category": "objects",
+    "ur": "ڈرل مشین",
+    "source": "generated"
+  },
+  {
+    "de": "das Abteil",
+    "en": "compartment",
+    "pos": "noun",
+    "pl": "die Abteile",
+    "category": "transport",
+    "ur": "کیبن",
+    "source": "generated"
+  },
+  {
+    "de": "das Recycling",
+    "en": "recycling",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "ری سائیکلنگ",
+    "source": "generated"
+  },
+  {
+    "de": "der Schlafsack",
+    "en": "sleeping bag",
+    "pos": "noun",
+    "pl": "die Schlafsäcke",
+    "category": "leisure",
+    "ur": "سلیپنگ بیگ",
+    "source": "generated"
+  },
+  {
+    "de": "mein",
+    "en": "my",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "میرا",
+    "source": "generated"
+  },
+  {
+    "de": "das Lehrbuch",
+    "en": "textbook",
+    "pos": "noun",
+    "pl": "die Lehrbücher",
+    "category": "school",
+    "ur": "درسی کتاب",
+    "source": "generated"
+  },
+  {
+    "de": "das Dokument",
+    "en": "document",
+    "pos": "noun",
+    "pl": "die Dokumente",
+    "category": "work",
+    "ur": "دستاویز",
+    "source": "generated"
+  },
+  {
+    "de": "die Leiter",
+    "en": "ladder",
+    "pos": "noun",
+    "pl": "die Leitern",
+    "category": "objects",
+    "ur": "سیڑھی",
+    "source": "generated"
+  },
+  {
+    "de": "der Verkauf",
+    "en": "sale",
+    "pos": "noun",
+    "pl": "die Verkäufe",
+    "category": "shopping",
+    "ur": "فروخت",
+    "source": "generated"
+  },
+  {
+    "de": "die Sau",
+    "en": "sow",
+    "pos": "noun",
+    "pl": "die Säue",
+    "category": "animals",
+    "ur": "سورنی",
+    "source": "generated"
+  },
+  {
+    "de": "der Kehlkopf",
+    "en": "larynx",
+    "pos": "noun",
+    "pl": "die Kehlköpfe",
+    "category": "body",
+    "ur": "حنوطہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Untersuchung",
+    "en": "examination",
+    "pos": "noun",
+    "pl": "die Untersuchungen",
+    "category": "health",
+    "ur": "معائنہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Abstellraum",
+    "en": "storage room",
+    "pos": "noun",
+    "pl": "die Abstellräume",
+    "category": "home",
+    "ur": "اسٹور روم",
+    "source": "generated"
+  },
+  {
+    "de": "der Professor",
+    "en": "professor",
+    "pos": "noun",
+    "pl": "die Professoren",
+    "category": "school",
+    "ur": "پروفیسر",
+    "source": "generated"
+  },
+  {
+    "de": "der Notar",
+    "en": "notary",
+    "pos": "noun",
+    "pl": "die Notare",
+    "category": "work",
+    "ur": "نوٹری",
+    "source": "generated"
+  },
+  {
+    "de": "die Schnittstelle",
+    "en": "interface",
+    "pos": "noun",
+    "pl": "die Schnittstellen",
+    "category": "technology",
+    "ur": "انٹرفیس",
+    "source": "generated"
+  },
+  {
+    "de": "der Meißel",
+    "en": "chisel",
+    "pos": "noun",
+    "pl": "die Meißel",
+    "category": "objects",
+    "ur": "چھینی",
+    "source": "generated"
+  },
+  {
+    "de": "der Sitzplatz",
+    "en": "seat",
+    "pos": "noun",
+    "pl": "die Sitzplätze",
+    "category": "transport",
+    "ur": "نشست",
+    "source": "generated"
+  },
+  {
+    "de": "der Jahrestag",
+    "en": "anniversary",
+    "pos": "noun",
+    "pl": "die Jahrestage",
+    "category": "time",
+    "ur": "سالانہ دن",
+    "source": "generated"
+  },
+  {
+    "de": "die Sonnenenergie",
+    "en": "solar energy",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "شمسی توانائی",
+    "source": "generated"
+  },
+  {
+    "de": "die Angel",
+    "en": "fishing rod",
+    "pos": "noun",
+    "pl": "die Angeln",
+    "category": "leisure",
+    "ur": "ماہی گیری کی چھڑی",
+    "source": "generated"
+  },
+  {
+    "de": "zurückkommen",
+    "en": "to come back",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "واپس آنا",
+    "note": "du kommst zurück; er kommt zurück",
+    "source": "generated"
+  },
+  {
+    "de": "dein",
+    "en": "your",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "تیرا",
+    "source": "generated"
+  },
+  {
+    "de": "die Schnur",
+    "en": "string",
+    "pos": "noun",
+    "pl": "die Schnüre",
+    "category": "objects",
+    "ur": "رسی",
+    "source": "generated"
+  },
+  {
+    "de": "der Ballon",
+    "en": "balloon",
+    "pos": "noun",
+    "pl": "die Ballons",
+    "category": "transport",
+    "ur": "غبارہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Team",
+    "en": "team",
+    "pos": "noun",
+    "pl": "die Teams",
+    "category": "leisure",
+    "ur": "ٹیم",
+    "source": "generated"
+  },
+  {
+    "de": "der Feierabend",
+    "en": "end of workday",
+    "pos": "noun",
+    "pl": "die Feierabende",
+    "category": "daily",
+    "ur": "چھٹی",
+    "source": "generated"
+  },
+  {
+    "de": "die Bildung",
+    "en": "education",
+    "pos": "noun",
+    "pl": "die Bildungen",
+    "category": "abstract",
+    "ur": "تعلیم",
+    "source": "generated"
+  },
+  {
+    "de": "die Papaya",
+    "en": "papaya",
+    "pos": "noun",
+    "pl": "die Papayas",
+    "category": "food",
+    "ur": "پپیتا",
+    "source": "generated"
+  },
+  {
+    "de": "der Widder",
+    "en": "ram",
+    "pos": "noun",
+    "pl": "die Widder",
+    "category": "animals",
+    "ur": "مینڈھا",
+    "source": "generated"
+  },
+  {
+    "de": "die Speiseröhre",
+    "en": "oesophagus",
+    "pos": "noun",
+    "pl": "die Speiseröhren",
+    "category": "body",
+    "ur": "خوراک کی نالی",
+    "source": "generated"
+  },
+  {
+    "de": "die Operation",
+    "en": "operation",
+    "pos": "noun",
+    "pl": "die Operationen",
+    "category": "health",
+    "ur": "آپریشن",
+    "source": "generated"
+  },
+  {
+    "de": "die Speisekammer",
+    "en": "pantry",
+    "pos": "noun",
+    "pl": "die Speisekammern",
+    "category": "home",
+    "ur": "پینٹری",
+    "source": "generated"
+  },
+  {
+    "de": "der Steuerberater",
+    "en": "tax adviser",
+    "pos": "noun",
+    "pl": "die Steuerberater",
+    "category": "work",
+    "ur": "ٹیکس ایڈوائزر",
+    "source": "generated"
+  },
+  {
+    "de": "der Anschluss",
+    "en": "port",
+    "pos": "noun",
+    "pl": "die Anschlüsse",
+    "category": "technology",
+    "ur": "پورٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Feile",
+    "en": "file",
+    "pos": "noun",
+    "pl": "die Feilen",
+    "category": "objects",
+    "ur": "ریتی",
+    "source": "generated"
+  },
+  {
+    "de": "der Hauptbahnhof",
+    "en": "main station",
+    "pos": "noun",
+    "pl": "die Hauptbahnhöfe",
+    "category": "places",
+    "ur": "مرکزی اسٹیشن",
+    "source": "generated"
+  },
+  {
+    "de": "der Stehplatz",
+    "en": "standing place",
+    "pos": "noun",
+    "pl": "die Stehplätze",
+    "category": "transport",
+    "ur": "کھڑے ہونے کی جگہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Deadline",
+    "en": "deadline",
+    "pos": "noun",
+    "pl": "die Deadlines",
+    "category": "time",
+    "ur": "آخری تاریخ",
+    "source": "generated"
+  },
+  {
+    "de": "die Windkraft",
+    "en": "wind power",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "ہوا کی طاقت",
+    "source": "generated"
+  },
+  {
+    "de": "arm",
+    "en": "poor",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "غریب",
+    "source": "generated"
+  },
+  {
+    "de": "zuhören",
+    "en": "to listen",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "غور سے سننا",
+    "source": "generated"
+  },
+  {
+    "de": "der Schwager",
+    "en": "brother-in-law",
+    "pos": "noun",
+    "pl": "die Schwäger",
+    "category": "family",
+    "ur": "سالا",
+    "source": "generated"
+  },
+  {
+    "de": "die Hüfte",
+    "en": "hip",
+    "pos": "noun",
+    "pl": "die Hüften",
+    "category": "body",
+    "ur": "کولہا",
+    "source": "generated"
+  },
+  {
+    "de": "der Test",
+    "en": "test",
+    "pos": "noun",
+    "pl": "die Tests",
+    "category": "school",
+    "ur": "ٹیسٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Rakete",
+    "en": "rocket",
+    "pos": "noun",
+    "pl": "die Raketen",
+    "category": "transport",
+    "ur": "راکٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Verein",
+    "en": "club",
+    "pos": "noun",
+    "pl": "die Vereine",
+    "category": "leisure",
+    "ur": "کلب",
+    "source": "generated"
+  },
+  {
+    "de": "das Glück",
+    "en": "luck/happiness",
+    "pos": "noun",
+    "pl": null,
+    "category": "daily",
+    "ur": "خوشی",
+    "source": "generated"
+  },
+  {
+    "de": "die Freiheit",
+    "en": "freedom",
+    "pos": "noun",
+    "pl": "die Freiheiten",
+    "category": "abstract",
+    "ur": "آزادی",
+    "source": "generated"
+  },
+  {
+    "de": "die Therapie",
+    "en": "therapy",
+    "pos": "noun",
+    "pl": "die Therapien",
+    "category": "health",
+    "ur": "علاج",
+    "source": "generated"
+  },
+  {
+    "de": "der Dachboden",
+    "en": "attic",
+    "pos": "noun",
+    "pl": "die Dachböden",
+    "category": "home",
+    "ur": "اٹاری",
+    "source": "generated"
+  },
+  {
+    "de": "der Buchhalter",
+    "en": "bookkeeper",
+    "pos": "noun",
+    "pl": "die Buchhalter",
+    "category": "work",
+    "ur": "اکاؤنٹنٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Router",
+    "en": "router",
+    "pos": "noun",
+    "pl": "die Router",
+    "category": "technology",
+    "ur": "روٹر",
+    "source": "generated"
+  },
+  {
+    "de": "der Hobel",
+    "en": "plane",
+    "pos": "noun",
+    "pl": "die Hobel",
+    "category": "objects",
+    "ur": "رندہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Bushaltestelle",
+    "en": "bus stop",
+    "pos": "noun",
+    "pl": "die Bushaltestellen",
+    "category": "places",
+    "ur": "بس اسٹاپ",
+    "source": "generated"
+  },
+  {
+    "de": "die Monatskarte",
+    "en": "monthly ticket",
+    "pos": "noun",
+    "pl": "die Monatskarten",
+    "category": "transport",
+    "ur": "ماہانہ پاس",
+    "source": "generated"
+  },
+  {
+    "de": "der Zeitraum",
+    "en": "period",
+    "pos": "noun",
+    "pl": "die Zeiträume",
+    "category": "time",
+    "ur": "مدت",
+    "source": "generated"
+  },
+  {
+    "de": "die Wasserkraft",
+    "en": "hydropower",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "پن بجلی",
+    "source": "generated"
+  },
+  {
+    "de": "das Kanu",
+    "en": "canoe",
+    "pos": "noun",
+    "pl": "die Kanus",
+    "category": "leisure",
+    "ur": "ڈونگی",
+    "source": "generated"
+  },
+  {
+    "de": "die Schwägerin",
+    "en": "sister-in-law",
+    "pos": "noun",
+    "pl": "die Schwägerinnen",
+    "category": "family",
+    "ur": "سالہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Weg",
+    "en": "way/path",
+    "pos": "noun",
+    "pl": "die Wege",
+    "category": "transport",
+    "ur": "راستہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Wettbewerb",
+    "en": "competition",
+    "pos": "noun",
+    "pl": "die Wettbewerbe",
+    "category": "leisure",
+    "ur": "مقابلہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Angst",
+    "en": "fear",
+    "pos": "noun",
+    "pl": "die Ängste",
+    "category": "daily",
+    "ur": "خوف",
+    "source": "generated"
+  },
+  {
+    "de": "die Gerechtigkeit",
+    "en": "justice",
+    "pos": "noun",
+    "pl": "die Gerechtigkeiten",
+    "category": "abstract",
+    "ur": "انصاف",
+    "source": "generated"
+  },
+  {
+    "de": "die Kiwi",
+    "en": "kiwi",
+    "pos": "noun",
+    "pl": "die Kiwis",
+    "category": "food",
+    "ur": "کیوی",
+    "source": "generated"
+  },
+  {
+    "de": "der Dickdarm",
+    "en": "large intestine",
+    "pos": "noun",
+    "pl": "die Dickdärme",
+    "category": "body",
+    "ur": "بڑی آنت",
+    "source": "generated"
+  },
+  {
+    "de": "die Impfung",
+    "en": "vaccination",
+    "pos": "noun",
+    "pl": "die Impfungen",
+    "category": "health",
+    "ur": "ٹیکہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Erdgeschoss",
+    "en": "ground floor",
+    "pos": "noun",
+    "pl": "die Erdgeschosse",
+    "category": "home",
+    "ur": "گراؤنڈ فلور",
+    "source": "generated"
+  },
+  {
+    "de": "das Stipendium",
+    "en": "scholarship",
+    "pos": "noun",
+    "pl": "die Stipendien",
+    "category": "school",
+    "ur": "وظیفہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Bankangestellte",
+    "en": "bank clerk",
+    "pos": "noun",
+    "pl": "die Bankangestellten",
+    "category": "work",
+    "ur": "بینک کلرک",
+    "source": "generated"
+  },
+  {
+    "de": "das Modem",
+    "en": "modem",
+    "pos": "noun",
+    "pl": "die Modems",
+    "category": "technology",
+    "ur": "موڈیم",
+    "source": "generated"
+  },
+  {
+    "de": "die Axt",
+    "en": "axe",
+    "pos": "noun",
+    "pl": "die Äxte",
+    "category": "objects",
+    "ur": "کلہاڑی",
+    "source": "generated"
+  },
+  {
+    "de": "das Terminal",
+    "en": "terminal",
+    "pos": "noun",
+    "pl": "die Terminals",
+    "category": "places",
+    "ur": "ٹرمینل",
+    "source": "generated"
+  },
+  {
+    "de": "der Fahrschein",
+    "en": "ticket",
+    "pos": "noun",
+    "pl": "die Fahrscheine",
+    "category": "transport",
+    "ur": "ٹکٹ",
+    "source": "generated"
+  },
+  {
+    "de": "das Erdgas",
+    "en": "natural gas",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "قدرتی گیس",
+    "source": "generated"
+  },
+  {
+    "de": "das Surfbrett",
+    "en": "surfboard",
+    "pos": "noun",
+    "pl": "die Surfbretter",
+    "category": "leisure",
+    "ur": "سرف بورڈ",
+    "source": "generated"
+  },
+  {
+    "de": "plötzlich",
+    "en": "suddenly",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "اچانک",
+    "source": "generated"
+  },
+  {
+    "de": "unser",
+    "en": "our",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "ہمارا",
+    "source": "generated"
+  },
+  {
+    "de": "der Haken",
+    "en": "hook",
+    "pos": "noun",
+    "pl": "die Haken",
+    "category": "objects",
+    "ur": "کانٹا",
+    "source": "generated"
+  },
+  {
+    "de": "die Temperatur",
+    "en": "temperature",
+    "pos": "noun",
+    "pl": "die Temperaturen",
+    "category": "nature",
+    "ur": "درجہ حرارت",
+    "source": "generated"
+  },
+  {
+    "de": "das Rennen",
+    "en": "race",
+    "pos": "noun",
+    "pl": "die Rennen",
+    "category": "leisure",
+    "ur": "دوڑ",
+    "source": "generated"
+  },
+  {
+    "de": "die Freude",
+    "en": "joy",
+    "pos": "noun",
+    "pl": "die Freuden",
+    "category": "daily",
+    "ur": "خوشی",
+    "source": "generated"
+  },
+  {
+    "de": "der Frieden",
+    "en": "peace",
+    "pos": "noun",
+    "pl": "die Frieden",
+    "category": "abstract",
+    "ur": "امن",
+    "source": "generated"
+  },
+  {
+    "de": "der Dünndarm",
+    "en": "small intestine",
+    "pos": "noun",
+    "pl": "die Dünndärme",
+    "category": "body",
+    "ur": "چھوٹی آنت",
+    "source": "generated"
+  },
+  {
+    "de": "das Symptom",
+    "en": "symptom",
+    "pos": "noun",
+    "pl": "die Symptome",
+    "category": "health",
+    "ur": "علامت",
+    "source": "generated"
+  },
+  {
+    "de": "der Stock",
+    "en": "floor/storey",
+    "pos": "noun",
+    "pl": "die Stockwerke",
+    "category": "home",
+    "ur": "منزل",
+    "source": "generated"
+  },
+  {
+    "de": "die Manschette",
+    "en": "cuff",
+    "pos": "noun",
+    "pl": "die Manschetten",
+    "category": "clothes",
+    "ur": "کف",
+    "source": "generated"
+  },
+  {
+    "de": "der Versicherungsmakler",
+    "en": "insurance broker",
+    "pos": "noun",
+    "pl": "die Versicherungsmakler",
+    "category": "work",
+    "ur": "انشورنس ایجنٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Hacke",
+    "en": "hoe",
+    "pos": "noun",
+    "pl": "die Hacken",
+    "category": "objects",
+    "ur": "کدال",
+    "source": "generated"
+  },
+  {
+    "de": "der Automat",
+    "en": "machine",
+    "pos": "noun",
+    "pl": "die Automaten",
+    "category": "transport",
+    "ur": "مشین",
+    "source": "generated"
+  },
+  {
+    "de": "das Erdöl",
+    "en": "petroleum",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "پٹرولیم",
+    "source": "generated"
+  },
+  {
+    "de": "die Skier",
+    "en": "skis",
+    "pos": "noun",
+    "pl": "die Skier",
+    "category": "leisure",
+    "ur": "سکی",
+    "source": "generated"
+  },
+  {
+    "de": "vorbereiten",
+    "en": "to prepare",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "تیاری کرنا",
+    "source": "generated"
+  },
+  {
+    "de": "euer",
+    "en": "your (pl)",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "تمہارا",
+    "source": "generated"
+  },
+  {
+    "de": "die Hochzeit",
+    "en": "wedding",
+    "pos": "noun",
+    "pl": "die Hochzeiten",
+    "category": "family",
+    "ur": "شادی",
+    "source": "generated"
+  },
+  {
+    "de": "der Grad",
+    "en": "degree",
+    "pos": "noun",
+    "pl": "die Grade",
+    "category": "nature",
+    "ur": "درجہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Liebe",
+    "en": "love",
+    "pos": "noun",
+    "pl": null,
+    "category": "daily",
+    "ur": "محبت",
+    "source": "generated"
+  },
+  {
+    "de": "der Krieg",
+    "en": "war",
+    "pos": "noun",
+    "pl": "die Kriege",
+    "category": "abstract",
+    "ur": "جنگ",
+    "source": "generated"
+  },
+  {
+    "de": "die Honigmelone",
+    "en": "honeydew melon",
+    "pos": "noun",
+    "pl": "die Honigmelonen",
+    "category": "food",
+    "ur": "خربوزہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Rind",
+    "en": "cattle",
+    "pos": "noun",
+    "pl": "die Rinder",
+    "category": "animals",
+    "ur": "مویشی",
+    "source": "generated"
+  },
+  {
+    "de": "die Blase",
+    "en": "bladder",
+    "pos": "noun",
+    "pl": "die Blasen",
+    "category": "body",
+    "ur": "مثانہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Immobilienmakler",
+    "en": "estate agent",
+    "pos": "noun",
+    "pl": "die Immobilienmakler",
+    "category": "work",
+    "ur": "رئیل اسٹیٹ ایجنٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Sense",
+    "en": "scythe",
+    "pos": "noun",
+    "pl": "die Sensen",
+    "category": "objects",
+    "ur": "درانتی",
+    "source": "generated"
+  },
+  {
+    "de": "die Landstraße",
+    "en": "country road",
+    "pos": "noun",
+    "pl": "die Landstraßen",
+    "category": "places",
+    "ur": "قومی شاہراہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Bahnsteig",
+    "en": "platform",
+    "pos": "noun",
+    "pl": "die Bahnsteige",
+    "category": "transport",
+    "ur": "پلیٹ فارم",
+    "source": "generated"
+  },
+  {
+    "de": "der Moment",
+    "en": "moment",
+    "pos": "noun",
+    "pl": "die Momente",
+    "category": "time",
+    "ur": "لمحہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Kohle",
+    "en": "coal",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "کوئلہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Schlittschuh",
+    "en": "ice skate",
+    "pos": "noun",
+    "pl": "die Schlittschuhe",
+    "category": "leisure",
+    "ur": "آئس سکیٹ",
+    "source": "generated"
+  },
+  {
+    "de": "dieser",
+    "en": "this",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "یہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Maler",
+    "en": "painter",
+    "pos": "noun",
+    "pl": "die Maler",
+    "category": "people",
+    "ur": "مصور",
+    "source": "generated"
+  },
+  {
+    "de": "die Ehe",
+    "en": "marriage",
+    "pos": "noun",
+    "pl": "die Ehen",
+    "category": "family",
+    "ur": "نکاح",
+    "source": "generated"
+  },
+  {
+    "de": "das WLAN",
+    "en": "wifi",
+    "pos": "noun",
+    "pl": "die WLANs",
+    "category": "technology",
+    "ur": "وائی فائی",
+    "source": "generated"
+  },
+  {
+    "de": "die Hoffnung",
+    "en": "hope",
+    "pos": "noun",
+    "pl": "die Hoffnungen",
+    "category": "daily",
+    "ur": "امید",
+    "source": "generated"
+  },
+  {
+    "de": "die Umwelt",
+    "en": "environment",
+    "pos": "noun",
+    "pl": "die Umwelten",
+    "category": "abstract",
+    "ur": "ماحول",
+    "source": "generated"
+  },
+  {
+    "de": "das Geflügel",
+    "en": "poultry",
+    "pos": "noun",
+    "pl": null,
+    "category": "animals",
+    "ur": "پولٹری",
+    "source": "generated"
+  },
+  {
+    "de": "die Gallenblase",
+    "en": "gall bladder",
+    "pos": "noun",
+    "pl": "die Gallenblasen",
+    "category": "body",
+    "ur": "پتہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Husten",
+    "en": "cough",
+    "pos": "noun",
+    "pl": null,
+    "category": "health",
+    "ur": "کھانسی",
+    "source": "generated"
+  },
+  {
+    "de": "die Kapuze",
+    "en": "hood",
+    "pos": "noun",
+    "pl": "die Kapuzen",
+    "category": "clothes",
+    "ur": "ہڈ",
+    "source": "generated"
+  },
+  {
+    "de": "der Händler",
+    "en": "trader",
+    "pos": "noun",
+    "pl": "die Händler",
+    "category": "work",
+    "ur": "تاجر",
+    "source": "generated"
+  },
+  {
+    "de": "die Gasse",
+    "en": "alley",
+    "pos": "noun",
+    "pl": "die Gassen",
+    "category": "places",
+    "ur": "گلی",
+    "source": "generated"
+  },
+  {
+    "de": "der Zeiger",
+    "en": "hand",
+    "pos": "noun",
+    "pl": "die Zeiger",
+    "category": "time",
+    "ur": "سوئی",
+    "source": "generated"
+  },
+  {
+    "de": "der Basketball",
+    "en": "basketball",
+    "pos": "noun",
+    "pl": "die Basketbälle",
+    "category": "leisure",
+    "ur": "باسکٹ بال",
+    "source": "generated"
+  },
+  {
+    "de": "nass",
+    "en": "wet",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "گیلا",
+    "source": "generated"
+  },
+  {
+    "de": "zeigen",
+    "en": "to show",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "دکھانا",
+    "source": "generated"
+  },
+  {
+    "de": "jener",
+    "en": "that",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "وہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Sänger",
+    "en": "singer",
+    "pos": "noun",
+    "pl": "die Sänger",
+    "category": "people",
+    "ur": "گلوکار",
+    "source": "generated"
+  },
+  {
+    "de": "die Scheidung",
+    "en": "divorce",
+    "pos": "noun",
+    "pl": "die Scheidungen",
+    "category": "family",
+    "ur": "طلاق",
+    "source": "generated"
+  },
+  {
+    "de": "der Schwamm",
+    "en": "sponge",
+    "pos": "noun",
+    "pl": "die Schwämme",
+    "category": "objects",
+    "ur": "سپنج",
+    "source": "generated"
+  },
+  {
+    "de": "die Gegenwart",
+    "en": "present",
+    "pos": "noun",
+    "pl": "die Gegenwarten",
+    "category": "time",
+    "ur": "حال",
+    "source": "generated"
+  },
+  {
+    "de": "der Staub",
+    "en": "dust",
+    "pos": "noun",
+    "pl": "die Stäube",
+    "category": "nature",
+    "ur": "دھول",
+    "source": "generated"
+  },
+  {
+    "de": "der Cent",
+    "en": "cent",
+    "pos": "noun",
+    "pl": "die Cents",
+    "category": "shopping",
+    "ur": "سینٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Traum",
+    "en": "dream",
+    "pos": "noun",
+    "pl": "die Träume",
+    "category": "daily",
+    "ur": "خواب",
+    "source": "generated"
+  },
+  {
+    "de": "die Energie",
+    "en": "energy",
+    "pos": "noun",
+    "pl": "die Energien",
+    "category": "abstract",
+    "ur": "توانائی",
+    "source": "generated"
+  },
+  {
+    "de": "der Spargel",
+    "en": "asparagus",
+    "pos": "noun",
+    "pl": "die Spargel",
+    "category": "food",
+    "ur": "اسپرگس",
+    "source": "generated"
+  },
+  {
+    "de": "die Bauchspeicheldrüse",
+    "en": "pancreas",
+    "pos": "noun",
+    "pl": "die Bauchspeicheldrüsen",
+    "category": "body",
+    "ur": "لبلبہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Erkältung",
+    "en": "cold",
+    "pos": "noun",
+    "pl": "die Erkältungen",
+    "category": "health",
+    "ur": "نزلہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Abschluss",
+    "en": "degree",
+    "pos": "noun",
+    "pl": "die Abschlüsse",
+    "category": "school",
+    "ur": "ڈگری",
+    "source": "generated"
+  },
+  {
+    "de": "der Unternehmer",
+    "en": "entrepreneur",
+    "pos": "noun",
+    "pl": "die Unternehmer",
+    "category": "work",
+    "ur": "کاروباری",
+    "source": "generated"
+  },
+  {
+    "de": "die Firewall",
+    "en": "firewall",
+    "pos": "noun",
+    "pl": "die Firewalls",
+    "category": "technology",
+    "ur": "فائر وال",
+    "source": "generated"
+  },
+  {
+    "de": "die Farbrolle",
+    "en": "paint roller",
+    "pos": "noun",
+    "pl": "die Farbrollen",
+    "category": "objects",
+    "ur": "پینٹ رولر",
+    "source": "generated"
+  },
+  {
+    "de": "der Gehweg",
+    "en": "pavement",
+    "pos": "noun",
+    "pl": "die Gehwege",
+    "category": "places",
+    "ur": "فٹ پاتھ",
+    "source": "generated"
+  },
+  {
+    "de": "der Umstieg",
+    "en": "change",
+    "pos": "noun",
+    "pl": "die Umstiege",
+    "category": "transport",
+    "ur": "تبدیلی",
+    "source": "generated"
+  },
+  {
+    "de": "die Armbanduhr",
+    "en": "wristwatch",
+    "pos": "noun",
+    "pl": "die Armbanduhren",
+    "category": "time",
+    "ur": "کلائی گھڑی",
+    "source": "generated"
+  },
+  {
+    "de": "das Netz",
+    "en": "grid",
+    "pos": "noun",
+    "pl": "die Netze",
+    "category": "nature",
+    "ur": "گرڈ",
+    "source": "generated"
+  },
+  {
+    "de": "trocken",
+    "en": "dry",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "خشک",
+    "source": "generated"
+  },
+  {
+    "de": "die Sängerin",
+    "en": "female singer",
+    "pos": "noun",
+    "pl": "die Sängerinnen",
+    "category": "people",
+    "ur": "گلوکارہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Sneaker",
+    "en": "sneaker",
+    "pos": "noun",
+    "pl": "die Sneaker",
+    "category": "clothes",
+    "ur": "جوتا",
+    "source": "generated"
+  },
+  {
+    "de": "der Zeitpunkt",
+    "en": "point in time",
+    "pos": "noun",
+    "pl": "die Zeitpunkte",
+    "category": "time",
+    "ur": "وقت",
+    "source": "generated"
+  },
+  {
+    "de": "die Idee",
+    "en": "idea",
+    "pos": "noun",
+    "pl": "die Ideen",
+    "category": "daily",
+    "ur": "خیال",
+    "source": "generated"
+  },
+  {
+    "de": "die Information",
+    "en": "information",
+    "pos": "noun",
+    "pl": "die Informationen",
+    "category": "abstract",
+    "ur": "معلومات",
+    "source": "generated"
+  },
+  {
+    "de": "der Rosenkohl",
+    "en": "Brussels sprout",
+    "pos": "noun",
+    "pl": "die Rosenkohle",
+    "category": "food",
+    "ur": "برسلز اسپراؤٹس",
+    "source": "generated"
+  },
+  {
+    "de": "das Wildschwein",
+    "en": "wild boar",
+    "pos": "noun",
+    "pl": "die Wildschweine",
+    "category": "animals",
+    "ur": "جنگلی سور",
+    "source": "generated"
+  },
+  {
+    "de": "die Schilddrüse",
+    "en": "thyroid",
+    "pos": "noun",
+    "pl": "die Schilddrüsen",
+    "category": "body",
+    "ur": "تھائرائیڈ",
+    "source": "generated"
+  },
+  {
+    "de": "die Grippe",
+    "en": "flu",
+    "pos": "noun",
+    "pl": null,
+    "category": "health",
+    "ur": "فلو",
+    "source": "generated"
+  },
+  {
+    "de": "das Einfamilienhaus",
+    "en": "detached house",
+    "pos": "noun",
+    "pl": "die Einfamilienhäuser",
+    "category": "home",
+    "ur": "سنگل فیملی ہاؤس",
+    "source": "generated"
+  },
+  {
+    "de": "die Leggings",
+    "en": "leggings",
+    "pos": "noun",
+    "pl": "die Leggings",
+    "category": "clothes",
+    "ur": "لیگنگز",
+    "source": "generated"
+  },
+  {
+    "de": "der Bachelor",
+    "en": "bachelor",
+    "pos": "noun",
+    "pl": "die Bachelor",
+    "category": "school",
+    "ur": "بیچلر",
+    "source": "generated"
+  },
+  {
+    "de": "der Geschäftsführer",
+    "en": "managing director",
+    "pos": "noun",
+    "pl": "die Geschäftsführer",
+    "category": "work",
+    "ur": "سی ای او",
+    "source": "generated"
+  },
+  {
+    "de": "der Farbeimer",
+    "en": "paint bucket",
+    "pos": "noun",
+    "pl": "die Farbeimer",
+    "category": "objects",
+    "ur": "پینٹ کی بالٹی",
+    "source": "generated"
+  },
+  {
+    "de": "die Fußgängerzone",
+    "en": "pedestrian zone",
+    "pos": "noun",
+    "pl": "die Fußgängerzonen",
+    "category": "places",
+    "ur": "پیدل چلنے والا علاقہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Wanduhr",
+    "en": "wall clock",
+    "pos": "noun",
+    "pl": "die Wanduhren",
+    "category": "time",
+    "ur": "دیوار گھڑی",
+    "source": "generated"
+  },
+  {
+    "de": "die Solarzelle",
+    "en": "solar cell",
+    "pos": "noun",
+    "pl": "die Solarzellen",
+    "category": "nature",
+    "ur": "سولر سیل",
+    "source": "generated"
+  },
+  {
+    "de": "der Volleyball",
+    "en": "volleyball",
+    "pos": "noun",
+    "pl": "die Volleybälle",
+    "category": "leisure",
+    "ur": "والی بال",
+    "source": "generated"
+  },
+  {
+    "de": "hell",
+    "en": "bright",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "روشن",
+    "source": "generated"
+  },
+  {
+    "de": "viele",
+    "en": "many",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "بہت سے",
+    "source": "generated"
+  },
+  {
+    "de": "der Schauspieler",
+    "en": "actor",
+    "pos": "noun",
+    "pl": "die Schauspieler",
+    "category": "people",
+    "ur": "اداکار",
+    "source": "generated"
+  },
+  {
+    "de": "die Frist",
+    "en": "deadline",
+    "pos": "noun",
+    "pl": "die Fristen",
+    "category": "time",
+    "ur": "آخری تاریخ",
+    "source": "generated"
+  },
+  {
+    "de": "der Gedanke",
+    "en": "thought",
+    "pos": "noun",
+    "pl": "die Gedanken",
+    "category": "daily",
+    "ur": "سوچ",
+    "source": "generated"
+  },
+  {
+    "de": "der Lauch",
+    "en": "leek",
+    "pos": "noun",
+    "pl": "die Lauche",
+    "category": "food",
+    "ur": "لیک",
+    "source": "generated"
+  },
+  {
+    "de": "die Allergie",
+    "en": "allergy",
+    "pos": "noun",
+    "pl": "die Allergien",
+    "category": "health",
+    "ur": "الرجی",
+    "source": "generated"
+  },
+  {
+    "de": "die Mietwohnung",
+    "en": "rented flat",
+    "pos": "noun",
+    "pl": "die Mietwohnungen",
+    "category": "home",
+    "ur": "کرائے کا فلیٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Jogginghose",
+    "en": "tracksuit trousers",
+    "pos": "noun",
+    "pl": "die Jogginghosen",
+    "category": "clothes",
+    "ur": "ٹریک پینٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Master",
+    "en": "master's",
+    "pos": "noun",
+    "pl": "die Master",
+    "category": "school",
+    "ur": "ماسٹر",
+    "source": "generated"
+  },
+  {
+    "de": "der Direktor",
+    "en": "director",
+    "pos": "noun",
+    "pl": "die Direktoren",
+    "category": "work",
+    "ur": "ڈائریکٹر",
+    "source": "generated"
+  },
+  {
+    "de": "die Installation",
+    "en": "installation",
+    "pos": "noun",
+    "pl": "die Installationen",
+    "category": "technology",
+    "ur": "تنصیب",
+    "source": "generated"
+  },
+  {
+    "de": "das Gerüst",
+    "en": "scaffold",
+    "pos": "noun",
+    "pl": "die Gerüste",
+    "category": "objects",
+    "ur": "سہارا",
+    "source": "generated"
+  },
+  {
+    "de": "das Verkehrsschild",
+    "en": "traffic sign",
+    "pos": "noun",
+    "pl": "die Verkehrsschilder",
+    "category": "places",
+    "ur": "ٹریفک سائن",
+    "source": "generated"
+  },
+  {
+    "de": "der Mietwagen",
+    "en": "rental car",
+    "pos": "noun",
+    "pl": "die Mietwagen",
+    "category": "transport",
+    "ur": "کرائے کی گاڑی",
+    "source": "generated"
+  },
+  {
+    "de": "die Stoppuhr",
+    "en": "stopwatch",
+    "pos": "noun",
+    "pl": "die Stoppuhren",
+    "category": "time",
+    "ur": "اسٹاپ واچ",
+    "source": "generated"
+  },
+  {
+    "de": "das Windrad",
+    "en": "wind turbine",
+    "pos": "noun",
+    "pl": "die Windräder",
+    "category": "nature",
+    "ur": "ونڈ ٹربائن",
+    "source": "generated"
+  },
+  {
+    "de": "der Tennisschläger",
+    "en": "tennis racket",
+    "pos": "noun",
+    "pl": "die Tennisschläger",
+    "category": "leisure",
+    "ur": "ٹینس ریکٹ",
+    "source": "generated"
+  },
+  {
+    "de": "dunkel",
+    "en": "dark",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "اندھیرا",
+    "source": "generated"
+  },
+  {
+    "de": "versuchen",
+    "en": "to try",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "کوشش کرنا",
+    "source": "generated"
+  },
+  {
+    "de": "einige",
+    "en": "some",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کچھ",
+    "source": "generated"
+  },
+  {
+    "de": "der Kürbis",
+    "en": "pumpkin",
+    "pos": "noun",
+    "pl": "die Kürbisse",
+    "category": "food",
+    "ur": "کدو",
+    "source": "generated"
+  },
+  {
+    "de": "die Seite",
+    "en": "page",
+    "pos": "noun",
+    "pl": "die Seiten",
+    "category": "school",
+    "ur": "صفحہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Abteilung",
+    "en": "department",
+    "pos": "noun",
+    "pl": "die Abteilungen",
+    "category": "work",
+    "ur": "شعبہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Verspätung",
+    "en": "delay",
+    "pos": "noun",
+    "pl": "die Verspätungen",
+    "category": "time",
+    "ur": "تاخیر",
+    "source": "generated"
+  },
+  {
+    "de": "das Bargeld",
+    "en": "cash",
+    "pos": "noun",
+    "pl": null,
+    "category": "shopping",
+    "ur": "نقدی",
+    "source": "generated"
+  },
+  {
+    "de": "die Meinung",
+    "en": "opinion",
+    "pos": "noun",
+    "pl": "die Meinungen",
+    "category": "daily",
+    "ur": "رائے",
+    "source": "generated"
+  },
+  {
+    "de": "die Werbung",
+    "en": "advertisement",
+    "pos": "noun",
+    "pl": "die Werbungen",
+    "category": "abstract",
+    "ur": "اشتہار",
+    "source": "generated"
+  },
+  {
+    "de": "die Frühlingszwiebel",
+    "en": "spring onion",
+    "pos": "noun",
+    "pl": "die Frühlingszwiebeln",
+    "category": "food",
+    "ur": "ہری پیاز",
+    "source": "generated"
+  },
+  {
+    "de": "der Otter",
+    "en": "otter",
+    "pos": "noun",
+    "pl": "die Otter",
+    "category": "animals",
+    "ur": "اوٹر",
+    "source": "generated"
+  },
+  {
+    "de": "der Schädel",
+    "en": "skull",
+    "pos": "noun",
+    "pl": "die Schädel",
+    "category": "body",
+    "ur": "کھوپڑی",
+    "source": "generated"
+  },
+  {
+    "de": "der Schmerz",
+    "en": "pain",
+    "pos": "noun",
+    "pl": "die Schmerzen",
+    "category": "health",
+    "ur": "درد",
+    "source": "generated"
+  },
+  {
+    "de": "das Grundstück",
+    "en": "plot of land",
+    "pos": "noun",
+    "pl": "die Grundstücke",
+    "category": "home",
+    "ur": "پلاٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Manager",
+    "en": "manager",
+    "pos": "noun",
+    "pl": "die Manager",
+    "category": "work",
+    "ur": "منیجر",
+    "source": "generated"
+  },
+  {
+    "de": "das Betriebssystem",
+    "en": "operating system",
+    "pos": "noun",
+    "pl": "die Betriebssysteme",
+    "category": "technology",
+    "ur": "آپریٹنگ سسٹم",
+    "source": "generated"
+  },
+  {
+    "de": "der Schubkarren",
+    "en": "wheelbarrow",
+    "pos": "noun",
+    "pl": "die Schubkarren",
+    "category": "objects",
+    "ur": "ٹھیلا",
+    "source": "generated"
+  },
+  {
+    "de": "der Zebrastreifen",
+    "en": "zebra crossing",
+    "pos": "noun",
+    "pl": "die Zebrastreifen",
+    "category": "places",
+    "ur": "زیبرا کراسنگ",
+    "source": "generated"
+  },
+  {
+    "de": "das E-Bike",
+    "en": "e-bike",
+    "pos": "noun",
+    "pl": "die E-Bikes",
+    "category": "transport",
+    "ur": "ای بائیک",
+    "source": "generated"
+  },
+  {
+    "de": "die Zeitzone",
+    "en": "time zone",
+    "pos": "noun",
+    "pl": "die Zeitzonen",
+    "category": "time",
+    "ur": "ٹائم زون",
+    "source": "generated"
+  },
+  {
+    "de": "der Staudamm",
+    "en": "dam",
+    "pos": "noun",
+    "pl": "die Staudämme",
+    "category": "nature",
+    "ur": "ڈیم",
+    "source": "generated"
+  },
+  {
+    "de": "der Golfschläger",
+    "en": "golf club",
+    "pos": "noun",
+    "pl": "die Golfschläger",
+    "category": "leisure",
+    "ur": "گالف کلب",
+    "source": "generated"
+  },
+  {
+    "de": "wenige",
+    "en": "few",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "تھوڑے",
+    "source": "generated"
+  },
+  {
+    "de": "der Wissenschaftler",
+    "en": "scientist",
+    "pos": "noun",
+    "pl": "die Wissenschaftler",
+    "category": "people",
+    "ur": "سائنسدان",
+    "source": "generated"
+  },
+  {
+    "de": "das Kapitel",
+    "en": "chapter",
+    "pos": "noun",
+    "pl": "die Kapitel",
+    "category": "school",
+    "ur": "باب",
+    "source": "generated"
+  },
+  {
+    "de": "das Benzin",
+    "en": "petrol",
+    "pos": "noun",
+    "pl": "die Benzine",
+    "category": "transport",
+    "ur": "پیٹرول",
+    "source": "generated"
+  },
+  {
+    "de": "das Kleingeld",
+    "en": "small change",
+    "pos": "noun",
+    "pl": null,
+    "category": "shopping",
+    "ur": "چھوٹے پیسے",
+    "source": "generated"
+  },
+  {
+    "de": "die Wahrheit",
+    "en": "truth",
+    "pos": "noun",
+    "pl": "die Wahrheiten",
+    "category": "daily",
+    "ur": "سچ",
+    "source": "generated"
+  },
+  {
+    "de": "die Sicherheit",
+    "en": "safety",
+    "pos": "noun",
+    "pl": "die Sicherheiten",
+    "category": "abstract",
+    "ur": "حفاظت",
+    "source": "generated"
+  },
+  {
+    "de": "der Rettich",
+    "en": "radish",
+    "pos": "noun",
+    "pl": "die Rettiche",
+    "category": "food",
+    "ur": "مولی",
+    "source": "generated"
+  },
+  {
+    "de": "der Biber",
+    "en": "beaver",
+    "pos": "noun",
+    "pl": "die Biber",
+    "category": "animals",
+    "ur": "بیور",
+    "source": "generated"
+  },
+  {
+    "de": "das Schlüsselbein",
+    "en": "collarbone",
+    "pos": "noun",
+    "pl": "die Schlüsselbeine",
+    "category": "body",
+    "ur": "کالر بون",
+    "source": "generated"
+  },
+  {
+    "de": "der Sekretär",
+    "en": "secretary",
+    "pos": "noun",
+    "pl": "die Sekretäre",
+    "category": "work",
+    "ur": "سیکرٹری",
+    "source": "generated"
+  },
+  {
+    "de": "der Wagenheber",
+    "en": "jack",
+    "pos": "noun",
+    "pl": "die Wagenheber",
+    "category": "objects",
+    "ur": "جیک",
+    "source": "generated"
+  },
+  {
+    "de": "die Unterführung",
+    "en": "underpass",
+    "pos": "noun",
+    "pl": "die Unterführungen",
+    "category": "places",
+    "ur": "انڈر پاس",
+    "source": "generated"
+  },
+  {
+    "de": "der Motorroller",
+    "en": "motor scooter",
+    "pos": "noun",
+    "pl": "die Motorroller",
+    "category": "transport",
+    "ur": "موٹر اسکوٹر",
+    "source": "generated"
+  },
+  {
+    "de": "der Zeitplan",
+    "en": "schedule",
+    "pos": "noun",
+    "pl": "die Zeitpläne",
+    "category": "time",
+    "ur": "شیڈول",
+    "source": "generated"
+  },
+  {
+    "de": "die Überschwemmung",
+    "en": "flood",
+    "pos": "noun",
+    "pl": "die Überschwemmungen",
+    "category": "nature",
+    "ur": "سیلاب",
+    "source": "generated"
+  },
+  {
+    "de": "die Laufschuhe",
+    "en": "running shoes",
+    "pos": "noun",
+    "pl": "die Laufschuhe",
+    "category": "leisure",
+    "ur": "دوڑنے کے جوتے",
+    "source": "generated"
+  },
+  {
+    "de": "wahrscheinlich",
+    "en": "probably",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "شاید",
+    "source": "generated"
+  },
+  {
+    "de": "erinnern",
+    "en": "to remember",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "یاد کرنا",
+    "source": "generated"
+  },
+  {
+    "de": "jeder",
+    "en": "every",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "ہر",
+    "source": "generated"
+  },
+  {
+    "de": "das Thema",
+    "en": "topic",
+    "pos": "noun",
+    "pl": "die Themen",
+    "category": "school",
+    "ur": "موضوع",
+    "source": "generated"
+  },
+  {
+    "de": "die Kollegin",
+    "en": "female colleague",
+    "pos": "noun",
+    "pl": "die Kolleginnen",
+    "category": "work",
+    "ur": "ساتھن",
+    "source": "generated"
+  },
+  {
+    "de": "der Reifen",
+    "en": "tyre",
+    "pos": "noun",
+    "pl": "die Reifen",
+    "category": "transport",
+    "ur": "ٹائر",
+    "source": "generated"
+  },
+  {
+    "de": "die Zeitschrift",
+    "en": "magazine",
+    "pos": "noun",
+    "pl": "die Zeitschriften",
+    "category": "leisure",
+    "ur": "رسالہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Lüge",
+    "en": "lie",
+    "pos": "noun",
+    "pl": "die Lügen",
+    "category": "daily",
+    "ur": "جھوٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Gefahr",
+    "en": "danger",
+    "pos": "noun",
+    "pl": "die Gefahren",
+    "category": "abstract",
+    "ur": "خطرہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Rote Bete",
+    "en": "beetroot",
+    "pos": "noun",
+    "pl": "die Roten Beten",
+    "category": "food",
+    "ur": "چقندر",
+    "source": "generated"
+  },
+  {
+    "de": "das Schulterblatt",
+    "en": "shoulder blade",
+    "pos": "noun",
+    "pl": "die Schulterblätter",
+    "category": "body",
+    "ur": "کندھے کی ہڈی",
+    "source": "generated"
+  },
+  {
+    "de": "der Morgenmantel",
+    "en": "dressing gown",
+    "pos": "noun",
+    "pl": "die Morgenmäntel",
+    "category": "clothes",
+    "ur": "بیٹھک کا لباس",
+    "source": "generated"
+  },
+  {
+    "de": "der Assistent",
+    "en": "assistant",
+    "pos": "noun",
+    "pl": "die Assistenten",
+    "category": "work",
+    "ur": "اسسٹنٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Desktop",
+    "en": "desktop",
+    "pos": "noun",
+    "pl": "die Desktops",
+    "category": "technology",
+    "ur": "ڈیسک ٹاپ",
+    "source": "generated"
+  },
+  {
+    "de": "der Feuerlöscher",
+    "en": "fire extinguisher",
+    "pos": "noun",
+    "pl": "die Feuerlöscher",
+    "category": "objects",
+    "ur": "فائر ایکسٹنگوئشر",
+    "source": "generated"
+  },
+  {
+    "de": "das Mofa",
+    "en": "moped",
+    "pos": "noun",
+    "pl": "die Mofas",
+    "category": "transport",
+    "ur": "موپیڈ",
+    "source": "generated"
+  },
+  {
+    "de": "der Beginn",
+    "en": "beginning",
+    "pos": "noun",
+    "pl": "die Beginne",
+    "category": "time",
+    "ur": "آغاز",
+    "source": "generated"
+  },
+  {
+    "de": "die Dürre",
+    "en": "drought",
+    "pos": "noun",
+    "pl": "die Dürren",
+    "category": "nature",
+    "ur": "خشک سالی",
+    "source": "generated"
+  },
+  {
+    "de": "hart",
+    "en": "hard",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "سخت",
+    "source": "generated"
+  },
+  {
+    "de": "keiner",
+    "en": "none",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کوئی نہیں",
+    "source": "generated"
+  },
+  {
+    "de": "der Motor",
+    "en": "engine",
+    "pos": "noun",
+    "pl": "die Motoren",
+    "category": "transport",
+    "ur": "انجن",
+    "source": "generated"
+  },
+  {
+    "de": "das Leben",
+    "en": "life",
+    "pos": "noun",
+    "pl": "die Leben",
+    "category": "daily",
+    "ur": "زندگی",
+    "source": "generated"
+  },
+  {
+    "de": "die Ursache",
+    "en": "cause",
+    "pos": "noun",
+    "pl": "die Ursachen",
+    "category": "abstract",
+    "ur": "وجہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Sellerie",
+    "en": "celery",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "اجوائن",
+    "source": "generated"
+  },
+  {
+    "de": "der Oberarm",
+    "en": "upper arm",
+    "pos": "noun",
+    "pl": "die Oberarme",
+    "category": "body",
+    "ur": "بازو",
+    "source": "generated"
+  },
+  {
+    "de": "die Entzündung",
+    "en": "inflammation",
+    "pos": "noun",
+    "pl": "die Entzündungen",
+    "category": "health",
+    "ur": "سوجن",
+    "source": "generated"
+  },
+  {
+    "de": "der Rasen",
+    "en": "lawn",
+    "pos": "noun",
+    "pl": "die Rasen",
+    "category": "home",
+    "ur": "لان",
+    "source": "generated"
+  },
+  {
+    "de": "der Praktikant",
+    "en": "intern",
+    "pos": "noun",
+    "pl": "die Praktikanten",
+    "category": "work",
+    "ur": "انٹرن",
+    "source": "generated"
+  },
+  {
+    "de": "das Symbol",
+    "en": "icon",
+    "pos": "noun",
+    "pl": "die Symbole",
+    "category": "technology",
+    "ur": "آئیکن",
+    "source": "generated"
+  },
+  {
+    "de": "der Rauchmelder",
+    "en": "smoke detector",
+    "pos": "noun",
+    "pl": "die Rauchmelder",
+    "category": "objects",
+    "ur": "سموک ڈیٹیکٹر",
+    "source": "generated"
+  },
+  {
+    "de": "der Transporter",
+    "en": "van",
+    "pos": "noun",
+    "pl": "die Transporter",
+    "category": "transport",
+    "ur": "وین",
+    "source": "generated"
+  },
+  {
+    "de": "das Ende",
+    "en": "end",
+    "pos": "noun",
+    "pl": "die Enden",
+    "category": "time",
+    "ur": "اختتام",
+    "source": "generated"
+  },
+  {
+    "de": "weich",
+    "en": "soft",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "نرم",
+    "source": "generated"
+  },
+  {
+    "de": "etwas",
+    "en": "something",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کچھ",
+    "source": "generated"
+  },
+  {
+    "de": "das Kälbchen",
+    "en": "calf",
+    "pos": "noun",
+    "pl": "die Kälbchen",
+    "category": "animals",
+    "ur": "بچھڑا",
+    "source": "generated"
+  },
+  {
+    "de": "die Chefin",
+    "en": "female boss",
+    "pos": "noun",
+    "pl": "die Chefinnen",
+    "category": "work",
+    "ur": "خاتون باس",
+    "source": "generated"
+  },
+  {
+    "de": "der Hafen",
+    "en": "harbour",
+    "pos": "noun",
+    "pl": "die Häfen",
+    "category": "places",
+    "ur": "بندرگاہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Bremse",
+    "en": "brake",
+    "pos": "noun",
+    "pl": "die Bremsen",
+    "category": "transport",
+    "ur": "بریک",
+    "source": "generated"
+  },
+  {
+    "de": "der Tod",
+    "en": "death",
+    "pos": "noun",
+    "pl": "die Tode",
+    "category": "daily",
+    "ur": "موت",
+    "source": "generated"
+  },
+  {
+    "de": "die Folge",
+    "en": "consequence",
+    "pos": "noun",
+    "pl": "die Folgen",
+    "category": "abstract",
+    "ur": "نتیجہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Fenchel",
+    "en": "fennel",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "سونف",
+    "source": "generated"
+  },
+  {
+    "de": "der Unterarm",
+    "en": "forearm",
+    "pos": "noun",
+    "pl": "die Unterarme",
+    "category": "body",
+    "ur": "کلائی سے کہنی",
+    "source": "generated"
+  },
+  {
+    "de": "die Infektion",
+    "en": "infection",
+    "pos": "noun",
+    "pl": "die Infektionen",
+    "category": "health",
+    "ur": "انفیکشن",
+    "source": "generated"
+  },
+  {
+    "de": "die Hecke",
+    "en": "hedge",
+    "pos": "noun",
+    "pl": "die Hecken",
+    "category": "home",
+    "ur": "ہیج",
+    "source": "generated"
+  },
+  {
+    "de": "die Strickjacke",
+    "en": "cardigan",
+    "pos": "noun",
+    "pl": "die Strickjacken",
+    "category": "clothes",
+    "ur": "کارڈیگن",
+    "source": "generated"
+  },
+  {
+    "de": "der Handwerker",
+    "en": "craftsman",
+    "pos": "noun",
+    "pl": "die Handwerker",
+    "category": "work",
+    "ur": "دستکار",
+    "source": "generated"
+  },
+  {
+    "de": "der Cursor",
+    "en": "cursor",
+    "pos": "noun",
+    "pl": "die Cursor",
+    "category": "technology",
+    "ur": "کرسر",
+    "source": "generated"
+  },
+  {
+    "de": "die Sicherung",
+    "en": "fuse",
+    "pos": "noun",
+    "pl": "die Sicherungen",
+    "category": "objects",
+    "ur": "فیوز",
+    "source": "generated"
+  },
+  {
+    "de": "der Wasserfall",
+    "en": "waterfall",
+    "pos": "noun",
+    "pl": "die Wasserfälle",
+    "category": "places",
+    "ur": "آبشار",
+    "source": "generated"
+  },
+  {
+    "de": "der Anhänger",
+    "en": "trailer",
+    "pos": "noun",
+    "pl": "die Anhänger",
+    "category": "transport",
+    "ur": "ٹریلر",
+    "source": "generated"
+  },
+  {
+    "de": "der Anfang",
+    "en": "start",
+    "pos": "noun",
+    "pl": "die Anfänge",
+    "category": "time",
+    "ur": "شروع",
+    "source": "generated"
+  },
+  {
+    "de": "der Trainer",
+    "en": "coach",
+    "pos": "noun",
+    "pl": "die Trainer",
+    "category": "leisure",
+    "ur": "کوچ",
+    "source": "generated"
+  },
+  {
+    "de": "eigentlich",
+    "en": "actually",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "دراصل",
+    "source": "generated"
+  },
+  {
+    "de": "verbieten",
+    "en": "to forbid",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "منع کرنا",
+    "source": "generated"
+  },
+  {
+    "de": "nichts",
+    "en": "nothing",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کچھ نہیں",
+    "source": "generated"
+  },
+  {
+    "de": "der Kamm",
+    "en": "comb",
+    "pos": "noun",
+    "pl": "die Kämme",
+    "category": "home",
+    "ur": "کنگھی",
+    "source": "generated"
+  },
+  {
+    "de": "der Scanner",
+    "en": "scanner",
+    "pos": "noun",
+    "pl": "die Scanner",
+    "category": "technology",
+    "ur": "سکینر",
+    "source": "generated"
+  },
+  {
+    "de": "der Sack",
+    "en": "sack",
+    "pos": "noun",
+    "pl": "die Säcke",
+    "category": "objects",
+    "ur": "بوری",
+    "source": "generated"
+  },
+  {
+    "de": "das Lenkrad",
+    "en": "steering wheel",
+    "pos": "noun",
+    "pl": "die Lenkräder",
+    "category": "transport",
+    "ur": "اسٹیئرنگ",
+    "source": "generated"
+  },
+  {
+    "de": "die Gesundheit",
+    "en": "health",
+    "pos": "noun",
+    "pl": null,
+    "category": "daily",
+    "ur": "صحت",
+    "source": "generated"
+  },
+  {
+    "de": "die Linse",
+    "en": "lentil",
+    "pos": "noun",
+    "pl": "die Linsen",
+    "category": "food",
+    "ur": "دال",
+    "source": "generated"
+  },
+  {
+    "de": "der Marder",
+    "en": "marten",
+    "pos": "noun",
+    "pl": "die Marder",
+    "category": "animals",
+    "ur": "مارٹن",
+    "source": "generated"
+  },
+  {
+    "de": "die Handfläche",
+    "en": "palm",
+    "pos": "noun",
+    "pl": "die Handflächen",
+    "category": "body",
+    "ur": "ہتھیلی",
+    "source": "generated"
+  },
+  {
+    "de": "die Einfahrt",
+    "en": "driveway",
+    "pos": "noun",
+    "pl": "die Einfahrten",
+    "category": "home",
+    "ur": "ڈرائیو وے",
+    "source": "generated"
+  },
+  {
+    "de": "die Erdkunde",
+    "en": "geography",
+    "pos": "noun",
+    "pl": null,
+    "category": "school",
+    "ur": "جغرافیہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Brunnen",
+    "en": "well",
+    "pos": "noun",
+    "pl": "die Brunnen",
+    "category": "places",
+    "ur": "کنواں",
+    "source": "generated"
+  },
+  {
+    "de": "der Wohnwagen",
+    "en": "caravan",
+    "pos": "noun",
+    "pl": "die Wohnwagen",
+    "category": "transport",
+    "ur": "کاروان",
+    "source": "generated"
+  },
+  {
+    "de": "die Mitte",
+    "en": "middle",
+    "pos": "noun",
+    "pl": "die Mitten",
+    "category": "time",
+    "ur": "درمیان",
+    "source": "generated"
+  },
+  {
+    "de": "der Tsunami",
+    "en": "tsunami",
+    "pos": "noun",
+    "pl": "die Tsunamis",
+    "category": "nature",
+    "ur": "سونامی",
+    "source": "generated"
+  },
+  {
+    "de": "der Schiedsrichter",
+    "en": "referee",
+    "pos": "noun",
+    "pl": "die Schiedsrichter",
+    "category": "leisure",
+    "ur": "ریفری",
+    "source": "generated"
+  },
+  {
+    "de": "tatsächlich",
+    "en": "indeed",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "واقعی",
+    "source": "generated"
+  },
+  {
+    "de": "jemand",
+    "en": "someone",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کوئی",
+    "source": "generated"
+  },
+  {
+    "de": "die Steuer",
+    "en": "tax",
+    "pos": "noun",
+    "pl": "die Steuern",
+    "category": "work",
+    "ur": "ٹیکس",
+    "source": "generated"
+  },
+  {
+    "de": "die Serie",
+    "en": "series",
+    "pos": "noun",
+    "pl": "die Serien",
+    "category": "leisure",
+    "ur": "سیریز",
+    "source": "generated"
+  },
+  {
+    "de": "die Krankheit",
+    "en": "illness",
+    "pos": "noun",
+    "pl": "die Krankheiten",
+    "category": "daily",
+    "ur": "بیماری",
+    "source": "generated"
+  },
+  {
+    "de": "die Kichererbse",
+    "en": "chickpea",
+    "pos": "noun",
+    "pl": "die Kichererbsen",
+    "category": "food",
+    "ur": "چنا",
+    "source": "generated"
+  },
+  {
+    "de": "das Wiesel",
+    "en": "weasel",
+    "pos": "noun",
+    "pl": "die Wiesel",
+    "category": "animals",
+    "ur": "نیولا",
+    "source": "generated"
+  },
+  {
+    "de": "der Handrücken",
+    "en": "back of the hand",
+    "pos": "noun",
+    "pl": "die Handrücken",
+    "category": "body",
+    "ur": "ہاتھ کی پشت",
+    "source": "generated"
+  },
+  {
+    "de": "die Informatik",
+    "en": "computer science",
+    "pos": "noun",
+    "pl": null,
+    "category": "school",
+    "ur": "کمپیوٹر سائنس",
+    "source": "generated"
+  },
+  {
+    "de": "der Maurer",
+    "en": "bricklayer",
+    "pos": "noun",
+    "pl": "die Maurer",
+    "category": "work",
+    "ur": "راج مستری",
+    "source": "generated"
+  },
+  {
+    "de": "die Schaltfläche",
+    "en": "button",
+    "pos": "noun",
+    "pl": "die Schaltflächen",
+    "category": "technology",
+    "ur": "بٹن",
+    "source": "generated"
+  },
+  {
+    "de": "das Verlängerungskabel",
+    "en": "extension cable",
+    "pos": "noun",
+    "pl": "die Verlängerungskabel",
+    "category": "objects",
+    "ur": "ایکسٹینشن کیبل",
+    "source": "generated"
+  },
+  {
+    "de": "das Wohnmobil",
+    "en": "motorhome",
+    "pos": "noun",
+    "pl": "die Wohnmobile",
+    "category": "transport",
+    "ur": "موٹر ہوم",
+    "source": "generated"
+  },
+  {
+    "de": "die Pünktlichkeit",
+    "en": "punctuality",
+    "pos": "noun",
+    "pl": null,
+    "category": "time",
+    "ur": "وقت کی پابندی",
+    "source": "generated"
+  },
+  {
+    "de": "der Wirbelsturm",
+    "en": "cyclone",
+    "pos": "noun",
+    "pl": "die Wirbelstürme",
+    "category": "nature",
+    "ur": "سمندری طوفان",
+    "source": "generated"
+  },
+  {
+    "de": "das Tor",
+    "en": "goal",
+    "pos": "noun",
+    "pl": "die Tore",
+    "category": "leisure",
+    "ur": "گول",
+    "source": "generated"
+  },
+  {
+    "de": "ziemlich",
+    "en": "quite",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "کافی",
+    "source": "generated"
+  },
+  {
+    "de": "verlieren",
+    "en": "to lose",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "ہارنا",
+    "source": "generated"
+  },
+  {
+    "de": "niemand",
+    "en": "nobody",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کوئی نہیں",
+    "source": "generated"
+  },
+  {
+    "de": "der Pilot",
+    "en": "pilot",
+    "pos": "noun",
+    "pl": "die Piloten",
+    "category": "people",
+    "ur": "پائلٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Versicherung",
+    "en": "insurance",
+    "pos": "noun",
+    "pl": "die Versicherungen",
+    "category": "work",
+    "ur": "انشورنس",
+    "source": "generated"
+  },
+  {
+    "de": "die Schachtel",
+    "en": "small box",
+    "pos": "noun",
+    "pl": "die Schachteln",
+    "category": "objects",
+    "ur": "ڈبہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Sojabohne",
+    "en": "soybean",
+    "pos": "noun",
+    "pl": "die Sojabohnen",
+    "category": "food",
+    "ur": "سویا بین",
+    "source": "generated"
+  },
+  {
+    "de": "der Luchs",
+    "en": "lynx",
+    "pos": "noun",
+    "pl": "die Luchse",
+    "category": "animals",
+    "ur": "لنکس",
+    "source": "generated"
+  },
+  {
+    "de": "die Faust",
+    "en": "fist",
+    "pos": "noun",
+    "pl": "die Fäuste",
+    "category": "body",
+    "ur": "مٹھی",
+    "source": "generated"
+  },
+  {
+    "de": "die Klinik",
+    "en": "clinic",
+    "pos": "noun",
+    "pl": "die Kliniken",
+    "category": "health",
+    "ur": "کلینک",
+    "source": "generated"
+  },
+  {
+    "de": "die Philosophie",
+    "en": "philosophy",
+    "pos": "noun",
+    "pl": null,
+    "category": "school",
+    "ur": "فلسفہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Dachdecker",
+    "en": "roofer",
+    "pos": "noun",
+    "pl": "die Dachdecker",
+    "category": "work",
+    "ur": "چھت ساز",
+    "source": "generated"
+  },
+  {
+    "de": "die Mehrfachsteckdose",
+    "en": "power strip",
+    "pos": "noun",
+    "pl": "die Mehrfachsteckdosen",
+    "category": "objects",
+    "ur": "پاور اسٹرپ",
+    "source": "generated"
+  },
+  {
+    "de": "der Ozean",
+    "en": "ocean",
+    "pos": "noun",
+    "pl": "die Ozeane",
+    "category": "places",
+    "ur": "سمندر",
+    "source": "generated"
+  },
+  {
+    "de": "das Segelboot",
+    "en": "sailing boat",
+    "pos": "noun",
+    "pl": "die Segelboote",
+    "category": "transport",
+    "ur": "بادبانی کشتی",
+    "source": "generated"
+  },
+  {
+    "de": "der Tornado",
+    "en": "tornado",
+    "pos": "noun",
+    "pl": "die Tornados",
+    "category": "nature",
+    "ur": "ٹورنیڈو",
+    "source": "generated"
+  },
+  {
+    "de": "die Medaille",
+    "en": "medal",
+    "pos": "noun",
+    "pl": "die Medaillen",
+    "category": "leisure",
+    "ur": "تمغہ",
+    "source": "generated"
+  },
+  {
+    "de": "schmal",
+    "en": "narrow",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "تنگ",
+    "source": "generated"
+  },
+  {
+    "de": "alles",
+    "en": "everything",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "سب کچھ",
+    "source": "generated"
+  },
+  {
+    "de": "die Eidechse",
+    "en": "lizard",
+    "pos": "noun",
+    "pl": "die Eidechsen",
+    "category": "animals",
+    "ur": "چھپکلی",
+    "source": "generated"
+  },
+  {
+    "de": "die Landschaft",
+    "en": "landscape",
+    "pos": "noun",
+    "pl": "die Landschaften",
+    "category": "nature",
+    "ur": "منظر",
+    "source": "generated"
+  },
+  {
+    "de": "die Walnuss",
+    "en": "walnut",
+    "pos": "noun",
+    "pl": "die Walnüsse",
+    "category": "food",
+    "ur": "اخروٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Zeigefinger",
+    "en": "index finger",
+    "pos": "noun",
+    "pl": "die Zeigefinger",
+    "category": "body",
+    "ur": "شہادت کی انگلی",
+    "source": "generated"
+  },
+  {
+    "de": "der Notfall",
+    "en": "emergency",
+    "pos": "noun",
+    "pl": "die Notfälle",
+    "category": "health",
+    "ur": "ایمرجنسی",
+    "source": "generated"
+  },
+  {
+    "de": "das Kochfeld",
+    "en": "hob",
+    "pos": "noun",
+    "pl": "die Kochfelder",
+    "category": "home",
+    "ur": "چولہا",
+    "source": "generated"
+  },
+  {
+    "de": "der Regenmantel",
+    "en": "raincoat",
+    "pos": "noun",
+    "pl": "die Regenmäntel",
+    "category": "clothes",
+    "ur": "رین کوٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Psychologie",
+    "en": "psychology",
+    "pos": "noun",
+    "pl": null,
+    "category": "school",
+    "ur": "نفسیات",
+    "source": "generated"
+  },
+  {
+    "de": "der Installateur",
+    "en": "plumber",
+    "pos": "noun",
+    "pl": "die Installateure",
+    "category": "work",
+    "ur": "پلمبر",
+    "source": "generated"
+  },
+  {
+    "de": "das Benutzerkonto",
+    "en": "user account",
+    "pos": "noun",
+    "pl": "die Benutzerkonten",
+    "category": "technology",
+    "ur": "صارف اکاؤنٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Thermostat",
+    "en": "thermostat",
+    "pos": "noun",
+    "pl": "die Thermostate",
+    "category": "objects",
+    "ur": "تھرموسٹیٹ",
+    "source": "generated"
+  },
+  {
+    "de": "das Ruderboot",
+    "en": "rowing boat",
+    "pos": "noun",
+    "pl": "die Ruderboote",
+    "category": "transport",
+    "ur": "چپو کشتی",
+    "source": "generated"
+  },
+  {
+    "de": "der Hurrikan",
+    "en": "hurricane",
+    "pos": "noun",
+    "pl": "die Hurrikane",
+    "category": "nature",
+    "ur": "ہریکین",
+    "source": "generated"
+  },
+  {
+    "de": "der Pokal",
+    "en": "cup",
+    "pos": "noun",
+    "pl": "die Pokale",
+    "category": "leisure",
+    "ur": "ٹرافی",
+    "source": "generated"
+  },
+  {
+    "de": "die Schildkröte",
+    "en": "turtle",
+    "pos": "noun",
+    "pl": "die Schildkröten",
+    "category": "animals",
+    "ur": "کچھوا",
+    "source": "generated"
+  },
+  {
+    "de": "die Kündigung",
+    "en": "resignation",
+    "pos": "noun",
+    "pl": "die Kündigungen",
+    "category": "work",
+    "ur": "استعفی",
+    "source": "generated"
+  },
+  {
+    "de": "der Deckel",
+    "en": "lid",
+    "pos": "noun",
+    "pl": "die Deckel",
+    "category": "objects",
+    "ur": "ڈھکن",
+    "source": "generated"
+  },
+  {
+    "de": "der Marktplatz",
+    "en": "market square",
+    "pos": "noun",
+    "pl": "die Marktplätze",
+    "category": "places",
+    "ur": "بازار",
+    "source": "generated"
+  },
+  {
+    "de": "der Horizont",
+    "en": "horizon",
+    "pos": "noun",
+    "pl": "die Horizonte",
+    "category": "nature",
+    "ur": "افق",
+    "source": "generated"
+  },
+  {
+    "de": "die Gitarre",
+    "en": "guitar",
+    "pos": "noun",
+    "pl": "die Gitarren",
+    "category": "leisure",
+    "ur": "گٹار",
+    "source": "generated"
+  },
+  {
+    "de": "die Haselnuss",
+    "en": "hazelnut",
+    "pos": "noun",
+    "pl": "die Haselnüsse",
+    "category": "food",
+    "ur": "ہیزل نٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Mittelfinger",
+    "en": "middle finger",
+    "pos": "noun",
+    "pl": "die Mittelfinger",
+    "category": "body",
+    "ur": "درمیانی انگلی",
+    "source": "generated"
+  },
+  {
+    "de": "der Patient",
+    "en": "patient",
+    "pos": "noun",
+    "pl": "die Patienten",
+    "category": "health",
+    "ur": "مریض",
+    "source": "generated"
+  },
+  {
+    "de": "die Soziologie",
+    "en": "sociology",
+    "pos": "noun",
+    "pl": null,
+    "category": "school",
+    "ur": "عمرانیات",
+    "source": "generated"
+  },
+  {
+    "de": "der Schlosser",
+    "en": "locksmith",
+    "pos": "noun",
+    "pl": "die Schlosser",
+    "category": "work",
+    "ur": "لوہار",
+    "source": "generated"
+  },
+  {
+    "de": "der Zugang",
+    "en": "access",
+    "pos": "noun",
+    "pl": "die Zugänge",
+    "category": "technology",
+    "ur": "رسائی",
+    "source": "generated"
+  },
+  {
+    "de": "das Ventil",
+    "en": "valve",
+    "pos": "noun",
+    "pl": "die Ventile",
+    "category": "objects",
+    "ur": "والو",
+    "source": "generated"
+  },
+  {
+    "de": "das U-Boot",
+    "en": "submarine",
+    "pos": "noun",
+    "pl": "die U-Boote",
+    "category": "transport",
+    "ur": "آبدوز",
+    "source": "generated"
+  },
+  {
+    "de": "die Meisterschaft",
+    "en": "championship",
+    "pos": "noun",
+    "pl": "die Meisterschaften",
+    "category": "leisure",
+    "ur": "چیمپئن شپ",
+    "source": "generated"
+  },
+  {
+    "de": "flach",
+    "en": "shallow/flat",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "اتھرا",
+    "source": "generated"
+  },
+  {
+    "de": "der Herr",
+    "en": "gentleman / Mr",
+    "pos": "noun",
+    "pl": "die Herren",
+    "category": "people",
+    "ur": "صاحب",
+    "source": "generated"
+  },
+  {
+    "de": "das Klavier",
+    "en": "piano",
+    "pos": "noun",
+    "pl": "die Klaviere",
+    "category": "leisure",
+    "ur": "پیانو",
+    "source": "generated"
+  },
+  {
+    "de": "die Erdnuss",
+    "en": "peanut",
+    "pos": "noun",
+    "pl": "die Erdnüsse",
+    "category": "food",
+    "ur": "مونگ پھلی",
+    "source": "generated"
+  },
+  {
+    "de": "der Ringfinger",
+    "en": "ring finger",
+    "pos": "noun",
+    "pl": "die Ringfinger",
+    "category": "body",
+    "ur": "انگوٹھی کی انگلی",
+    "source": "generated"
+  },
+  {
+    "de": "die Patientin",
+    "en": "female patient",
+    "pos": "noun",
+    "pl": "die Patientinnen",
+    "category": "health",
+    "ur": "مریضہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Geschirrspüler",
+    "en": "dishwasher",
+    "pos": "noun",
+    "pl": "die Geschirrspüler",
+    "category": "home",
+    "ur": "ڈش واشر",
+    "source": "generated"
+  },
+  {
+    "de": "die Pädagogik",
+    "en": "education studies",
+    "pos": "noun",
+    "pl": null,
+    "category": "school",
+    "ur": "تعلیم",
+    "source": "generated"
+  },
+  {
+    "de": "der Schweißer",
+    "en": "welder",
+    "pos": "noun",
+    "pl": "die Schweißer",
+    "category": "work",
+    "ur": "ویلڈر",
+    "source": "generated"
+  },
+  {
+    "de": "die Berechtigung",
+    "en": "permission",
+    "pos": "noun",
+    "pl": "die Berechtigungen",
+    "category": "technology",
+    "ur": "اجازت",
+    "source": "generated"
+  },
+  {
+    "de": "die Dichtung",
+    "en": "seal",
+    "pos": "noun",
+    "pl": "die Dichtungen",
+    "category": "objects",
+    "ur": "گسکیٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Halbinsel",
+    "en": "peninsula",
+    "pos": "noun",
+    "pl": "die Halbinseln",
+    "category": "places",
+    "ur": "جزیرہ نما",
+    "source": "generated"
+  },
+  {
+    "de": "das Kreuzfahrtschiff",
+    "en": "cruise ship",
+    "pos": "noun",
+    "pl": "die Kreuzfahrtschiffe",
+    "category": "transport",
+    "ur": "کروز شپ",
+    "source": "generated"
+  },
+  {
+    "de": "das Turnier",
+    "en": "tournament",
+    "pos": "noun",
+    "pl": "die Turniere",
+    "category": "leisure",
+    "ur": "ٹورنامنٹ",
+    "source": "generated"
+  },
+  {
+    "de": "etwa",
+    "en": "about",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "تقریباً",
+    "source": "generated"
+  },
+  {
+    "de": "die Dame",
+    "en": "lady",
+    "pos": "noun",
+    "pl": "die Damen",
+    "category": "people",
+    "ur": "خاتون",
+    "source": "generated"
+  },
+  {
+    "de": "der Lebenslauf",
+    "en": "CV",
+    "pos": "noun",
+    "pl": "die Lebensläufe",
+    "category": "work",
+    "ur": "سی وی",
+    "source": "generated"
+  },
+  {
+    "de": "die Trommel",
+    "en": "drum",
+    "pos": "noun",
+    "pl": "die Trommeln",
+    "category": "leisure",
+    "ur": "ڈھول",
+    "source": "generated"
+  },
+  {
+    "de": "die Pistazie",
+    "en": "pistachio",
+    "pos": "noun",
+    "pl": "die Pistazien",
+    "category": "food",
+    "ur": "پستہ",
+    "source": "generated"
+  },
+  {
+    "de": "der kleine Finger",
+    "en": "little finger",
+    "pos": "noun",
+    "pl": "die kleinen Finger",
+    "category": "body",
+    "ur": "چھنگلیا",
+    "source": "generated"
+  },
+  {
+    "de": "die Genesung",
+    "en": "recovery",
+    "pos": "noun",
+    "pl": "die Genesungen",
+    "category": "health",
+    "ur": "شفا",
+    "source": "generated"
+  },
+  {
+    "de": "die Gefriertruhe",
+    "en": "freezer",
+    "pos": "noun",
+    "pl": "die Gefriertruhen",
+    "category": "home",
+    "ur": "فریزر",
+    "source": "generated"
+  },
+  {
+    "de": "die Literatur",
+    "en": "literature",
+    "pos": "noun",
+    "pl": "die Literaturen",
+    "category": "school",
+    "ur": "ادب",
+    "source": "generated"
+  },
+  {
+    "de": "die Anmeldung",
+    "en": "login",
+    "pos": "noun",
+    "pl": "die Anmeldungen",
+    "category": "technology",
+    "ur": "لاگ ان",
+    "source": "generated"
+  },
+  {
+    "de": "der Dübel",
+    "en": "wall plug",
+    "pos": "noun",
+    "pl": "die Dübel",
+    "category": "objects",
+    "ur": "وال پلگ",
+    "source": "generated"
+  },
+  {
+    "de": "der Jet",
+    "en": "jet",
+    "pos": "noun",
+    "pl": "die Jets",
+    "category": "transport",
+    "ur": "جیٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Welle",
+    "en": "wave",
+    "pos": "noun",
+    "pl": "die Wellen",
+    "category": "nature",
+    "ur": "لہر",
+    "source": "generated"
+  },
+  {
+    "de": "die Bühne",
+    "en": "stage",
+    "pos": "noun",
+    "pl": "die Bühnen",
+    "category": "leisure",
+    "ur": "اسٹیج",
+    "source": "generated"
+  },
+  {
+    "de": "die Ratte",
+    "en": "rat",
+    "pos": "noun",
+    "pl": "die Ratten",
+    "category": "animals",
+    "ur": "چوہا",
+    "source": "generated"
+  },
+  {
+    "de": "das Interview",
+    "en": "interview",
+    "pos": "noun",
+    "pl": "die Interviews",
+    "category": "work",
+    "ur": "انٹرویو",
+    "source": "generated"
+  },
+  {
+    "de": "der Schein",
+    "en": "banknote",
+    "pos": "noun",
+    "pl": "die Scheine",
+    "category": "objects",
+    "ur": "نوٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Welt",
+    "en": "world",
+    "pos": "noun",
+    "pl": "die Welten",
+    "category": "nature",
+    "ur": "دنیا",
+    "source": "generated"
+  },
+  {
+    "de": "die Flöte",
+    "en": "flute",
+    "pos": "noun",
+    "pl": "die Flöten",
+    "category": "leisure",
+    "ur": "بانسری",
+    "source": "generated"
+  },
+  {
+    "de": "die Cashewnuss",
+    "en": "cashew nut",
+    "pos": "noun",
+    "pl": "die Cashewnüsse",
+    "category": "food",
+    "ur": "کاجو",
+    "source": "generated"
+  },
+  {
+    "de": "die Vorsorge",
+    "en": "prevention",
+    "pos": "noun",
+    "pl": "die Vorsorgen",
+    "category": "health",
+    "ur": "احتیاطی دیکھ بھال",
+    "source": "generated"
+  },
+  {
+    "de": "der Mixer",
+    "en": "blender",
+    "pos": "noun",
+    "pl": "die Mixer",
+    "category": "home",
+    "ur": "مکسر",
+    "source": "generated"
+  },
+  {
+    "de": "der Armreif",
+    "en": "bangle",
+    "pos": "noun",
+    "pl": "die Armreife",
+    "category": "clothes",
+    "ur": "کنگن",
+    "source": "generated"
+  },
+  {
+    "de": "der Landwirt",
+    "en": "farmer",
+    "pos": "noun",
+    "pl": "die Landwirte",
+    "category": "work",
+    "ur": "کسان",
+    "source": "generated"
+  },
+  {
+    "de": "die Verbindung",
+    "en": "connection",
+    "pos": "noun",
+    "pl": "die Verbindungen",
+    "category": "technology",
+    "ur": "کنکشن",
+    "source": "generated"
+  },
+  {
+    "de": "die Unterlegscheibe",
+    "en": "washer",
+    "pos": "noun",
+    "pl": "die Unterlegscheiben",
+    "category": "objects",
+    "ur": "واشر",
+    "source": "generated"
+  },
+  {
+    "de": "der Fallschirm",
+    "en": "parachute",
+    "pos": "noun",
+    "pl": "die Fallschirme",
+    "category": "transport",
+    "ur": "پیراشوٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Niederschlag",
+    "en": "precipitation",
+    "pos": "noun",
+    "pl": "die Niederschläge",
+    "category": "nature",
+    "ur": "بارش",
+    "source": "generated"
+  },
+  {
+    "de": "das Publikum",
+    "en": "audience",
+    "pos": "noun",
+    "pl": null,
+    "category": "leisure",
+    "ur": "سامعین",
+    "source": "generated"
+  },
+  {
+    "de": "das Insekt",
+    "en": "insect",
+    "pos": "noun",
+    "pl": "die Insekten",
+    "category": "animals",
+    "ur": "کیڑا",
+    "source": "generated"
+  },
+  {
+    "de": "das Portemonnaie",
+    "en": "purse",
+    "pos": "noun",
+    "pl": "die Portemonnaies",
+    "category": "objects",
+    "ur": "پرس",
+    "source": "generated"
+  },
+  {
+    "de": "der Toaster",
+    "en": "toaster",
+    "pos": "noun",
+    "pl": "die Toaster",
+    "category": "home",
+    "ur": "ٹوسٹر",
+    "source": "generated"
+  },
+  {
+    "de": "die Halskette",
+    "en": "necklace",
+    "pos": "noun",
+    "pl": "die Halsketten",
+    "category": "clothes",
+    "ur": "ہار",
+    "source": "generated"
+  },
+  {
+    "de": "die Rechtschreibung",
+    "en": "spelling",
+    "pos": "noun",
+    "pl": "die Rechtschreibungen",
+    "category": "school",
+    "ur": "ہجے",
+    "source": "generated"
+  },
+  {
+    "de": "der Fischer",
+    "en": "fisherman",
+    "pos": "noun",
+    "pl": "die Fischer",
+    "category": "work",
+    "ur": "ماہی گیر",
+    "source": "generated"
+  },
+  {
+    "de": "die Bandbreite",
+    "en": "bandwidth",
+    "pos": "noun",
+    "pl": "die Bandbreiten",
+    "category": "technology",
+    "ur": "بینڈوتھ",
+    "source": "generated"
+  },
+  {
+    "de": "das Gebirge",
+    "en": "mountain range",
+    "pos": "noun",
+    "pl": "die Gebirge",
+    "category": "places",
+    "ur": "پہاڑی سلسلہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Satellit",
+    "en": "satellite",
+    "pos": "noun",
+    "pl": "die Satelliten",
+    "category": "transport",
+    "ur": "سیٹلائٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Eintritt",
+    "en": "admission",
+    "pos": "noun",
+    "pl": "die Eintritte",
+    "category": "leisure",
+    "ur": "داخلہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Kreide",
+    "en": "chalk",
+    "pos": "noun",
+    "pl": "die Kreiden",
+    "category": "school",
+    "ur": "چاک",
+    "source": "generated"
+  },
+  {
+    "de": "die Ausbildung",
+    "en": "training",
+    "pos": "noun",
+    "pl": "die Ausbildungen",
+    "category": "work",
+    "ur": "تربیت",
+    "source": "generated"
+  },
+  {
+    "de": "der Eingang",
+    "en": "entrance",
+    "pos": "noun",
+    "pl": "die Eingänge",
+    "category": "places",
+    "ur": "داخلہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Muskatnuss",
+    "en": "nutmeg",
+    "pos": "noun",
+    "pl": "die Muskatnüsse",
+    "category": "food",
+    "ur": "جائفل",
+    "source": "generated"
+  },
+  {
+    "de": "der Kapitän",
+    "en": "captain",
+    "pos": "noun",
+    "pl": "die Kapitäne",
+    "category": "work",
+    "ur": "کپتان",
+    "source": "generated"
+  },
+  {
+    "de": "das Signal",
+    "en": "signal",
+    "pos": "noun",
+    "pl": "die Signale",
+    "category": "technology",
+    "ur": "سگنل",
+    "source": "generated"
+  },
+  {
+    "de": "der Bolzen",
+    "en": "bolt",
+    "pos": "noun",
+    "pl": "die Bolzen",
+    "category": "objects",
+    "ur": "بولٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Gipfel",
+    "en": "summit",
+    "pos": "noun",
+    "pl": "die Gipfel",
+    "category": "places",
+    "ur": "چوٹی",
+    "source": "generated"
+  },
+  {
+    "de": "das Raumschiff",
+    "en": "spaceship",
+    "pos": "noun",
+    "pl": "die Raumschiffe",
+    "category": "transport",
+    "ur": "خلائی جہاز",
+    "source": "generated"
+  },
+  {
+    "de": "die Eintrittskarte",
+    "en": "admission ticket",
+    "pos": "noun",
+    "pl": "die Eintrittskarten",
+    "category": "leisure",
+    "ur": "داخلہ ٹکٹ",
+    "source": "generated"
+  },
+  {
+    "de": "glatt",
+    "en": "smooth",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "ہموار",
+    "source": "generated"
+  },
+  {
+    "de": "meistens",
+    "en": "mostly",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "زیادہ تر",
+    "source": "generated"
+  },
+  {
+    "de": "der Ofen",
+    "en": "oven",
+    "pos": "noun",
+    "pl": "die Öfen",
+    "category": "home",
+    "ur": "تندور",
+    "source": "generated"
+  },
+  {
+    "de": "der Ausgang",
+    "en": "exit",
+    "pos": "noun",
+    "pl": "die Ausgänge",
+    "category": "places",
+    "ur": "خروج",
+    "source": "generated"
+  },
+  {
+    "de": "der Kardamom",
+    "en": "cardamom",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "الائچی",
+    "source": "generated"
+  },
+  {
+    "de": "die Kontaktlinse",
+    "en": "contact lens",
+    "pos": "noun",
+    "pl": "die Kontaktlinsen",
+    "category": "clothes",
+    "ur": "کانٹیکٹ لینس",
+    "source": "generated"
+  },
+  {
+    "de": "der Matrose",
+    "en": "sailor",
+    "pos": "noun",
+    "pl": "die Matrosen",
+    "category": "work",
+    "ur": "ملاح",
+    "source": "generated"
+  },
+  {
+    "de": "der Anhang",
+    "en": "attachment",
+    "pos": "noun",
+    "pl": "die Anhänge",
+    "category": "technology",
+    "ur": "منسلکہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Weltraum",
+    "en": "space",
+    "pos": "noun",
+    "pl": null,
+    "category": "transport",
+    "ur": "خلا",
+    "source": "generated"
+  },
+  {
+    "de": "die Schneeflocke",
+    "en": "snowflake",
+    "pos": "noun",
+    "pl": "die Schneeflocken",
+    "category": "nature",
+    "ur": "برف کا پھول",
+    "source": "generated"
+  },
+  {
+    "de": "das Programmheft",
+    "en": "programme",
+    "pos": "noun",
+    "pl": "die Programmhefte",
+    "category": "leisure",
+    "ur": "پروگرام",
+    "source": "generated"
+  },
+  {
+    "de": "rau",
+    "en": "rough",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "کھردرا",
+    "source": "generated"
+  },
+  {
+    "de": "die Kurkuma",
+    "en": "turmeric",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "ہلدی",
+    "source": "generated"
+  },
+  {
+    "de": "die Achsel",
+    "en": "armpit",
+    "pos": "noun",
+    "pl": "die Achseln",
+    "category": "body",
+    "ur": "بغل",
+    "source": "generated"
+  },
+  {
+    "de": "die Teekanne",
+    "en": "teapot",
+    "pos": "noun",
+    "pl": "die Teekannen",
+    "category": "home",
+    "ur": "چائے دانی",
+    "source": "generated"
+  },
+  {
+    "de": "die Übersetzung",
+    "en": "translation",
+    "pos": "noun",
+    "pl": "die Übersetzungen",
+    "category": "school",
+    "ur": "ترجمہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Briefträger",
+    "en": "postman",
+    "pos": "noun",
+    "pl": "die Briefträger",
+    "category": "work",
+    "ur": "ڈاکیا",
+    "source": "generated"
+  },
+  {
+    "de": "der Spam",
+    "en": "spam",
+    "pos": "noun",
+    "pl": null,
+    "category": "technology",
+    "ur": "اسپام",
+    "source": "generated"
+  },
+  {
+    "de": "das Isolierband",
+    "en": "insulating tape",
+    "pos": "noun",
+    "pl": "die Isolierbänder",
+    "category": "objects",
+    "ur": "الیکٹریکل ٹیپ",
+    "source": "generated"
+  },
+  {
+    "de": "das Rad",
+    "en": "wheel",
+    "pos": "noun",
+    "pl": "die Räder",
+    "category": "transport",
+    "ur": "پہیہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Glatteis",
+    "en": "black ice",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "پھسلن",
+    "source": "generated"
+  },
+  {
+    "de": "die Aufführung",
+    "en": "performance",
+    "pos": "noun",
+    "pl": "die Aufführungen",
+    "category": "leisure",
+    "ur": "پرفارمنس",
+    "source": "generated"
+  },
+  {
+    "de": "selten",
+    "en": "rarely",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "کبھی کبھار",
+    "source": "generated"
+  },
+  {
+    "de": "die Spülmaschine",
+    "en": "dishwasher",
+    "pos": "noun",
+    "pl": "die Spülmaschinen",
+    "category": "home",
+    "ur": "برتن دھونے والی مشین",
+    "source": "generated"
+  },
+  {
+    "de": "der Fahrstuhl",
+    "en": "elevator",
+    "pos": "noun",
+    "pl": "die Fahrstühle",
+    "category": "places",
+    "ur": "لفٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Kümmel",
+    "en": "caraway",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "زیرہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Nabel",
+    "en": "navel",
+    "pos": "noun",
+    "pl": "die Nabel",
+    "category": "body",
+    "ur": "ناف",
+    "source": "generated"
+  },
+  {
+    "de": "der Aufsatz",
+    "en": "essay",
+    "pos": "noun",
+    "pl": "die Aufsätze",
+    "category": "school",
+    "ur": "مضمون نگاری",
+    "source": "generated"
+  },
+  {
+    "de": "der Kurier",
+    "en": "courier",
+    "pos": "noun",
+    "pl": "die Kuriere",
+    "category": "work",
+    "ur": "کورئیر",
+    "source": "generated"
+  },
+  {
+    "de": "der Datenschutz",
+    "en": "data protection",
+    "pos": "noun",
+    "pl": null,
+    "category": "technology",
+    "ur": "ڈیٹا پرائیویسی",
+    "source": "generated"
+  },
+  {
+    "de": "der Regenwald",
+    "en": "rainforest",
+    "pos": "noun",
+    "pl": "die Regenwälder",
+    "category": "places",
+    "ur": "بارش کا جنگل",
+    "source": "generated"
+  },
+  {
+    "de": "die Felge",
+    "en": "rim",
+    "pos": "noun",
+    "pl": "die Felgen",
+    "category": "transport",
+    "ur": "رِم",
+    "source": "generated"
+  },
+  {
+    "de": "die Probe",
+    "en": "rehearsal",
+    "pos": "noun",
+    "pl": "die Proben",
+    "category": "leisure",
+    "ur": "ریہرسل",
+    "source": "generated"
+  },
+  {
+    "de": "sauer",
+    "en": "sour",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "کھٹا",
+    "source": "generated"
+  },
+  {
+    "de": "der Gorilla",
+    "en": "gorilla",
+    "pos": "noun",
+    "pl": "die Gorillas",
+    "category": "animals",
+    "ur": "گوریلا",
+    "source": "generated"
+  },
+  {
+    "de": "die Taille",
+    "en": "waist",
+    "pos": "noun",
+    "pl": "die Taillen",
+    "category": "body",
+    "ur": "کمر",
+    "source": "generated"
+  },
+  {
+    "de": "die Zusammenfassung",
+    "en": "summary",
+    "pos": "noun",
+    "pl": "die Zusammenfassungen",
+    "category": "school",
+    "ur": "خلاصہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Wachmann",
+    "en": "security guard",
+    "pos": "noun",
+    "pl": "die Wachmänner",
+    "category": "work",
+    "ur": "گارڈ",
+    "source": "generated"
+  },
+  {
+    "de": "der Virus",
+    "en": "virus",
+    "pos": "noun",
+    "pl": "die Viren",
+    "category": "technology",
+    "ur": "وائرس",
+    "source": "generated"
+  },
+  {
+    "de": "die Savanne",
+    "en": "savannah",
+    "pos": "noun",
+    "pl": "die Savannen",
+    "category": "places",
+    "ur": "سوانا",
+    "source": "generated"
+  },
+  {
+    "de": "die Kupplung",
+    "en": "clutch",
+    "pos": "noun",
+    "pl": "die Kupplungen",
+    "category": "transport",
+    "ur": "کلچ",
+    "source": "generated"
+  },
+  {
+    "de": "der Reif",
+    "en": "hoarfrost",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "پالا",
+    "source": "generated"
+  },
+  {
+    "de": "der Auftritt",
+    "en": "appearance",
+    "pos": "noun",
+    "pl": "die Auftritte",
+    "category": "leisure",
+    "ur": "پرفارمنس",
+    "source": "generated"
+  },
+  {
+    "de": "salzig",
+    "en": "salty",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "نمکین",
+    "source": "generated"
+  },
+  {
+    "de": "damit",
+    "en": "so that",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "تاکہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Petersilie",
+    "en": "parsley",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "اجمود",
+    "source": "generated"
+  },
+  {
+    "de": "der Schimpanse",
+    "en": "chimpanzee",
+    "pos": "noun",
+    "pl": "die Schimpansen",
+    "category": "animals",
+    "ur": "چمپینزی",
+    "source": "generated"
+  },
+  {
+    "de": "das Becken",
+    "en": "pelvis",
+    "pos": "noun",
+    "pl": "die Becken",
+    "category": "body",
+    "ur": "پیڑو",
+    "source": "generated"
+  },
+  {
+    "de": "das Sieb",
+    "en": "sieve",
+    "pos": "noun",
+    "pl": "die Siebe",
+    "category": "home",
+    "ur": "چھلنی",
+    "source": "generated"
+  },
+  {
+    "de": "das Zitat",
+    "en": "quotation",
+    "pos": "noun",
+    "pl": "die Zitate",
+    "category": "school",
+    "ur": "اقتباس",
+    "source": "generated"
+  },
+  {
+    "de": "die künstliche Intelligenz",
+    "en": "artificial intelligence",
+    "pos": "noun",
+    "pl": null,
+    "category": "technology",
+    "ur": "مصنوعی ذہانت",
+    "source": "generated"
+  },
+  {
+    "de": "das Moor",
+    "en": "bog",
+    "pos": "noun",
+    "pl": "die Moore",
+    "category": "places",
+    "ur": "دلدل",
+    "source": "generated"
+  },
+  {
+    "de": "das Getriebe",
+    "en": "gearbox",
+    "pos": "noun",
+    "pl": "die Getriebe",
+    "category": "transport",
+    "ur": "گیئر باکس",
+    "source": "generated"
+  },
+  {
+    "de": "die Luftfeuchtigkeit",
+    "en": "humidity",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "نمی",
+    "source": "generated"
+  },
+  {
+    "de": "die Leinwand",
+    "en": "screen",
+    "pos": "noun",
+    "pl": "die Leinwände",
+    "category": "leisure",
+    "ur": "اسکرین",
+    "source": "generated"
+  },
+  {
+    "de": "bitter",
+    "en": "bitter",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "کڑوا",
+    "source": "generated"
+  },
+  {
+    "de": "klingen",
+    "en": "to sound",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "آواز آنا",
+    "source": "generated"
+  },
+  {
+    "de": "das Basilikum",
+    "en": "basil",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "تلسی",
+    "source": "generated"
+  },
+  {
+    "de": "das Lama",
+    "en": "llama",
+    "pos": "noun",
+    "pl": "die Lamas",
+    "category": "animals",
+    "ur": "لاما",
+    "source": "generated"
+  },
+  {
+    "de": "der Schneebesen",
+    "en": "whisk",
+    "pos": "noun",
+    "pl": "die Schneebesen",
+    "category": "home",
+    "ur": "وہسک",
+    "source": "generated"
+  },
+  {
+    "de": "das Stirnband",
+    "en": "headband",
+    "pos": "noun",
+    "pl": "die Stirnbänder",
+    "category": "clothes",
+    "ur": "سر کی پٹی",
+    "source": "generated"
+  },
+  {
+    "de": "der Schreibtisch",
+    "en": "desk",
+    "pos": "noun",
+    "pl": "die Schreibtische",
+    "category": "work",
+    "ur": "میز",
+    "source": "generated"
+  },
+  {
+    "de": "der Algorithmus",
+    "en": "algorithm",
+    "pos": "noun",
+    "pl": "die Algorithmen",
+    "category": "technology",
+    "ur": "الگورتھم",
+    "source": "generated"
+  },
+  {
+    "de": "die Oase",
+    "en": "oasis",
+    "pos": "noun",
+    "pl": "die Oasen",
+    "category": "places",
+    "ur": "نخلستان",
+    "source": "generated"
+  },
+  {
+    "de": "der Auspuff",
+    "en": "exhaust",
+    "pos": "noun",
+    "pl": "die Auspuffe",
+    "category": "transport",
+    "ur": "ایگزاسٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Luftdruck",
+    "en": "air pressure",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "ہوا کا دباؤ",
+    "source": "generated"
+  },
+  {
+    "de": "der Regisseur",
+    "en": "director",
+    "pos": "noun",
+    "pl": "die Regisseure",
+    "category": "leisure",
+    "ur": "ڈائریکٹر",
+    "source": "generated"
+  },
+  {
+    "de": "scharf",
+    "en": "spicy/sharp",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "تیز",
+    "source": "generated"
+  },
+  {
+    "de": "scheinen",
+    "en": "to seem/shine",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "لگنا",
+    "source": "generated"
+  },
+  {
+    "de": "der Oregano",
+    "en": "oregano",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "اوریگانو",
+    "source": "generated"
+  },
+  {
+    "de": "das Faultier",
+    "en": "sloth",
+    "pos": "noun",
+    "pl": "die Faultiere",
+    "category": "animals",
+    "ur": "سست جانور",
+    "source": "generated"
+  },
+  {
+    "de": "das Gelenk",
+    "en": "joint",
+    "pos": "noun",
+    "pl": "die Gelenke",
+    "category": "body",
+    "ur": "جوڑ",
+    "source": "generated"
+  },
+  {
+    "de": "das Nudelholz",
+    "en": "rolling pin",
+    "pos": "noun",
+    "pl": "die Nudelhölzer",
+    "category": "home",
+    "ur": "بیلن",
+    "source": "generated"
+  },
+  {
+    "de": "der Haargummi",
+    "en": "hair tie",
+    "pos": "noun",
+    "pl": "die Haargummis",
+    "category": "clothes",
+    "ur": "بالوں کا بینڈ",
+    "source": "generated"
+  },
+  {
+    "de": "die Fußnote",
+    "en": "footnote",
+    "pos": "noun",
+    "pl": "die Fußnoten",
+    "category": "school",
+    "ur": "حاشیہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Bürostuhl",
+    "en": "office chair",
+    "pos": "noun",
+    "pl": "die Bürostühle",
+    "category": "work",
+    "ur": "دفتری کرسی",
+    "source": "generated"
+  },
+  {
+    "de": "die Drohne",
+    "en": "drone",
+    "pos": "noun",
+    "pl": "die Drohnen",
+    "category": "technology",
+    "ur": "ڈرون",
+    "source": "generated"
+  },
+  {
+    "de": "die Düne",
+    "en": "dune",
+    "pos": "noun",
+    "pl": "die Dünen",
+    "category": "places",
+    "ur": "ریت کا ٹیلہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Kühler",
+    "en": "radiator",
+    "pos": "noun",
+    "pl": "die Kühler",
+    "category": "transport",
+    "ur": "ریڈی ایٹر",
+    "source": "generated"
+  },
+  {
+    "de": "wirken",
+    "en": "to have an effect",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "اثر کرنا",
+    "source": "generated"
+  },
+  {
+    "de": "der Rosmarin",
+    "en": "rosemary",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "روزمیری",
+    "source": "generated"
+  },
+  {
+    "de": "der Waschbär",
+    "en": "raccoon",
+    "pos": "noun",
+    "pl": "die Waschbären",
+    "category": "animals",
+    "ur": "راکون",
+    "source": "generated"
+  },
+  {
+    "de": "die Sehne",
+    "en": "tendon",
+    "pos": "noun",
+    "pl": "die Sehnen",
+    "category": "body",
+    "ur": "نس",
+    "source": "generated"
+  },
+  {
+    "de": "das Schneidebrett",
+    "en": "chopping board",
+    "pos": "noun",
+    "pl": "die Schneidebretter",
+    "category": "home",
+    "ur": "کٹنگ بورڈ",
+    "source": "generated"
+  },
+  {
+    "de": "das Inhaltsverzeichnis",
+    "en": "table of contents",
+    "pos": "noun",
+    "pl": "die Inhaltsverzeichnisse",
+    "category": "school",
+    "ur": "فہرست",
+    "source": "generated"
+  },
+  {
+    "de": "der Aktenschrank",
+    "en": "filing cabinet",
+    "pos": "noun",
+    "pl": "die Aktenschränke",
+    "category": "work",
+    "ur": "فائل کابینہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Konsole",
+    "en": "console",
+    "pos": "noun",
+    "pl": "die Konsolen",
+    "category": "technology",
+    "ur": "کنسول",
+    "source": "generated"
+  },
+  {
+    "de": "das Ufer",
+    "en": "bank/shore",
+    "pos": "noun",
+    "pl": "die Ufer",
+    "category": "places",
+    "ur": "کنارہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Zündkerze",
+    "en": "spark plug",
+    "pos": "noun",
+    "pl": "die Zündkerzen",
+    "category": "transport",
+    "ur": "سپارک پلگ",
+    "source": "generated"
+  },
+  {
+    "de": "die Handlung",
+    "en": "plot",
+    "pos": "noun",
+    "pl": "die Handlungen",
+    "category": "leisure",
+    "ur": "کہانی",
+    "source": "generated"
+  },
+  {
+    "de": "beliebt",
+    "en": "popular",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "مقبول",
+    "source": "generated"
+  },
+  {
+    "de": "also",
+    "en": "so",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "تو",
+    "source": "generated"
+  },
+  {
+    "de": "der Thymian",
+    "en": "thyme",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "تھائم",
+    "source": "generated"
+  },
+  {
+    "de": "das Knochenmark",
+    "en": "bone marrow",
+    "pos": "noun",
+    "pl": null,
+    "category": "body",
+    "ur": "ہڈی کا گودا",
+    "source": "generated"
+  },
+  {
+    "de": "die Waage",
+    "en": "scales",
+    "pos": "noun",
+    "pl": "die Waagen",
+    "category": "home",
+    "ur": "ترازو",
+    "source": "generated"
+  },
+  {
+    "de": "die Akte",
+    "en": "file",
+    "pos": "noun",
+    "pl": "die Akten",
+    "category": "work",
+    "ur": "فائل",
+    "source": "generated"
+  },
+  {
+    "de": "der Controller",
+    "en": "controller",
+    "pos": "noun",
+    "pl": "die Controller",
+    "category": "technology",
+    "ur": "کنٹرولر",
+    "source": "generated"
+  },
+  {
+    "de": "das Riff",
+    "en": "reef",
+    "pos": "noun",
+    "pl": "die Riffe",
+    "category": "places",
+    "ur": "مرجان کی چٹان",
+    "source": "generated"
+  },
+  {
+    "de": "das Kennzeichen",
+    "en": "number plate",
+    "pos": "noun",
+    "pl": "die Kennzeichen",
+    "category": "transport",
+    "ur": "نمبر پلیٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Hauptfigur",
+    "en": "main character",
+    "pos": "noun",
+    "pl": "die Hauptfiguren",
+    "category": "leisure",
+    "ur": "مرکزی کردار",
+    "source": "generated"
+  },
+  {
+    "de": "berühmt",
+    "en": "famous",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "مشہور",
+    "source": "generated"
+  },
+  {
+    "de": "geschehen",
+    "en": "to occur",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "ہونا",
+    "source": "generated"
+  },
+  {
+    "de": "der Seelöwe",
+    "en": "sea lion",
+    "pos": "noun",
+    "pl": "die Seelöwen",
+    "category": "animals",
+    "ur": "سمندری شیر",
+    "source": "generated"
+  },
+  {
+    "de": "die Schürze",
+    "en": "apron",
+    "pos": "noun",
+    "pl": "die Schürzen",
+    "category": "home",
+    "ur": "تہبند",
+    "source": "generated"
+  },
+  {
+    "de": "die Einleitung",
+    "en": "introduction",
+    "pos": "noun",
+    "pl": "die Einleitungen",
+    "category": "school",
+    "ur": "تمہید",
+    "source": "generated"
+  },
+  {
+    "de": "das Formular",
+    "en": "form",
+    "pos": "noun",
+    "pl": "die Formulare",
+    "category": "work",
+    "ur": "فارم",
+    "source": "generated"
+  },
+  {
+    "de": "die Webcam",
+    "en": "webcam",
+    "pos": "noun",
+    "pl": "die Webcams",
+    "category": "technology",
+    "ur": "ویب کیم",
+    "source": "generated"
+  },
+  {
+    "de": "der Kontinent",
+    "en": "continent",
+    "pos": "noun",
+    "pl": "die Kontinente",
+    "category": "places",
+    "ur": "براعظم",
+    "source": "generated"
+  },
+  {
+    "de": "die Panne",
+    "en": "breakdown",
+    "pos": "noun",
+    "pl": "die Pannen",
+    "category": "transport",
+    "ur": "خرابی",
+    "source": "generated"
+  },
+  {
+    "de": "das Drehbuch",
+    "en": "screenplay",
+    "pos": "noun",
+    "pl": "die Drehbücher",
+    "category": "leisure",
+    "ur": "اسکرپٹ",
+    "source": "generated"
+  },
+  {
+    "de": "schließlich",
+    "en": "finally",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "آخر میں",
+    "source": "generated"
+  },
+  {
+    "de": "der Safran",
+    "en": "saffron",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "زعفران",
+    "source": "generated"
+  },
+  {
+    "de": "das Walross",
+    "en": "walrus",
+    "pos": "noun",
+    "pl": "die Walrosse",
+    "category": "animals",
+    "ur": "والرس",
+    "source": "generated"
+  },
+  {
+    "de": "die Locke",
+    "en": "curl",
+    "pos": "noun",
+    "pl": "die Locken",
+    "category": "body",
+    "ur": "زلف",
+    "source": "generated"
+  },
+  {
+    "de": "der Putzlappen",
+    "en": "cleaning cloth",
+    "pos": "noun",
+    "pl": "die Putzlappen",
+    "category": "home",
+    "ur": "پونچھا",
+    "source": "generated"
+  },
+  {
+    "de": "der Schluss",
+    "en": "conclusion",
+    "pos": "noun",
+    "pl": "die Schlüsse",
+    "category": "school",
+    "ur": "اختتام",
+    "source": "generated"
+  },
+  {
+    "de": "der Antrag",
+    "en": "application",
+    "pos": "noun",
+    "pl": "die Anträge",
+    "category": "work",
+    "ur": "درخواست",
+    "source": "generated"
+  },
+  {
+    "de": "das Ladegerät",
+    "en": "charger",
+    "pos": "noun",
+    "pl": "die Ladegeräte",
+    "category": "technology",
+    "ur": "چارجر",
+    "source": "generated"
+  },
+  {
+    "de": "die Region",
+    "en": "region",
+    "pos": "noun",
+    "pl": "die Regionen",
+    "category": "places",
+    "ur": "علاقہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Abschleppdienst",
+    "en": "tow service",
+    "pos": "noun",
+    "pl": "die Abschleppdienste",
+    "category": "transport",
+    "ur": "ٹو ٹرک سروس",
+    "source": "generated"
+  },
+  {
+    "de": "der Platzregen",
+    "en": "downpour",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "موسلا دھار بارش",
+    "source": "generated"
+  },
+  {
+    "de": "der Roman",
+    "en": "novel",
+    "pos": "noun",
+    "pl": "die Romane",
+    "category": "leisure",
+    "ur": "ناول",
+    "source": "generated"
+  },
+  {
+    "de": "wachsen",
+    "en": "to grow",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "بڑھنا",
+    "note": "du wächst; er wächst",
+    "source": "generated"
+  },
+  {
+    "de": "man",
+    "en": "one/people",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کوئی",
+    "source": "generated"
+  },
+  {
+    "de": "der Curry",
+    "en": "curry",
+    "pos": "noun",
+    "pl": "die Currys",
+    "category": "food",
+    "ur": "کری",
+    "source": "generated"
+  },
+  {
+    "de": "der Schnurrbart",
+    "en": "moustache",
+    "pos": "noun",
+    "pl": "die Schnurrbärte",
+    "category": "body",
+    "ur": "مونچھ",
+    "source": "generated"
+  },
+  {
+    "de": "das Spülmittel",
+    "en": "washing-up liquid",
+    "pos": "noun",
+    "pl": "die Spülmittel",
+    "category": "home",
+    "ur": "ڈش واش",
+    "source": "generated"
+  },
+  {
+    "de": "die Zeile",
+    "en": "line",
+    "pos": "noun",
+    "pl": "die Zeilen",
+    "category": "school",
+    "ur": "سطر",
+    "source": "generated"
+  },
+  {
+    "de": "die Genehmigung",
+    "en": "approval",
+    "pos": "noun",
+    "pl": "die Genehmigungen",
+    "category": "work",
+    "ur": "منظوری",
+    "source": "generated"
+  },
+  {
+    "de": "die Provinz",
+    "en": "province",
+    "pos": "noun",
+    "pl": "die Provinzen",
+    "category": "places",
+    "ur": "صوبہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Unfall",
+    "en": "accident",
+    "pos": "noun",
+    "pl": "die Unfälle",
+    "category": "transport",
+    "ur": "حادثہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Schneesturm",
+    "en": "snowstorm",
+    "pos": "noun",
+    "pl": "die Schneestürme",
+    "category": "nature",
+    "ur": "برفانی طوفان",
+    "source": "generated"
+  },
+  {
+    "de": "die Erzählung",
+    "en": "short story",
+    "pos": "noun",
+    "pl": "die Erzählungen",
+    "category": "leisure",
+    "ur": "کہانی",
+    "source": "generated"
+  },
+  {
+    "de": "jedermann",
+    "en": "everyone",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "ہر کوئی",
+    "source": "generated"
+  },
+  {
+    "de": "der Seestern",
+    "en": "starfish",
+    "pos": "noun",
+    "pl": "die Seesterne",
+    "category": "animals",
+    "ur": "سمندری ستارہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Waschmittel",
+    "en": "laundry detergent",
+    "pos": "noun",
+    "pl": "die Waschmittel",
+    "category": "home",
+    "ur": "واشنگ پاؤڈر",
+    "source": "generated"
+  },
+  {
+    "de": "die Unterschrift",
+    "en": "signature",
+    "pos": "noun",
+    "pl": "die Unterschriften",
+    "category": "work",
+    "ur": "دستخط",
+    "source": "generated"
+  },
+  {
+    "de": "der Bezirk",
+    "en": "district",
+    "pos": "noun",
+    "pl": "die Bezirke",
+    "category": "places",
+    "ur": "ضلع",
+    "source": "generated"
+  },
+  {
+    "de": "die Geschwindigkeit",
+    "en": "speed",
+    "pos": "noun",
+    "pl": "die Geschwindigkeiten",
+    "category": "transport",
+    "ur": "رفتار",
+    "source": "generated"
+  },
+  {
+    "de": "das Unwetter",
+    "en": "severe weather",
+    "pos": "noun",
+    "pl": "die Unwetter",
+    "category": "nature",
+    "ur": "طوفانی موسم",
+    "source": "generated"
+  },
+  {
+    "de": "das Gedicht",
+    "en": "poem",
+    "pos": "noun",
+    "pl": "die Gedichte",
+    "category": "leisure",
+    "ur": "نظم",
+    "source": "generated"
+  },
+  {
+    "de": "töten",
+    "en": "to kill",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "قتل کرنا",
+    "source": "generated"
+  },
+  {
+    "de": "irgendwer",
+    "en": "anyone",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کوئی نہ کوئی",
+    "source": "generated"
+  },
+  {
+    "de": "der Seeigel",
+    "en": "sea urchin",
+    "pos": "noun",
+    "pl": "die Seeigel",
+    "category": "animals",
+    "ur": "سمندری ارچن",
+    "source": "generated"
+  },
+  {
+    "de": "der Wäscheständer",
+    "en": "drying rack",
+    "pos": "noun",
+    "pl": "die Wäscheständer",
+    "category": "home",
+    "ur": "کپڑے خشک کرنے کا اسٹینڈ",
+    "source": "generated"
+  },
+  {
+    "de": "die Silbe",
+    "en": "syllable",
+    "pos": "noun",
+    "pl": "die Silben",
+    "category": "school",
+    "ur": "ہجا",
+    "source": "generated"
+  },
+  {
+    "de": "der Stempel",
+    "en": "stamp",
+    "pos": "noun",
+    "pl": "die Stempel",
+    "category": "work",
+    "ur": "مہر",
+    "source": "generated"
+  },
+  {
+    "de": "die Gemeinde",
+    "en": "municipality",
+    "pos": "noun",
+    "pl": "die Gemeinden",
+    "category": "places",
+    "ur": "میونسپلٹی",
+    "source": "generated"
+  },
+  {
+    "de": "das Tempolimit",
+    "en": "speed limit",
+    "pos": "noun",
+    "pl": "die Tempolimits",
+    "category": "transport",
+    "ur": "رفتار کی حد",
+    "source": "generated"
+  },
+  {
+    "de": "das Thermometer",
+    "en": "thermometer",
+    "pos": "noun",
+    "pl": "die Thermometer",
+    "category": "nature",
+    "ur": "تھرمامیٹر",
+    "source": "generated"
+  },
+  {
+    "de": "der Autor",
+    "en": "author",
+    "pos": "noun",
+    "pl": "die Autoren",
+    "category": "leisure",
+    "ur": "مصنف",
+    "source": "generated"
+  },
+  {
+    "de": "verletzt",
+    "en": "injured",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "زخمی",
+    "source": "generated"
+  },
+  {
+    "de": "retten",
+    "en": "to save",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "بچانا",
+    "source": "generated"
+  },
+  {
+    "de": "irgendetwas",
+    "en": "anything",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کچھ نہ کچھ",
+    "source": "generated"
+  },
+  {
+    "de": "die Aprikose",
+    "en": "apricot",
+    "pos": "noun",
+    "pl": "die Aprikosen",
+    "category": "food",
+    "ur": "خوبانی",
+    "source": "generated"
+  },
+  {
+    "de": "die Auster",
+    "en": "oyster",
+    "pos": "noun",
+    "pl": "die Austern",
+    "category": "animals",
+    "ur": "اوائسٹر",
+    "source": "generated"
+  },
+  {
+    "de": "das Bügelbrett",
+    "en": "ironing board",
+    "pos": "noun",
+    "pl": "die Bügelbretter",
+    "category": "home",
+    "ur": "استری بورڈ",
+    "source": "generated"
+  },
+  {
+    "de": "die Tabelle",
+    "en": "table",
+    "pos": "noun",
+    "pl": "die Tabellen",
+    "category": "school",
+    "ur": "جدول",
+    "source": "generated"
+  },
+  {
+    "de": "die Kopie",
+    "en": "copy",
+    "pos": "noun",
+    "pl": "die Kopien",
+    "category": "work",
+    "ur": "نقل",
+    "source": "generated"
+  },
+  {
+    "de": "die Kleinstadt",
+    "en": "small town",
+    "pos": "noun",
+    "pl": "die Kleinstädte",
+    "category": "places",
+    "ur": "چھوٹا شہر",
+    "source": "generated"
+  },
+  {
+    "de": "die Jahreszeit",
+    "en": "season",
+    "pos": "noun",
+    "pl": "die Jahreszeiten",
+    "category": "nature",
+    "ur": "موسم",
+    "source": "generated"
+  },
+  {
+    "de": "die Autorin",
+    "en": "female author",
+    "pos": "noun",
+    "pl": "die Autorinnen",
+    "category": "leisure",
+    "ur": "مصنفہ",
+    "source": "generated"
+  },
+  {
+    "de": "verletzen",
+    "en": "to injure",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "زخمی کرنا",
+    "source": "generated"
+  },
+  {
+    "de": "selbst",
+    "en": "self/even",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "خود",
+    "source": "generated"
+  },
+  {
+    "de": "der Roggen",
+    "en": "rye",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "رائی",
+    "source": "generated"
+  },
+  {
+    "de": "das Diagramm",
+    "en": "diagram",
+    "pos": "noun",
+    "pl": "die Diagramme",
+    "category": "school",
+    "ur": "ڈایاگرام",
+    "source": "generated"
+  },
+  {
+    "de": "der Beamer",
+    "en": "projector",
+    "pos": "noun",
+    "pl": "die Beamer",
+    "category": "work",
+    "ur": "پروجیکٹر",
+    "source": "generated"
+  },
+  {
+    "de": "die Großstadt",
+    "en": "big city",
+    "pos": "noun",
+    "pl": "die Großstädte",
+    "category": "places",
+    "ur": "بڑا شہر",
+    "source": "generated"
+  },
+  {
+    "de": "der Strauch",
+    "en": "shrub",
+    "pos": "noun",
+    "pl": "die Sträucher",
+    "category": "nature",
+    "ur": "جھاڑی",
+    "source": "generated"
+  },
+  {
+    "de": "der Verlag",
+    "en": "publisher",
+    "pos": "noun",
+    "pl": "die Verlage",
+    "category": "leisure",
+    "ur": "پبلشر",
+    "source": "generated"
+  },
+  {
+    "de": "nirgendwo",
+    "en": "nowhere",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "کہیں نہیں",
+    "source": "generated"
+  },
+  {
+    "de": "heilen",
+    "en": "to heal",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "شفا دینا",
+    "source": "generated"
+  },
+  {
+    "de": "einander",
+    "en": "each other",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "ایک دوسرے",
+    "source": "generated"
+  },
+  {
+    "de": "der Aal",
+    "en": "eel",
+    "pos": "noun",
+    "pl": "die Aale",
+    "category": "animals",
+    "ur": "بام مچھلی",
+    "source": "generated"
+  },
+  {
+    "de": "die Formel",
+    "en": "formula",
+    "pos": "noun",
+    "pl": "die Formeln",
+    "category": "school",
+    "ur": "فارمولا",
+    "source": "generated"
+  },
+  {
+    "de": "das Whiteboard",
+    "en": "whiteboard",
+    "pos": "noun",
+    "pl": "die Whiteboards",
+    "category": "work",
+    "ur": "وائٹ بورڈ",
+    "source": "generated"
+  },
+  {
+    "de": "die Hauptstadt",
+    "en": "capital",
+    "pos": "noun",
+    "pl": "die Hauptstädte",
+    "category": "places",
+    "ur": "دارالحکومت",
+    "source": "generated"
+  },
+  {
+    "de": "die Rose",
+    "en": "rose",
+    "pos": "noun",
+    "pl": "die Rosen",
+    "category": "nature",
+    "ur": "گلاب",
+    "source": "generated"
+  },
+  {
+    "de": "die Auflage",
+    "en": "edition",
+    "pos": "noun",
+    "pl": "die Auflagen",
+    "category": "leisure",
+    "ur": "ایڈیشن",
+    "source": "generated"
+  },
+  {
+    "de": "weinen",
+    "en": "to cry",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "رونا",
+    "source": "generated"
+  },
+  {
+    "de": "mich",
+    "en": "me",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "مجھے",
+    "source": "generated"
+  },
+  {
+    "de": "die Limette",
+    "en": "lime",
+    "pos": "noun",
+    "pl": "die Limetten",
+    "category": "food",
+    "ur": "لیموں",
+    "source": "generated"
+  },
+  {
+    "de": "der Karpfen",
+    "en": "carp",
+    "pos": "noun",
+    "pl": "die Karpfen",
+    "category": "animals",
+    "ur": "کارپ",
+    "source": "generated"
+  },
+  {
+    "de": "die Gießkanne",
+    "en": "watering can",
+    "pos": "noun",
+    "pl": "die Gießkannen",
+    "category": "home",
+    "ur": "پانی دینے کی کنستر",
+    "source": "generated"
+  },
+  {
+    "de": "die Gleichung",
+    "en": "equation",
+    "pos": "noun",
+    "pl": "die Gleichungen",
+    "category": "school",
+    "ur": "مساوات",
+    "source": "generated"
+  },
+  {
+    "de": "die Büroklammer",
+    "en": "paper clip",
+    "pos": "noun",
+    "pl": "die Büroklammern",
+    "category": "work",
+    "ur": "پیپر کلپ",
+    "source": "generated"
+  },
+  {
+    "de": "die Altstadt",
+    "en": "old town",
+    "pos": "noun",
+    "pl": "die Altstädte",
+    "category": "places",
+    "ur": "پرانا شہر",
+    "source": "generated"
+  },
+  {
+    "de": "die Tulpe",
+    "en": "tulip",
+    "pos": "noun",
+    "pl": "die Tulpen",
+    "category": "nature",
+    "ur": "گل لالہ",
+    "source": "generated"
+  },
+  {
+    "de": "weg",
+    "en": "away",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "دور",
+    "source": "generated"
+  },
+  {
+    "de": "dich",
+    "en": "you",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "تمہیں",
+    "source": "generated"
+  },
+  {
+    "de": "die Forelle",
+    "en": "trout",
+    "pos": "noun",
+    "pl": "die Forellen",
+    "category": "animals",
+    "ur": "ٹراؤٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Rasenmäher",
+    "en": "lawnmower",
+    "pos": "noun",
+    "pl": "die Rasenmäher",
+    "category": "home",
+    "ur": "لان موور",
+    "source": "generated"
+  },
+  {
+    "de": "der Beweis",
+    "en": "proof",
+    "pos": "noun",
+    "pl": "die Beweise",
+    "category": "school",
+    "ur": "ثبوت",
+    "source": "generated"
+  },
+  {
+    "de": "der Tacker",
+    "en": "stapler",
+    "pos": "noun",
+    "pl": "die Tacker",
+    "category": "work",
+    "ur": "اسٹیپلر",
+    "source": "generated"
+  },
+  {
+    "de": "die Sonnenblume",
+    "en": "sunflower",
+    "pos": "noun",
+    "pl": "die Sonnenblumen",
+    "category": "nature",
+    "ur": "سورج مکھی",
+    "source": "generated"
+  },
+  {
+    "de": "beschäftigt",
+    "en": "busy",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "مصروف",
+    "source": "generated"
+  },
+  {
+    "de": "lächeln",
+    "en": "to smile",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "مسکرانا",
+    "source": "generated"
+  },
+  {
+    "de": "ihn",
+    "en": "him",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "اسے",
+    "source": "generated"
+  },
+  {
+    "de": "der Frischkäse",
+    "en": "cream cheese",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "کریم چیز",
+    "source": "generated"
+  },
+  {
+    "de": "der Hecht",
+    "en": "pike",
+    "pos": "noun",
+    "pl": "die Hechte",
+    "category": "animals",
+    "ur": "پائیک",
+    "source": "generated"
+  },
+  {
+    "de": "die Schaufel",
+    "en": "shovel",
+    "pos": "noun",
+    "pl": "die Schaufeln",
+    "category": "home",
+    "ur": "بیلچہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Stadtrand",
+    "en": "outskirts",
+    "pos": "noun",
+    "pl": "die Stadtränder",
+    "category": "places",
+    "ur": "شہر کا کنارہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Gänseblümchen",
+    "en": "daisy",
+    "pos": "noun",
+    "pl": "die Gänseblümchen",
+    "category": "nature",
+    "ur": "ڈیزی",
+    "source": "generated"
+  },
+  {
+    "de": "wecken",
+    "en": "to wake someone",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "جگانا",
+    "source": "generated"
+  },
+  {
+    "de": "uns",
+    "en": "us",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "ہمیں",
+    "source": "generated"
+  },
+  {
+    "de": "die Schlagsahne",
+    "en": "whipped cream",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "وہپنگ کریم",
+    "source": "generated"
+  },
+  {
+    "de": "der Spatz",
+    "en": "sparrow",
+    "pos": "noun",
+    "pl": "die Spatzen",
+    "category": "animals",
+    "ur": "چڑیا",
+    "source": "generated"
+  },
+  {
+    "de": "der Spaten",
+    "en": "spade",
+    "pos": "noun",
+    "pl": "die Spaten",
+    "category": "home",
+    "ur": "پھاوڑا",
+    "source": "generated"
+  },
+  {
+    "de": "der Locher",
+    "en": "hole punch",
+    "pos": "noun",
+    "pl": "die Locher",
+    "category": "work",
+    "ur": "پنچ مشین",
+    "source": "generated"
+  },
+  {
+    "de": "die Lilie",
+    "en": "lily",
+    "pos": "noun",
+    "pl": "die Lilien",
+    "category": "nature",
+    "ur": "سوسن",
+    "source": "generated"
+  },
+  {
+    "de": "euch",
+    "en": "you (pl)",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "تمہیں",
+    "source": "generated"
+  },
+  {
+    "de": "die Kondensmilch",
+    "en": "condensed milk",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "گاڑھا دودھ",
+    "source": "generated"
+  },
+  {
+    "de": "die Amsel",
+    "en": "blackbird",
+    "pos": "noun",
+    "pl": "die Amseln",
+    "category": "animals",
+    "ur": "بلیک برڈ",
+    "source": "generated"
+  },
+  {
+    "de": "die Harke",
+    "en": "rake",
+    "pos": "noun",
+    "pl": "die Harken",
+    "category": "home",
+    "ur": "ریک",
+    "source": "generated"
+  },
+  {
+    "de": "das Protokoll",
+    "en": "minutes",
+    "pos": "noun",
+    "pl": "die Protokolle",
+    "category": "work",
+    "ur": "منٹس",
+    "source": "generated"
+  },
+  {
+    "de": "die Orchidee",
+    "en": "orchid",
+    "pos": "noun",
+    "pl": "die Orchideen",
+    "category": "nature",
+    "ur": "اورکڈ",
+    "source": "generated"
+  },
+  {
+    "de": "ihnen",
+    "en": "them",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "انہیں",
+    "source": "generated"
+  },
+  {
+    "de": "der Blumentopf",
+    "en": "flower pot",
+    "pos": "noun",
+    "pl": "die Blumentöpfe",
+    "category": "home",
+    "ur": "گملہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Entwurf",
+    "en": "draft",
+    "pos": "noun",
+    "pl": "die Entwürfe",
+    "category": "work",
+    "ur": "ڈرافٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Friedhof",
+    "en": "cemetery",
+    "pos": "noun",
+    "pl": "die Friedhöfe",
+    "category": "places",
+    "ur": "قبرستان",
+    "source": "generated"
+  },
+  {
+    "de": "der Lavendel",
+    "en": "lavender",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "لیوینڈر",
+    "source": "generated"
+  },
+  {
+    "de": "gleich",
+    "en": "same",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "یکساں",
+    "source": "generated"
+  },
+  {
+    "de": "anders",
+    "en": "differently",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "مختلف طور پر",
+    "source": "generated"
+  },
+  {
+    "de": "mir",
+    "en": "to me",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "مجھے",
+    "source": "generated"
+  },
+  {
+    "de": "die Mandel",
+    "en": "almond",
+    "pos": "noun",
+    "pl": "die Mandeln",
+    "category": "food",
+    "ur": "بادام",
+    "source": "generated"
+  },
+  {
+    "de": "der Rabe",
+    "en": "raven",
+    "pos": "noun",
+    "pl": "die Raben",
+    "category": "animals",
+    "ur": "کوے",
+    "source": "generated"
+  },
+  {
+    "de": "der Dünger",
+    "en": "fertiliser",
+    "pos": "noun",
+    "pl": "die Dünger",
+    "category": "home",
+    "ur": "کھاد",
+    "source": "generated"
+  },
+  {
+    "de": "die Vorlage",
+    "en": "template",
+    "pos": "noun",
+    "pl": "die Vorlagen",
+    "category": "work",
+    "ur": "ٹیمپلیٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Minze",
+    "en": "mint",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "پودینہ",
+    "source": "generated"
+  },
+  {
+    "de": "dir",
+    "en": "to you",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "تمہیں",
+    "source": "generated"
+  },
+  {
+    "de": "das Lammfleisch",
+    "en": "lamb",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "بھیڑ کا گوشت",
+    "source": "generated"
+  },
+  {
+    "de": "die Elster",
+    "en": "magpie",
+    "pos": "noun",
+    "pl": "die Elstern",
+    "category": "animals",
+    "ur": "میگپائی",
+    "source": "generated"
+  },
+  {
+    "de": "das Gewächshaus",
+    "en": "greenhouse",
+    "pos": "noun",
+    "pl": "die Gewächshäuser",
+    "category": "home",
+    "ur": "گرین ہاؤس",
+    "source": "generated"
+  },
+  {
+    "de": "die Präsentation",
+    "en": "presentation",
+    "pos": "noun",
+    "pl": "die Präsentationen",
+    "category": "work",
+    "ur": "پریزنٹیشن",
+    "source": "generated"
+  },
+  {
+    "de": "der Flohmarkt",
+    "en": "flea market",
+    "pos": "noun",
+    "pl": "die Flohmärkte",
+    "category": "places",
+    "ur": "گھریلو سامان کا بازار",
+    "source": "generated"
+  },
+  {
+    "de": "liegen",
+    "en": "to lie (be lying)",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "لیٹا ہونا",
+    "source": "generated"
+  },
+  {
+    "de": "ihm",
+    "en": "to him",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "اسے",
+    "source": "generated"
+  },
+  {
+    "de": "der Specht",
+    "en": "woodpecker",
+    "pos": "noun",
+    "pl": "die Spechte",
+    "category": "animals",
+    "ur": "ہدہد",
+    "source": "generated"
+  },
+  {
+    "de": "der Teich",
+    "en": "pond",
+    "pos": "noun",
+    "pl": "die Teiche",
+    "category": "home",
+    "ur": "تالاب",
+    "source": "generated"
+  },
+  {
+    "de": "der Vortrag",
+    "en": "talk",
+    "pos": "noun",
+    "pl": "die Vorträge",
+    "category": "work",
+    "ur": "لیکچر",
+    "source": "generated"
+  },
+  {
+    "de": "der Tabak",
+    "en": "tobacco",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "تمباکو",
+    "source": "generated"
+  },
+  {
+    "de": "hoffentlich",
+    "en": "hopefully",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "امید ہے",
+    "source": "generated"
+  },
+  {
+    "de": "die Schulung",
+    "en": "training",
+    "pos": "noun",
+    "pl": "die Schulungen",
+    "category": "work",
+    "ur": "تربیت",
+    "source": "generated"
+  },
+  {
+    "de": "die Eiche",
+    "en": "oak",
+    "pos": "noun",
+    "pl": "die Eichen",
+    "category": "nature",
+    "ur": "بلوط",
+    "source": "generated"
+  },
+  {
+    "de": "unwichtig",
+    "en": "unimportant",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "غیر اہم",
+    "source": "generated"
+  },
+  {
+    "de": "sicherlich",
+    "en": "surely",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "یقیناً",
+    "source": "generated"
+  },
+  {
+    "de": "der Storch",
+    "en": "stork",
+    "pos": "noun",
+    "pl": "die Störche",
+    "category": "animals",
+    "ur": "سارس",
+    "source": "generated"
+  },
+  {
+    "de": "die Fortbildung",
+    "en": "further training",
+    "pos": "noun",
+    "pl": "die Fortbildungen",
+    "category": "work",
+    "ur": "مزید تربیت",
+    "source": "generated"
+  },
+  {
+    "de": "die Birke",
+    "en": "birch",
+    "pos": "noun",
+    "pl": "die Birken",
+    "category": "nature",
+    "ur": "برچ",
+    "source": "generated"
+  },
+  {
+    "de": "der Reiher",
+    "en": "heron",
+    "pos": "noun",
+    "pl": "die Reiher",
+    "category": "animals",
+    "ur": "بگلا",
+    "source": "generated"
+  },
+  {
+    "de": "die Karriere",
+    "en": "career",
+    "pos": "noun",
+    "pl": "die Karrieren",
+    "category": "work",
+    "ur": "کیریئر",
+    "source": "generated"
+  },
+  {
+    "de": "die Tanne",
+    "en": "fir",
+    "pos": "noun",
+    "pl": "die Tannen",
+    "category": "nature",
+    "ur": "فر",
+    "source": "generated"
+  },
+  {
+    "de": "bereits",
+    "en": "already",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "پہلے ہی",
+    "source": "generated"
+  },
+  {
+    "de": "werfen",
+    "en": "to throw",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "پھینکنا",
+    "source": "generated"
+  },
+  {
+    "de": "das Steak",
+    "en": "steak",
+    "pos": "noun",
+    "pl": "die Steaks",
+    "category": "food",
+    "ur": "اسٹیک",
+    "source": "generated"
+  },
+  {
+    "de": "der Pelikan",
+    "en": "pelican",
+    "pos": "noun",
+    "pl": "die Pelikane",
+    "category": "animals",
+    "ur": "پیلیکن",
+    "source": "generated"
+  },
+  {
+    "de": "die Beförderung",
+    "en": "promotion",
+    "pos": "noun",
+    "pl": "die Beförderungen",
+    "category": "work",
+    "ur": "ترقی",
+    "source": "generated"
+  },
+  {
+    "de": "die Kiefer",
+    "en": "pine",
+    "pos": "noun",
+    "pl": "die Kiefern",
+    "category": "nature",
+    "ur": "پائن",
+    "source": "generated"
+  },
+  {
+    "de": "kompliziert",
+    "en": "complicated",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "پیچیدہ",
+    "source": "generated"
+  },
+  {
+    "de": "morgens",
+    "en": "in the morning",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "صبح",
+    "source": "generated"
+  },
+  {
+    "de": "fangen",
+    "en": "to catch",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "پکڑنا",
+    "source": "generated"
+  },
+  {
+    "de": "die Frikadelle",
+    "en": "meatball",
+    "pos": "noun",
+    "pl": "die Frikadellen",
+    "category": "food",
+    "ur": "کوفتہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Pinguin",
+    "en": "penguin",
+    "pos": "noun",
+    "pl": "die Pinguine",
+    "category": "animals",
+    "ur": "پینگوئن",
+    "source": "generated"
+  },
+  {
+    "de": "die Gehaltserhöhung",
+    "en": "pay rise",
+    "pos": "noun",
+    "pl": "die Gehaltserhöhungen",
+    "category": "work",
+    "ur": "تنخواہ میں اضافہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Geldautomat",
+    "en": "cash machine",
+    "pos": "noun",
+    "pl": "die Geldautomaten",
+    "category": "places",
+    "ur": "اے ٹی ایم",
+    "source": "generated"
+  },
+  {
+    "de": "die Palme",
+    "en": "palm",
+    "pos": "noun",
+    "pl": "die Palmen",
+    "category": "nature",
+    "ur": "کھجور کا درخت",
+    "source": "generated"
+  },
+  {
+    "de": "modern",
+    "en": "modern",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "جدید",
+    "source": "generated"
+  },
+  {
+    "de": "mittags",
+    "en": "at noon",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "دوپہر",
+    "source": "generated"
+  },
+  {
+    "de": "halten",
+    "en": "to hold",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "تھامنا",
+    "note": "du hältst; er hält",
+    "source": "generated"
+  },
+  {
+    "de": "das Schnitzel",
+    "en": "schnitzel",
+    "pos": "noun",
+    "pl": "die Schnitzel",
+    "category": "food",
+    "ur": "شنٹزل",
+    "source": "generated"
+  },
+  {
+    "de": "der Strauß",
+    "en": "ostrich",
+    "pos": "noun",
+    "pl": "die Strauße",
+    "category": "animals",
+    "ur": "شتر مرغ",
+    "source": "generated"
+  },
+  {
+    "de": "der Bonus",
+    "en": "bonus",
+    "pos": "noun",
+    "pl": "die Boni",
+    "category": "work",
+    "ur": "بونس",
+    "source": "generated"
+  },
+  {
+    "de": "der Ahorn",
+    "en": "maple",
+    "pos": "noun",
+    "pl": "die Ahorne",
+    "category": "nature",
+    "ur": "میپل",
+    "source": "generated"
+  },
+  {
+    "de": "traditionell",
+    "en": "traditional",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "روایتی",
+    "source": "generated"
+  },
+  {
+    "de": "abends",
+    "en": "in the evening",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "شام",
+    "source": "generated"
+  },
+  {
+    "de": "entlang",
+    "en": "along",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "ساتھ ساتھ",
+    "source": "generated"
+  },
+  {
+    "de": "die Überstunde",
+    "en": "overtime hour",
+    "pos": "noun",
+    "pl": "die Überstunden",
+    "category": "work",
+    "ur": "اوور ٹائم",
+    "source": "generated"
+  },
+  {
+    "de": "die Kastanie",
+    "en": "chestnut",
+    "pos": "noun",
+    "pl": "die Kastanien",
+    "category": "nature",
+    "ur": "شاہ بلوط",
+    "source": "generated"
+  },
+  {
+    "de": "international",
+    "en": "international",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "بین الاقوامی",
+    "source": "generated"
+  },
+  {
+    "de": "nachts",
+    "en": "at night",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "رات",
+    "source": "generated"
+  },
+  {
+    "de": "ziehen",
+    "en": "to pull",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "کھینچنا",
+    "source": "generated"
+  },
+  {
+    "de": "gegenüber",
+    "en": "opposite",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "سامنے",
+    "source": "generated"
+  },
+  {
+    "de": "die Muschel",
+    "en": "mussel",
+    "pos": "noun",
+    "pl": "die Muscheln",
+    "category": "food",
+    "ur": "سیپ",
+    "source": "generated"
+  },
+  {
+    "de": "der Habicht",
+    "en": "hawk",
+    "pos": "noun",
+    "pl": "die Habichte",
+    "category": "animals",
+    "ur": "باز",
+    "source": "generated"
+  },
+  {
+    "de": "die Rente",
+    "en": "pension",
+    "pos": "noun",
+    "pl": "die Renten",
+    "category": "work",
+    "ur": "پنشن",
+    "source": "generated"
+  },
+  {
+    "de": "die Reinigung",
+    "en": "dry cleaner",
+    "pos": "noun",
+    "pl": "die Reinigungen",
+    "category": "places",
+    "ur": "ڈرائی کلینر",
+    "source": "generated"
+  },
+  {
+    "de": "das Moos",
+    "en": "moss",
+    "pos": "noun",
+    "pl": "die Moose",
+    "category": "nature",
+    "ur": "کائی",
+    "source": "generated"
+  },
+  {
+    "de": "praktisch",
+    "en": "practical",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "عملی",
+    "source": "generated"
+  },
+  {
+    "de": "übermorgen",
+    "en": "day after tomorrow",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "پرسوں",
+    "source": "generated"
+  },
+  {
+    "de": "der Tintenfisch",
+    "en": "squid",
+    "pos": "noun",
+    "pl": "die Tintenfische",
+    "category": "food",
+    "ur": "سکویڈ",
+    "source": "generated"
+  },
+  {
+    "de": "die Meise",
+    "en": "tit",
+    "pos": "noun",
+    "pl": "die Meisen",
+    "category": "animals",
+    "ur": "ٹٹی",
+    "source": "generated"
+  },
+  {
+    "de": "die Einstellung",
+    "en": "hiring",
+    "pos": "noun",
+    "pl": "die Einstellungen",
+    "category": "work",
+    "ur": "بھرتی",
+    "source": "generated"
+  },
+  {
+    "de": "das Fitnessstudio",
+    "en": "gym",
+    "pos": "noun",
+    "pl": "die Fitnessstudios",
+    "category": "places",
+    "ur": "جم",
+    "source": "generated"
+  },
+  {
+    "de": "der Farn",
+    "en": "fern",
+    "pos": "noun",
+    "pl": "die Farne",
+    "category": "nature",
+    "ur": "فرن",
+    "source": "generated"
+  },
+  {
+    "de": "theoretisch",
+    "en": "theoretical",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "نظریاتی",
+    "source": "generated"
+  },
+  {
+    "de": "vorgestern",
+    "en": "day before yesterday",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "پرسوں پہلے",
+    "source": "generated"
+  },
+  {
+    "de": "drehen",
+    "en": "to turn",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "گھمانا",
+    "source": "generated"
+  },
+  {
+    "de": "der Fink",
+    "en": "finch",
+    "pos": "noun",
+    "pl": "die Finken",
+    "category": "animals",
+    "ur": "فنچ",
+    "source": "generated"
+  },
+  {
+    "de": "der Arbeitsvertrag",
+    "en": "employment contract",
+    "pos": "noun",
+    "pl": "die Arbeitsverträge",
+    "category": "work",
+    "ur": "ملازمت کا معاہدہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Unkraut",
+    "en": "weed",
+    "pos": "noun",
+    "pl": "die Unkräuter",
+    "category": "nature",
+    "ur": "جڑی بوٹی",
+    "source": "generated"
+  },
+  {
+    "de": "tagsüber",
+    "en": "during the day",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "دن کے وقت",
+    "source": "generated"
+  },
+  {
+    "de": "die Nachtigall",
+    "en": "nightingale",
+    "pos": "noun",
+    "pl": "die Nachtigallen",
+    "category": "animals",
+    "ur": "بلبل",
+    "source": "generated"
+  },
+  {
+    "de": "die Arbeitszeit",
+    "en": "working hours",
+    "pos": "noun",
+    "pl": "die Arbeitszeiten",
+    "category": "work",
+    "ur": "کام کے اوقات",
+    "source": "generated"
+  },
+  {
+    "de": "die Galerie",
+    "en": "gallery",
+    "pos": "noun",
+    "pl": "die Galerien",
+    "category": "places",
+    "ur": "گیلری",
+    "source": "generated"
+  },
+  {
+    "de": "der Dorn",
+    "en": "thorn",
+    "pos": "noun",
+    "pl": "die Dornen",
+    "category": "nature",
+    "ur": "کانٹا",
+    "source": "generated"
+  },
+  {
+    "de": "künstlich",
+    "en": "artificial",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "مصنوعی",
+    "source": "generated"
+  },
+  {
+    "de": "vormittags",
+    "en": "in the morning",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "صبح کو",
+    "source": "generated"
+  },
+  {
+    "de": "die Sardine",
+    "en": "sardine",
+    "pos": "noun",
+    "pl": "die Sardinen",
+    "category": "food",
+    "ur": "سارڈین",
+    "source": "generated"
+  },
+  {
+    "de": "der Kanarienvogel",
+    "en": "canary",
+    "pos": "noun",
+    "pl": "die Kanarienvögel",
+    "category": "animals",
+    "ur": "کناری",
+    "source": "generated"
+  },
+  {
+    "de": "der Arbeitsplatz",
+    "en": "workplace",
+    "pos": "noun",
+    "pl": "die Arbeitsplätze",
+    "category": "work",
+    "ur": "کام کی جگہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Vergnügungspark",
+    "en": "amusement park",
+    "pos": "noun",
+    "pl": "die Vergnügungsparks",
+    "category": "places",
+    "ur": "تفریحی پارک",
+    "source": "generated"
+  },
+  {
+    "de": "der Stängel",
+    "en": "stem",
+    "pos": "noun",
+    "pl": "die Stängel",
+    "category": "nature",
+    "ur": "تنہ",
+    "source": "generated"
+  },
+  {
+    "de": "nachmittags",
+    "en": "in the afternoon",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "دوپہر کو",
+    "source": "generated"
+  },
+  {
+    "de": "bis",
+    "en": "until",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "تک",
+    "source": "generated"
+  },
+  {
+    "de": "der Wellensittich",
+    "en": "budgerigar",
+    "pos": "noun",
+    "pl": "die Wellensittiche",
+    "category": "animals",
+    "ur": "پیراکیٹ",
+    "source": "generated"
+  },
+  {
+    "de": "die Arbeitslosigkeit",
+    "en": "unemployment",
+    "pos": "noun",
+    "pl": null,
+    "category": "work",
+    "ur": "بے روزگاری",
+    "source": "generated"
+  },
+  {
+    "de": "das Gefängnis",
+    "en": "prison",
+    "pos": "noun",
+    "pl": "die Gefängnisse",
+    "category": "places",
+    "ur": "جیل",
+    "source": "generated"
+  },
+  {
+    "de": "das Blütenblatt",
+    "en": "petal",
+    "pos": "noun",
+    "pl": "die Blütenblätter",
+    "category": "nature",
+    "ur": "پھول کی پتی",
+    "source": "generated"
+  },
+  {
+    "de": "normal",
+    "en": "normal",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "معمولی",
+    "source": "generated"
+  },
+  {
+    "de": "zunächst",
+    "en": "initially",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "پہلے",
+    "source": "generated"
+  },
+  {
+    "de": "die Pasta",
+    "en": "pasta",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "پاستا",
+    "source": "generated"
+  },
+  {
+    "de": "die Gewerkschaft",
+    "en": "trade union",
+    "pos": "noun",
+    "pl": "die Gewerkschaften",
+    "category": "work",
+    "ur": "یونین",
+    "source": "generated"
+  },
+  {
+    "de": "die Botschaft",
+    "en": "embassy",
+    "pos": "noun",
+    "pl": "die Botschaften",
+    "category": "places",
+    "ur": "سفارت خانہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Pollen",
+    "en": "pollen",
+    "pos": "noun",
+    "pl": "die Pollen",
+    "category": "nature",
+    "ur": "زرگل",
+    "source": "generated"
+  },
+  {
+    "de": "besonders",
+    "en": "special",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "خاص",
+    "source": "generated"
+  },
+  {
+    "de": "anschließend",
+    "en": "subsequently",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "اس کے بعد",
+    "source": "generated"
+  },
+  {
+    "de": "zerstören",
+    "en": "to destroy",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "تباہ کرنا",
+    "source": "generated"
+  },
+  {
+    "de": "wegen",
+    "en": "because of",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کی وجہ سے",
+    "source": "generated"
+  },
+  {
+    "de": "der Burger",
+    "en": "burger",
+    "pos": "noun",
+    "pl": "die Burger",
+    "category": "food",
+    "ur": "برگر",
+    "source": "generated"
+  },
+  {
+    "de": "die Heuschrecke",
+    "en": "grasshopper",
+    "pos": "noun",
+    "pl": "die Heuschrecken",
+    "category": "animals",
+    "ur": "ٹڈی",
+    "source": "generated"
+  },
+  {
+    "de": "der Streik",
+    "en": "strike",
+    "pos": "noun",
+    "pl": "die Streiks",
+    "category": "work",
+    "ur": "ہڑتال",
+    "source": "generated"
+  },
+  {
+    "de": "das Konsulat",
+    "en": "consulate",
+    "pos": "noun",
+    "pl": "die Konsulate",
+    "category": "places",
+    "ur": "قونصل خانہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Nektar",
+    "en": "nectar",
+    "pos": "noun",
+    "pl": null,
+    "category": "nature",
+    "ur": "رس",
+    "source": "generated"
+  },
+  {
+    "de": "inzwischen",
+    "en": "meanwhile",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "اس دوران",
+    "source": "generated"
+  },
+  {
+    "de": "trotz",
+    "en": "despite",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کے باوجود",
+    "source": "generated"
+  },
+  {
+    "de": "das Sandwich",
+    "en": "sandwich",
+    "pos": "noun",
+    "pl": "die Sandwiches",
+    "category": "food",
+    "ur": "سینڈوچ",
+    "source": "generated"
+  },
+  {
+    "de": "die Grille",
+    "en": "cricket",
+    "pos": "noun",
+    "pl": "die Grillen",
+    "category": "animals",
+    "ur": "جھینگر",
+    "source": "generated"
+  },
+  {
+    "de": "die Mehrwertsteuer",
+    "en": "VAT",
+    "pos": "noun",
+    "pl": "die Mehrwertsteuern",
+    "category": "work",
+    "ur": "ویٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Tempel",
+    "en": "temple",
+    "pos": "noun",
+    "pl": "die Tempel",
+    "category": "places",
+    "ur": "مندرج",
+    "source": "generated"
+  },
+  {
+    "de": "häufig",
+    "en": "frequent",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "اکثر",
+    "source": "generated"
+  },
+  {
+    "de": "gleichzeitig",
+    "en": "simultaneously",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "ایک ساتھ",
+    "source": "generated"
+  },
+  {
+    "de": "malen",
+    "en": "to paint",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "رنگنا",
+    "source": "generated"
+  },
+  {
+    "de": "statt",
+    "en": "instead of",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "بجائے",
+    "source": "generated"
+  },
+  {
+    "de": "die Krankenversicherung",
+    "en": "health insurance",
+    "pos": "noun",
+    "pl": "die Krankenversicherungen",
+    "category": "work",
+    "ur": "ہیلتھ انشورنس",
+    "source": "generated"
+  },
+  {
+    "de": "die Kathedrale",
+    "en": "cathedral",
+    "pos": "noun",
+    "pl": "die Kathedralen",
+    "category": "places",
+    "ur": "کیتھیڈرل",
+    "source": "generated"
+  },
+  {
+    "de": "zeichnen",
+    "en": "to draw",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "خاکہ بنانا",
+    "source": "generated"
+  },
+  {
+    "de": "außer",
+    "en": "except",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "سوائے",
+    "source": "generated"
+  },
+  {
+    "de": "das Omelett",
+    "en": "omelette",
+    "pos": "noun",
+    "pl": "die Omeletts",
+    "category": "food",
+    "ur": "آملیٹ",
+    "source": "generated"
+  },
+  {
+    "de": "der Marienkäfer",
+    "en": "ladybird",
+    "pos": "noun",
+    "pl": "die Marienkäfer",
+    "category": "animals",
+    "ur": "لیڈی بگ",
+    "source": "generated"
+  },
+  {
+    "de": "die Kapelle",
+    "en": "chapel",
+    "pos": "noun",
+    "pl": "die Kapellen",
+    "category": "places",
+    "ur": "چیپل",
+    "source": "generated"
+  },
+  {
+    "de": "nachher",
+    "en": "afterwards",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "بعد میں",
+    "source": "generated"
+  },
+  {
+    "de": "innerhalb",
+    "en": "inside",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "اندر",
+    "source": "generated"
+  },
+  {
+    "de": "der Pfannkuchen",
+    "en": "pancake",
+    "pos": "noun",
+    "pl": "die Pfannkuchen",
+    "category": "food",
+    "ur": "پین کیک",
+    "source": "generated"
+  },
+  {
+    "de": "die Motte",
+    "en": "moth",
+    "pos": "noun",
+    "pl": "die Motten",
+    "category": "animals",
+    "ur": "پتنگا",
+    "source": "generated"
+  },
+  {
+    "de": "die Ruine",
+    "en": "ruin",
+    "pos": "noun",
+    "pl": "die Ruinen",
+    "category": "places",
+    "ur": "کھنڈر",
+    "source": "generated"
+  },
+  {
+    "de": "bisher",
+    "en": "so far",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "اب تک",
+    "source": "generated"
+  },
+  {
+    "de": "außerhalb",
+    "en": "outside",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "باہر",
+    "source": "generated"
+  },
+  {
+    "de": "die Waffel",
+    "en": "waffle",
+    "pos": "noun",
+    "pl": "die Waffeln",
+    "category": "food",
+    "ur": "وافل",
+    "source": "generated"
+  },
+  {
+    "de": "die Festung",
+    "en": "fortress",
+    "pos": "noun",
+    "pl": "die Festungen",
+    "category": "places",
+    "ur": "قلعہ",
+    "source": "generated"
+  },
+  {
+    "de": "seitdem",
+    "en": "since then",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "تب سے",
+    "source": "generated"
+  },
+  {
+    "de": "oberhalb",
+    "en": "above",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "اوپر",
+    "source": "generated"
+  },
+  {
+    "de": "das Denkmal",
+    "en": "monument",
+    "pos": "noun",
+    "pl": "die Denkmäler",
+    "category": "places",
+    "ur": "یادگار",
+    "source": "generated"
+  },
+  {
+    "de": "solange",
+    "en": "as long as",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "جب تک",
+    "source": "generated"
+  },
+  {
+    "de": "unterhalb",
+    "en": "below",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "نیچے",
+    "source": "generated"
+  },
+  {
+    "de": "der Brei",
+    "en": "porridge",
+    "pos": "noun",
+    "pl": "die Breie",
+    "category": "food",
+    "ur": "دلیہ",
+    "source": "generated"
+  },
+  {
+    "de": "die Zecke",
+    "en": "tick",
+    "pos": "noun",
+    "pl": "die Zecken",
+    "category": "animals",
+    "ur": "ٹک",
+    "source": "generated"
+  },
+  {
+    "de": "der Palast",
+    "en": "palace",
+    "pos": "noun",
+    "pl": "die Paläste",
+    "category": "places",
+    "ur": "محل",
+    "source": "generated"
+  },
+  {
+    "de": "krumm",
+    "en": "crooked",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "ٹیڑھا",
+    "source": "generated"
+  },
+  {
+    "de": "sobald",
+    "en": "as soon as",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "جیسے ہی",
+    "source": "generated"
+  },
+  {
+    "de": "springen",
+    "en": "to jump",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "چھلانگ لگانا",
+    "source": "generated"
+  },
+  {
+    "de": "der Auflauf",
+    "en": "casserole",
+    "pos": "noun",
+    "pl": "die Aufläufe",
+    "category": "food",
+    "ur": "بیکڈ ڈش",
+    "source": "generated"
+  },
+  {
+    "de": "der Floh",
+    "en": "flea",
+    "pos": "noun",
+    "pl": "die Flöhe",
+    "category": "animals",
+    "ur": "پسو",
+    "source": "generated"
+  },
+  {
+    "de": "still",
+    "en": "silent",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "خاموش",
+    "source": "generated"
+  },
+  {
+    "de": "beinahe",
+    "en": "nearly",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "تقریباً",
+    "source": "generated"
+  },
+  {
+    "de": "fallen",
+    "en": "to fall",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "گرنا",
+    "note": "du fällst; er fällt",
+    "source": "generated"
+  },
+  {
+    "de": "gemäß",
+    "en": "according to",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کے مطابق",
+    "source": "generated"
+  },
+  {
+    "de": "der Skorpion",
+    "en": "scorpion",
+    "pos": "noun",
+    "pl": "die Skorpione",
+    "category": "animals",
+    "ur": "بچھو",
+    "source": "generated"
+  },
+  {
+    "de": "wach",
+    "en": "awake",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "جاگتا",
+    "source": "generated"
+  },
+  {
+    "de": "zirka",
+    "en": "roughly",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "تقریباً",
+    "source": "generated"
+  },
+  {
+    "de": "steigen",
+    "en": "to climb",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "چڑھنا",
+    "source": "generated"
+  },
+  {
+    "de": "dank",
+    "en": "thanks to",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "شکریہ",
+    "source": "generated"
+  },
+  {
+    "de": "das Dressing",
+    "en": "dressing",
+    "pos": "noun",
+    "pl": "die Dressings",
+    "category": "food",
+    "ur": "ڈریسنگ",
+    "source": "generated"
+  },
+  {
+    "de": "wenigstens",
+    "en": "at least",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "کم از کم",
+    "source": "generated"
+  },
+  {
+    "de": "bezüglich",
+    "en": "regarding",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کے بارے میں",
+    "source": "generated"
+  },
+  {
+    "de": "das Mineralwasser",
+    "en": "mineral water",
+    "pos": "noun",
+    "pl": "die Mineralwasser",
+    "category": "food",
+    "ur": "منرل واٹر",
+    "source": "generated"
+  },
+  {
+    "de": "zumindest",
+    "en": "at least",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "کم از کم",
+    "source": "generated"
+  },
+  {
+    "de": "aufgrund",
+    "en": "due to",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کی وجہ سے",
+    "source": "generated"
+  },
+  {
+    "de": "der Sprudel",
+    "en": "fizzy water",
+    "pos": "noun",
+    "pl": "die Sprudel",
+    "category": "food",
+    "ur": "سوڈا",
+    "source": "generated"
+  },
+  {
+    "de": "überwiegend",
+    "en": "predominantly",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "زیادہ تر",
+    "source": "generated"
+  },
+  {
+    "de": "bedeuten",
+    "en": "to mean",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "مطلب ہونا",
+    "source": "generated"
+  },
+  {
+    "de": "bevor",
+    "en": "before",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "سے پہلے",
+    "source": "generated"
+  },
+  {
+    "de": "die Schorle",
+    "en": "spritzer",
+    "pos": "noun",
+    "pl": "die Schorlen",
+    "category": "food",
+    "ur": "شربت",
+    "source": "generated"
+  },
+  {
+    "de": "teilweise",
+    "en": "partly",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "جزوی طور پر",
+    "source": "generated"
+  },
+  {
+    "de": "nachdem",
+    "en": "after",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کے بعد",
+    "source": "generated"
+  },
+  {
+    "de": "der Kakao",
+    "en": "cocoa",
+    "pos": "noun",
+    "pl": "die Kakaos",
+    "category": "food",
+    "ur": "کوکو",
+    "source": "generated"
+  },
+  {
+    "de": "völlig",
+    "en": "completely",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "مکمل طور پر",
+    "source": "generated"
+  },
+  {
+    "de": "der Espresso",
+    "en": "espresso",
+    "pos": "noun",
+    "pl": "die Espressos",
+    "category": "food",
+    "ur": "ایسپریسو",
+    "source": "generated"
+  },
+  {
+    "de": "ganz",
+    "en": "quite",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "بالکل",
+    "source": "generated"
+  },
+  {
+    "de": "falls",
+    "en": "in case",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "اگر",
+    "source": "generated"
+  },
+  {
+    "de": "der Cappuccino",
+    "en": "cappuccino",
+    "pos": "noun",
+    "pl": "die Cappuccinos",
+    "category": "food",
+    "ur": "کیپوچینو",
+    "source": "generated"
+  },
+  {
+    "de": "gar",
+    "en": "at all",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "بالکل",
+    "source": "generated"
+  },
+  {
+    "de": "entschuldigen",
+    "en": "to apologize",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "معافی مانگنا",
+    "source": "generated"
+  },
+  {
+    "de": "sofern",
+    "en": "provided that",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "بشرطیکہ",
+    "source": "generated"
+  },
+  {
+    "de": "der Smoothie",
+    "en": "smoothie",
+    "pos": "noun",
+    "pl": "die Smoothies",
+    "category": "food",
+    "ur": "اسموتی",
+    "source": "generated"
+  },
+  {
+    "de": "überhaupt",
+    "en": "at all",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "بالکل",
+    "source": "generated"
+  },
+  {
+    "de": "der Cocktail",
+    "en": "cocktail",
+    "pos": "noun",
+    "pl": "die Cocktails",
+    "category": "food",
+    "ur": "کاکٹیل",
+    "source": "generated"
+  },
+  {
+    "de": "keineswegs",
+    "en": "by no means",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "ہرگز نہیں",
+    "source": "generated"
+  },
+  {
+    "de": "der Schnaps",
+    "en": "schnapps",
+    "pos": "noun",
+    "pl": "die Schnäpse",
+    "category": "food",
+    "ur": "شراب",
+    "source": "generated"
+  },
+  {
+    "de": "niemals",
+    "en": "never",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "کبھی نہیں",
+    "source": "generated"
+  },
+  {
+    "de": "der Whisky",
+    "en": "whisky",
+    "pos": "noun",
+    "pl": "die Whiskeys",
+    "category": "food",
+    "ur": "وہسکی",
+    "source": "generated"
+  },
+  {
+    "de": "tapfer",
+    "en": "brave",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "بہادر",
+    "source": "generated"
+  },
+  {
+    "de": "der Vodka",
+    "en": "vodka",
+    "pos": "noun",
+    "pl": "die Vodkas",
+    "category": "food",
+    "ur": "ووڈکا",
+    "source": "generated"
+  },
+  {
+    "de": "dahin",
+    "en": "there",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "وہاں تک",
+    "source": "generated"
+  },
+  {
+    "de": "versprechen",
+    "en": "to promise",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "وعدہ کرنا",
+    "note": "du versprichst; er verspricht",
+    "source": "generated"
+  },
+  {
+    "de": "daher",
+    "en": "therefore",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "اسی لیے",
+    "source": "generated"
+  },
+  {
+    "de": "die Sojamilch",
+    "en": "soy milk",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "سویا دودھ",
+    "source": "generated"
+  },
+  {
+    "de": "aufgeregt",
+    "en": "excited",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "بے چین",
+    "source": "generated"
+  },
+  {
+    "de": "deswegen",
+    "en": "therefore",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "اسی لیے",
+    "source": "generated"
+  },
+  {
+    "de": "sollen",
+    "en": "to be supposed to",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "چاہیے",
+    "note": "ich soll; du sollst",
+    "source": "generated"
+  },
+  {
+    "de": "weshalb",
+    "en": "why",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کیوں",
+    "source": "generated"
+  },
+  {
+    "de": "die Hafermilch",
+    "en": "oat milk",
+    "pos": "noun",
+    "pl": null,
+    "category": "food",
+    "ur": "جئی کا دودھ",
+    "source": "generated"
+  },
+  {
+    "de": "die Praline",
+    "en": "chocolate praline",
+    "pos": "noun",
+    "pl": "die Pralinen",
+    "category": "food",
+    "ur": "چاکلیٹ بون بون",
+    "source": "generated"
+  },
+  {
+    "de": "dennoch",
+    "en": "nevertheless",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "پھر بھی",
+    "source": "generated"
+  },
+  {
+    "de": "möchten",
+    "en": "would like",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "چاہنا",
+    "note": "ich möchte; du möchtest",
+    "source": "generated"
+  },
+  {
+    "de": "das Bonbon",
+    "en": "sweet",
+    "pos": "noun",
+    "pl": "die Bonbons",
+    "category": "food",
+    "ur": "کینڈی",
+    "source": "generated"
+  },
+  {
+    "de": "stolz",
+    "en": "proud",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "فخر",
+    "source": "generated"
+  },
+  {
+    "de": "allerdings",
+    "en": "however",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "البتہ",
+    "source": "generated"
+  },
+  {
+    "de": "abfahren",
+    "en": "to depart",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "روانہ ہونا",
+    "source": "generated"
+  },
+  {
+    "de": "der Kaugummi",
+    "en": "chewing gum",
+    "pos": "noun",
+    "pl": "die Kaugummis",
+    "category": "food",
+    "ur": "چیونگم",
+    "source": "generated"
+  },
+  {
+    "de": "schüchtern",
+    "en": "shy",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "شرمیلا",
+    "source": "generated"
+  },
+  {
+    "de": "jedoch",
+    "en": "however",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "تاہم",
+    "source": "generated"
+  },
+  {
+    "de": "das Gebäck",
+    "en": "pastry",
+    "pos": "noun",
+    "pl": "die Gebäcke",
+    "category": "food",
+    "ur": "بیکری",
+    "source": "generated"
+  },
+  {
+    "de": "großzügig",
+    "en": "generous",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "سخی",
+    "source": "generated"
+  },
+  {
+    "de": "aussteigen",
+    "en": "to get off",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "اترنا",
+    "source": "generated"
+  },
+  {
+    "de": "der Strudel",
+    "en": "strudel",
+    "pos": "noun",
+    "pl": "die Strudel",
+    "category": "food",
+    "ur": "اسٹروڈل",
+    "source": "generated"
+  },
+  {
+    "de": "geizig",
+    "en": "stingy",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "کنجوس",
+    "source": "generated"
+  },
+  {
+    "de": "einsteigen",
+    "en": "to get on",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "چڑھنا",
+    "source": "generated"
+  },
+  {
+    "de": "wem",
+    "en": "to whom",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کسے",
+    "source": "generated"
+  },
+  {
+    "de": "der Krapfen",
+    "en": "doughnut",
+    "pos": "noun",
+    "pl": "die Krapfen",
+    "category": "food",
+    "ur": "ڈونٹ",
+    "source": "generated"
+  },
+  {
+    "de": "zusätzlich",
+    "en": "additionally",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "اضافی طور پر",
+    "source": "generated"
+  },
+  {
+    "de": "umsteigen",
+    "en": "to change (transport)",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "تبدیل کرنا",
+    "source": "generated"
+  },
+  {
+    "de": "wen",
+    "en": "whom",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کسے",
+    "source": "generated"
+  },
+  {
+    "de": "die Brezel",
+    "en": "pretzel",
+    "pos": "noun",
+    "pl": "die Brezeln",
+    "category": "food",
+    "ur": "پریٹزل",
+    "source": "generated"
+  },
+  {
+    "de": "ungeduldig",
+    "en": "impatient",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "بے صبر",
+    "source": "generated"
+  },
+  {
+    "de": "ebenfalls",
+    "en": "likewise",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "بھی",
+    "source": "generated"
+  },
+  {
+    "de": "abfliegen",
+    "en": "to take off",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "پرواز کرنا",
+    "source": "generated"
+  },
+  {
+    "de": "der Lebkuchen",
+    "en": "gingerbread",
+    "pos": "noun",
+    "pl": "die Lebkuchen",
+    "category": "food",
+    "ur": "جنجر بریڈ",
+    "source": "generated"
+  },
+  {
+    "de": "vorsichtig",
+    "en": "careful",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "محتاط",
+    "source": "generated"
+  },
+  {
+    "de": "ebenso",
+    "en": "equally",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "اسی طرح",
+    "source": "generated"
+  },
+  {
+    "de": "landen",
+    "en": "to land",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "اترنا",
+    "source": "generated"
+  },
+  {
+    "de": "wozu",
+    "en": "what for",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کس لیے",
+    "source": "generated"
+  },
+  {
+    "de": "die Süßigkeit",
+    "en": "sweet",
+    "pos": "noun",
+    "pl": "die Süßigkeiten",
+    "category": "food",
+    "ur": "مٹھائی",
+    "source": "generated"
+  },
+  {
+    "de": "genauso",
+    "en": "just the same",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "بالکل ویسے ہی",
+    "source": "generated"
+  },
+  {
+    "de": "starten",
+    "en": "to start",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "شروع کرنا",
+    "source": "generated"
+  },
+  {
+    "de": "womit",
+    "en": "with what",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کس سے",
+    "source": "generated"
+  },
+  {
+    "de": "zuverlässig",
+    "en": "reliable",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "قابل اعتماد",
+    "source": "generated"
+  },
+  {
+    "de": "folglich",
+    "en": "consequently",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "نتیجتاً",
+    "source": "generated"
+  },
+  {
+    "de": "stoppen",
+    "en": "to stop",
+    "pos": "verb",
+    "pl": null,
+    "category": "verbs",
+    "ur": "روکنا",
+    "source": "generated"
+  },
+  {
+    "de": "wofür",
+    "en": "for what",
+    "pos": "gram",
+    "pl": null,
+    "category": "grammar",
+    "ur": "کس لیے",
+    "source": "generated"
+  },
+  {
+    "de": "verantwortlich",
+    "en": "responsible",
+    "pos": "adj",
+    "pl": null,
+    "category": "adjectives",
+    "ur": "ذمہ دار",
+    "source": "generated"
+  },
+  {
+    "de": "somit",
+    "en": "thus",
+    "pos": "adv",
+    "pl": null,
+    "category": "adverbs",
+    "ur": "اس طرح",
+    "source": "generated"
   }
 ]

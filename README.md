@@ -6,11 +6,16 @@ Terminal typing game to learn German, with English and Urdu support
 ## Run
 
 ```bash
-python3 wortfall.py                 # main game (navigable menu)
-python3 wortfall.py --urdu-script   # Urdu script glosses (default: Roman Urdu)
+python3 wortfall_gui.py                 # Pygame GUI (recommended)
+python3 wortfall_gui.py --urdu-script   # Pygame GUI with Urdu script glosses
+python3 wortfall.py                     # original terminal game (curses)
+python3 wortfall.py --urdu-script       # terminal game with Urdu script glosses
 ```
 
-Use a terminal at least 80×24. A `.desktop` launcher is included.
+The Pygame GUI (`wortfall_gui.py`) requires `pygame` (and uses `Pillow` with
+`libraqm` if installed for authentic right-to-left Urdu script shaping). The
+terminal version uses only Python 3 standard library. Use a terminal at least
+80×24 for the curses version. A `.desktop` launcher is included.
 
 ## The loop: Merkhilfe + Sentences
 
@@ -36,7 +41,8 @@ Use a terminal at least 80×24. A `.desktop` launcher is included.
 
 2. **Sentences mode** — menu → *Sentences* (or press `s`): sentences fall and you
    type them character by character, in sequence-number order, no Enter. The pool
-   contains the 20 Merkhilfe sentences plus 37 simple beginner phrases.
+   contains 257 sentences: the 20 Merkhilfe sentences plus 237 practice
+   phrases from `sentences.py`, split across four sentence levels.
 
 3. **In-game hooks** — while playing Sentences:
    - `?` opens the Merkhilfe card for the current sentence (sound-alikes + story),
@@ -51,24 +57,32 @@ Use a terminal at least 80×24. A `.desktop` launcher is included.
 - Umlauts: type `a/o/u` for `ä/ö/ü`, `ss` for `ß` (spaces/punctuation ignored).
 - `TAB` resets the current word, `ESC` back to the menu (game auto-saves,
   autosaves every 30 s, resumes via *Continue*).
-- Menu: ↑↓ select, ←→ change values — category, start speed, Urdu script
-  script/roman, sound on/off, Merkhilfe learn/quiz.
+- Menu: ↑↓ section, ←→ level (pages automatically when a section is long),
+  ENTER play, Q quit.
 - `+`/`-` adjust speed in game, `F2`/`/` toggles sound.
 
 ## Vocabulary
 
-`words.json` holds ~1,480 A1+ words in categories (nouns, verbs, food, family, ...);
-`words.py` is the 72-word starter list used as fallback. Nouns carry their
-der/die/das article.
+`words.json` holds ~2,480 A1+ words in categories (nouns, verbs, food, family,
+health, abstract, ...), spread across 44 word levels; `words.py` is the 72-word
+starter list used as fallback. Nouns carry their der/die/das article. The menu
+wraps its level boxes and pages left/right when there are too many for one
+80×24 screen.
 
 ## Files
 
 | file | role |
 |---|---|
-| `wortfall.py` | main game (menu, falling words, cannon, sentences, save) |
+| `wortfall_gui.py` | Pygame GUI (menu, arcade gameplay, Merkhilfe trainer & overlay) |
+| `game_engine.py` | pixel-space game state, batch/recall loop, and physics |
+| `theme.py` / `ui_widgets.py` | palette, animated sky/weather, widgets & RTL Urdu rendering |
+| `sfx.py` | procedural arcade sound effects (no external assets) |
+| `wortfall.py` | original terminal game (menu, falling words, cannon, sentences, save) |
 | `merkhilfe.py` | memory trainer (learn / quiz), standalone or from the menu |
 | `mnemonics.py` | the 20 sentences with per-word sound-alikes and stories |
-| `sentences.py` | 37 simple practice sentences |
+| `sentences.py` | 237 simple practice sentences |
 | `words.json` / `words.py` | vocabulary |
+| `tools/gen_content.py` | idempotent vocabulary/sentence generator |
+| `tools/audit_content.py` | reports word/sentence counts and level coverage |
 | `audio.py` / `config.py` | native sound playback and settings |
 | `wortfall.desktop` | desktop launcher |

@@ -720,7 +720,13 @@ def draw_menu(win, h, w, layout, row, col, last):
     normal = curses.color_pair(3)
     green = curses.color_pair(1) | curses.A_BOLD
     BW, GAP = 5, 2
-    total_h = 4 + len(layout) * 6 + 3
+    per_row = max(1, (w - 1) // (BW + GAP))
+    max_rows = 2                       # at most 2 wrapped rows per section
+    page_size = per_row * max_rows
+    rows_needed = sum(min(max_rows, (len(nums) + per_row - 1) // per_row)
+                      for _, nums in layout)
+    # title block + wrapped level rows + name/desc/hint/last-result lines
+    total_h = 9 + rows_needed * 5
     y = max(0, (h - total_h) // 2)
 
     center(win, y, "W O R T F A L L", gold)
@@ -728,21 +734,31 @@ def draw_menu(win, h, w, layout, row, col, last):
     y += 3
     for r, (sec, nums) in enumerate(layout):
         done = sum(1 for n in nums if f"{sec}:{n}" in DONE)
-        row_w = len(nums) * BW + (len(nums) - 1) * GAP
-        left = max(0, (w - row_w) // 2)
-        safe_add(win, y, left, f"{SECTION_TITLES[sec]}  {done}/{len(nums)}", gold)
-        for c, n in enumerate(nums):
-            x = left + c * (BW + GAP)
-            finished = f"{sec}:{n}" in DONE
-            picked = (r == row and c == col)
-            attr = green if finished else normal
-            if picked:
-                attr = (curses.color_pair(1) if finished else curses.color_pair(5)) \
-                    | curses.A_REVERSE | curses.A_BOLD
-            safe_add(win, y + 1, x, "┌" + "─" * (BW - 2) + "┐", attr)
-            safe_add(win, y + 2, x, "│" + f"{n:^{BW - 2}}" + "│", attr)
-            safe_add(win, y + 3, x, "└" + "─" * (BW - 2) + "┘", attr)
-        y += 5
+        pages = (len(nums) + page_size - 1) // page_size
+        page_start = (col // page_size) * page_size if (r == row and pages > 1) else 0
+        visible = nums[page_start:page_start + page_size]
+        title = f"{SECTION_TITLES[sec]}  {done}/{len(nums)}"
+        if pages > 1:
+            title += f"  {page_start // page_size + 1}/{pages}"
+        safe_add(win, y, max(0, (w - len(title)) // 2), title, gold)
+        # Wrap large level sets (e.g. 28 word levels) so 80-column terminals
+        # still fit; very large sets page left/right instead of growing forever.
+        for start in range(0, len(visible), per_row):
+            chunk = visible[start:start + per_row]
+            row_w = len(chunk) * BW + (len(chunk) - 1) * GAP
+            left = max(0, (w - row_w) // 2)
+            for c, n in enumerate(chunk):
+                x = left + c * (BW + GAP)
+                finished = f"{sec}:{n}" in DONE
+                picked = (r == row and page_start + start + c == col)
+                attr = green if finished else normal
+                if picked:
+                    attr = (curses.color_pair(1) if finished else curses.color_pair(5)) \
+                        | curses.A_REVERSE | curses.A_BOLD
+                safe_add(win, y + 1, x, "┌" + "─" * (BW - 2) + "┐", attr)
+                safe_add(win, y + 2, x, "│" + f"{n:^{BW - 2}}" + "│", attr)
+                safe_add(win, y + 3, x, "└" + "─" * (BW - 2) + "┘", attr)
+            y += 5
     sec, nums = layout[row]
     meta = lvlmod.SECTIONS[sec][nums[col]]
     mark = "  ✓ done" if f"{sec}:{nums[col]}" in DONE else ""

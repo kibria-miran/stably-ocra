@@ -1,5 +1,6 @@
 [Desktop Entry]
 Type=Application
 Name=Wortfall
-Exec=/usr/bin/xfce4-terminal --title=Wortfall -e /home/kibria/wortfall-launch.sh
+Exec=python3 "/home/kibria/$$=TermianlGames=$$/Termianl=Wortfall/wortfall pygame/wortfall_gui.py"
+Path=/home/kibria/$$=TermianlGames=$$/Termianl=Wortfall/wortfall pygame
 Terminal=false
