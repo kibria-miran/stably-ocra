@@ -37,6 +37,10 @@ SKY_THEMES = [
     {"name": "Midnight", "top": (13, 16, 32), "mid": (24, 30, 58), "bot": (38, 42, 74), "accent": CYAN},
     {"name": "Aurora",   "top": (10, 24, 36), "mid": (18, 46, 62), "bot": (26, 64, 72), "accent": GREEN},
     {"name": "Dusk",     "top": (24, 14, 38), "mid": (52, 24, 58), "bot": (78, 36, 68), "accent": PINK},
+    {"name": "Matrix",   "top": (2, 14, 8), "mid": (6, 40, 22), "bot": (10, 66, 34), "accent": (80, 255, 140)},
+    {"name": "Sunset",   "top": (48, 18, 60), "mid": (130, 46, 80), "bot": (190, 92, 60), "accent": (255, 190, 90)},
+    {"name": "Aurora",   "top": (6, 16, 34), "mid": (14, 70, 80), "bot": (60, 40, 100), "accent": (110, 250, 210)},
+    {"name": "Ocean",    "top": (4, 26, 48), "mid": (8, 66, 100), "bot": (14, 104, 126), "accent": (90, 200, 255)},
     {"name": "Amber",    "top": (22, 18, 30), "mid": (46, 32, 42), "bot": (68, 44, 48), "accent": ORANGE},
     {"name": "Cobalt",   "top": (10, 18, 40), "mid": (20, 38, 78), "bot": (34, 56, 98), "accent": PURPLE},
     {"name": "Crimson",  "top": (24, 10, 24), "mid": (54, 18, 36), "bot": (72, 28, 44), "accent": RED},
@@ -70,6 +74,7 @@ class Backdrop:
         self.drops = []
         self.flakes = []
         self._grad_cache = {}
+        self._glow = None
         self._theme_idx = 0
         self._theme_blend = 1.0
         self._prev_theme = SKY_THEMES[0]
@@ -167,9 +172,14 @@ class Backdrop:
 
         # Subtle radial glow near bottom horizon
         glow_h = min(260, int(self.h * 0.34))
-        glow = pygame.Surface((self.w, glow_h), pygame.SRCALPHA)
         acc = cols["accent"]
-        for i in range(6):
+        gkey = (self.w, glow_h, acc[0] >> 2, acc[1] >> 2, acc[2] >> 2)
+        glow = self._glow[1] if self._glow and self._glow[0] == gkey else None
+        fresh = glow is None
+        if fresh:
+            glow = pygame.Surface((self.w, glow_h), pygame.SRCALPHA)
+            self._glow = (gkey, glow)
+        for i in range(6 if fresh else 0):
             alpha = int(14 - i * 2)
             r = int(self.w * (0.20 + i * 0.08))
             pygame.draw.ellipse(glow, (acc[0], acc[1], acc[2], alpha), (self.w // 2 - r, glow_h - 40 - i * 22, r * 2, 120 + i * 32))

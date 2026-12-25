@@ -270,46 +270,13 @@ LEVEL_WORDS = {
 }
 
 # ---------------------------------------------------------------------------
-# Word levels 6+ — built from words.json (replaces the old Category menu)
+# Word levels 6+ — built from word_store (single-pass cached 109k words.json)
 # ---------------------------------------------------------------------------
-import json as _json
-import os as _os
-from words import WORDS as _BASE
+import word_store as _ws
 from sentences import SENTENCES as _SENTENCES
 import mnemonics as _mn
 
-_ROMAN = {w[1].lower(): w[4] for w in _BASE}
 _LEVEL_SIZE = 60
-
-
-def _from_json(categories, taken):
-    path = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "words.json")
-    try:
-        with open(path, encoding="utf-8") as f:
-            data = _json.load(f)
-    except (OSError, ValueError):
-        return []
-    out = []
-    for cat in categories:
-        for e in data:
-            if not isinstance(e, dict) or e.get("category") != cat:
-                continue
-            de, en = str(e.get("de", "")).strip(), str(e.get("en", "")).strip()
-            if not de or not en:
-                continue
-            art, parts = "", de.split(" ", 1)
-            if len(parts) == 2 and parts[0] in ("der", "die", "das"):
-                art, de = parts
-            key = de.lower()
-            if key in taken or not any(c.isalnum() for c in de):
-                continue
-            taken.add(key)
-            ur = e.get("ur") or ""
-            out.append((art, de, en, ur, _ROMAN.get(key, ur)))
-            if len(out) >= _LEVEL_SIZE:
-                return out
-    return out
-
 
 _taken = {e[1].lower() for words in LEVEL_WORDS.values() for e in words}
 _EXTRA = [
@@ -322,18 +289,18 @@ _EXTRA = [
     ("Level 9 – Work & Travel", "Jobs, shopping, trips, free time",
      ("work", "travel", "shopping", "leisure")),
     ("Level 10 – People & Society", "Professions, family, society, abstract nouns",
-     ("people", "family", "abstract")),
+     ("people", "family", "abstract", "society")),
     ("Level 11 – Body & Health", "Body parts, health, illness, medicine",
      ("body", "health")),
     ("Level 12 – Study & Office", "School, university, office, technology",
-     ("school", "work", "technology")),
+     ("school", "education", "work", "technology")),
     ("Level 13 – Tools & Objects", "Everyday objects, tools, shopping items",
-     ("objects", "shopping")),
+     ("objects", "shopping", "everyday")),
     ("Level 14 – Qualities & Actions", "Adjectives, adverbs and extra verbs",
      ("adjectives", "adverbs", "verbs", "grammar")),
 ]
 for _i, (_name, _desc, _cats) in enumerate(_EXTRA, start=6):
-    _words = _from_json(_cats, _taken)
+    _words = _ws.words_for_categories(_cats, limit=_LEVEL_SIZE, taken=_taken)
     if len(_words) >= 10:
         LEVEL_META[_i] = {"name": _name, "description": _desc,
                           "fall_speed_mult": min(1.30 + 0.08 * (_i - 5), 2.0),
@@ -341,151 +308,73 @@ for _i, (_name, _desc, _cats) in enumerate(_EXTRA, start=6):
         LEVEL_WORDS[_i] = _words
 
 # ---------------------------------------------------------------------------
-# Generated vocabulary levels 15+ — every word added by tools/gen_content.py
-# appears in a level.  The generator emits a round-robin mix of categories, so
-# chunking that order keeps each level varied while honouring _LEVEL_SIZE.
+# CEFR band levels 15–20 (sampled from 109k words.json for fast startup)
 # ---------------------------------------------------------------------------
-_ORIGINAL_WORD_COUNT = 1480  # words.json size before the generated batch
-
-
-def _json_words():
-    path = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "words.json")
-    try:
-        with open(path, encoding="utf-8") as f:
-            data = _json.load(f)
-    except (OSError, ValueError):
-        return []
-    return data if isinstance(data, list) else []
-
-
-def _bare_key(de):
-    de = de.strip()
-    parts = de.split(" ", 1)
-    return (parts[1] if len(parts) == 2 and parts[0] in ("der", "die", "das") else de).strip().lower()
-
-
-def _json_tuple(e):
-    de, en = str(e.get("de", "")).strip(), str(e.get("en", "")).strip()
-    art, parts = "", de.split(" ", 1)
-    if len(parts) == 2 and parts[0] in ("der", "die", "das"):
-        art, de = parts
-    key = de.lower()
-    ur = e.get("ur") or ""
-    return (art, de, en, ur, _ROMAN.get(key, ur))
-
-
-def _chunk_bins(rows):
-    bins = []
-    for i in range(0, len(rows), _LEVEL_SIZE):
-        chunk = rows[i:i + _LEVEL_SIZE]
-        counts = {}
-        for cat, _ in chunk:
-            counts[cat] = counts.get(cat, 0) + 1
-        cats = [c for c, _ in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:2]]
-        bins.append({"items": [t for _, t in chunk], "cats": cats})
-    return bins
-
-
-def _generated_bins():
-    data = _json_words()
-    entries = [e for e in data if isinstance(e, dict) and e.get("source") == "generated"]
-    if not entries:                       # older files: additions were appended
-        entries = [e for e in data[_ORIGINAL_WORD_COUNT:] if isinstance(e, dict)]
-
-    seen = set(_taken)
-    rows = []
-    for e in entries:
-        de = str(e.get("de", "")).strip()
-        if not de or not any(c.isalnum() for c in de):
-            continue
-        key = _bare_key(de)
-        if key in seen:
-            continue
-        seen.add(key)
-        rows.append((str(e.get("category") or "misc"), _json_tuple(e)))
-    return _chunk_bins(rows)
-
-
-def _coverage_bins():
-    """Words left out of the themed levels, so the whole JSON becomes playable."""
-    data = _json_words()
-    source_counts = {}
-    for e in data:
-        if isinstance(e, dict) and e.get("de"):
-            key = _bare_key(str(e["de"]))
-            source_counts[key] = source_counts.get(key, 0) + 1
-    level_counts = {}
-    for words in LEVEL_WORDS.values():
-        for it in words:
-            key = it[1].strip().lower()
-            level_counts[key] = level_counts.get(key, 0) + 1
-    need = {k: max(0, n - level_counts.get(k, 0)) for k, n in source_counts.items()}
-
-    rows = []
-    for e in data:
-        if not isinstance(e, dict) or not e.get("de"):
-            continue
-        de = str(e["de"]).strip()
-        if not any(c.isalnum() for c in de):
-            continue
-        key = _bare_key(de)
-        if need.get(key, 0) <= 0:
-            continue
-        need[key] -= 1
-        rows.append((str(e.get("category") or "misc"), _json_tuple(e)))
-    return _chunk_bins(rows)
-
-
-def _pretty_cat(cat):
-    return cat.replace("_", " ").title()
-
-
-def _cat_label(cats):
-    names = [_pretty_cat(c) for c in cats]
-    if len(names) == 1:
-        return names[0]
-    if len(names) == 2:
-        return f"{names[0]} & {names[1]}"
-    return ", ".join(names[:-1]) + f" & {names[-1]}"
-
-
 _next_level = max(LEVEL_META) + 1
-_label_counts = {}
-for _bin in _generated_bins():
-    if len(_bin["items"]) < 10:
+for _idx, _cefr in enumerate(_ws.CEFR_ORDER):
+    _words = _ws.sample_words(cat=_cefr, n=_LEVEL_SIZE, seed=42 + _idx)
+    if len(_words) < 10:
         continue
-    _label = _cat_label(_bin["cats"])
-    _label_counts[_label] = _label_counts.get(_label, 0) + 1
-    if _label_counts[_label] > 1:
-        _label = f"{_label} {_label_counts[_label]}"
+    _label = _ws.CEFR_LABELS[_cefr]
+    _total = len(_ws.words_for_category(_cefr))
     LEVEL_META[_next_level] = {
-        "name": f"Level {_next_level} – More {_label}",
-        "description": f"Extra {_label.lower()} vocabulary",
-        "fall_speed_mult": min(1.30 + 0.08 * (_next_level - 5), 2.0),
-        "spawn_interval": 2.0,
-        "max_words": 6,
+        "name": f"Level {_next_level} – {_label}",
+        "description": f"Sampled from {_total:,} {_cefr.replace('_', ' ').upper()} words",
+        "fall_speed_mult": min(0.80 + 0.14 * _idx, 1.85),
+        "spawn_interval": max(1.8, 3.0 - 0.2 * _idx),
+        "max_words": min(6, 4 + (_idx // 2)),
+        "category": _cefr,
     }
-    LEVEL_WORDS[_next_level] = _bin["items"]
+    LEVEL_WORDS[_next_level] = _words
     _next_level += 1
 
-# Fill in every older word that the themed levels' 60-item cap skipped.
-for _bin in _coverage_bins():
-    if len(_bin["items"]) < 10:
+# ---------------------------------------------------------------------------
+# Popular topic levels (drawn from the full 109k vocabulary)
+# ---------------------------------------------------------------------------
+_TOPIC_LEVELS = [
+    ("science", "Science", "Physics, chemistry, biology & research"),
+    ("finance", "Finance", "Money, banking, markets & economics"),
+    ("law", "Law", "Legal terms, rights & justice"),
+    ("business", "Business", "Management, trade & commerce"),
+    ("geography", "Geography", "Places, terrain & countries"),
+    ("weather", "Weather", "Climate, sky & conditions"),
+    ("communication", "Communication", "Media, speech & language"),
+    ("city", "City", "Urban life, buildings & transit"),
+    ("art", "Art & Culture", "Music, painting, literature & film"),
+]
+for _cat, _title, _desc in _TOPIC_LEVELS:
+    _words = _ws.sample_words(cat=_cat, n=_LEVEL_SIZE, seed=100 + _next_level)
+    if len(_words) < 10:
         continue
-    _label = _cat_label(_bin["cats"])
-    _label_counts[_label] = _label_counts.get(_label, 0) + 1
-    if _label_counts[_label] > 1:
-        _label = f"{_label} {_label_counts[_label]}"
     LEVEL_META[_next_level] = {
-        "name": f"Level {_next_level} – Review {_label}",
-        "description": f"Remaining {_label.lower()} vocabulary",
-        "fall_speed_mult": min(1.30 + 0.08 * (_next_level - 5), 2.0),
-        "spawn_interval": 2.0,
+        "name": f"Level {_next_level} – {_title}",
+        "description": _desc,
+        "fall_speed_mult": min(1.10 + 0.04 * (_next_level - 15), 1.9),
+        "spawn_interval": 2.1,
         "max_words": 6,
+        "category": _cat,
     }
-    LEVEL_WORDS[_next_level] = _bin["items"]
+    LEVEL_WORDS[_next_level] = _words
     _next_level += 1
+
 NUM_LEVELS = len(LEVEL_META)
+
+
+def build_category_level(cat, n=_LEVEL_SIZE, seed=None):
+    """Build a playable level dict on demand for any category in words.json."""
+    items = _ws.sample_words(cat=cat, n=n, seed=seed)
+    if not items:
+        return None
+    label = _ws.CEFR_LABELS.get(cat, cat.replace("_", " ").title())
+    return {
+        "name": f"{label} ({len(items)} words)",
+        "description": f"Random mix from {cat.replace('_', ' ')}",
+        "fall_speed_mult": 1.0,
+        "spawn_interval": 2.4,
+        "max_words": 5,
+        "items": items,
+        "category": cat,
+    }
 
 # ---------------------------------------------------------------------------
 # Sentence levels
@@ -519,3 +408,48 @@ for _n, (_name, _desc, _items) in SENTENCE_LEVELS.items():
                                  "spawn_interval": max(4.0, 6.0 - 0.5 * _n),
                                  "max_words": 2 if _n == 1 else 3,
                                  "items": _items}
+
+import extras as _extras
+
+for _name, _desc, _items in _extras.EXTRA_LEVELS:
+    _n = max(SECTIONS["words"]) + 1
+    SECTIONS["words"][_n] = {"name": f"Level {_n} - {_name}", "description": _desc, "items": _extras._w(_items),
+                             "fall_speed_mult": 0.8, "spawn_interval": 2.0, "max_words": 1}
+
+# ---------------------------------------------------------------------------
+# All remaining words from words.json — chunked into playable menu boxes
+# ---------------------------------------------------------------------------
+_EXTRA_BOX_SIZE = 60
+_used_words = {
+    item[1].lower()
+    for _m in SECTIONS["words"].values()
+    for item in _m["items"]
+}
+_next_box = max(SECTIONS["words"]) + 1
+for _cat, _count in _ws.categories():
+    _label = _ws.CEFR_LABELS.get(_cat, _cat.replace("_", " ").title())
+    _raw_items = _ws.words_for_category(_cat)
+    _remaining = []
+    for _item in _raw_items:
+        _key = _item[1].lower()
+        if _key in _used_words:
+            continue
+        _used_words.add(_key)
+        _remaining.append(_item)
+    if not _remaining:
+        continue
+    _parts = (_len := len(_remaining)) // _EXTRA_BOX_SIZE + (1 if _len % _EXTRA_BOX_SIZE else 0)
+    for _p in range(_parts):
+        _chunk = _remaining[_p * _EXTRA_BOX_SIZE : (_p + 1) * _EXTRA_BOX_SIZE]
+        _part_suffix = f" {_p + 1}/{_parts}" if _parts > 1 else ""
+        SECTIONS["words"][_next_box] = {
+            "name": f"Level {_next_box} – {_label}{_part_suffix}",
+            "description": f"{_label} vocabulary from words.json (part {_p + 1} of {_parts})",
+            "fall_speed_mult": min(1.0 + 0.02 * (_p % 15), 1.6),
+            "spawn_interval": 2.2,
+            "max_words": 5,
+            "items": _chunk,
+            "category": _cat,
+        }
+        _next_box += 1
+NUM_LEVELS = len(SECTIONS["words"])

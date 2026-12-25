@@ -18,9 +18,11 @@ import pygame
 import audio
 import config
 import enemies
+import extras
 import game_engine as eng
 import levels as lvlmod
 import mnemonics
+import review
 import sfx
 import theme
 import ui_widgets as ui
@@ -58,22 +60,8 @@ def _save_mnem_known(known, field="known"):
 
 
 def _load_trainer_words():
-    try:
-        path = Path(__file__).resolve().parent / "words.json"
-        with open(path, encoding="utf-8") as f:
-            data = json.load(f)
-    except (OSError, ValueError):
-        return []
-    out, seen = [], set()
-    for e in data:
-        if not isinstance(e, dict):
-            continue
-        de, en = str(e.get("de", "")).strip(), str(e.get("en", "")).strip()
-        if not de or not en or de in seen:
-            continue
-        seen.add(de)
-        out.append((de, en, str(e.get("ur") or ""), str(e.get("ur_roman") or "")))
-    return out
+    import word_store
+    return word_store.trainer_words(limit=3000)
 
 
 def _short_level_title(name):
@@ -113,6 +101,16 @@ class WortfallApp:
         # App state: "menu" | "play" | "trainer"
         self.state = "menu"
         self.last_result = ""
+        self.report = None
+        self.mode_idx = 0
+        self.theme_choice = -1  # -1 = auto
+        self.fullscreen = False
+        import word_store as _ws
+        self._filter_cats = list(_ws.CEFR_ORDER) + [
+            c for c, cnt in _ws.categories(min_count=200)
+            if c not in _ws.CEFR_ORDER
+        ]
+        self._filter_idx = 0
 
         # Menu state
         self.section_idx = 0
@@ -180,10 +178,40 @@ class WortfallApp:
         self.sfx.play("ui_click")
         self.g = eng.new_level_game(section, num)
         self.g["last_spawn"] = time.time() - 0.35
+        mode = extras.MODES[self.mode_idx]
+        if section == "words":
+            self.g["mode"] = mode
+            if mode != "classic":
+                self.g["banner"] = (extras.MODE_HELP[mode], time.time() + 6.0, theme.CYAN)
         self.g["cannon_x"] = self.w / 2.0
         self.state = "play"
         self.last_result = ""
-        self.backdrop.set_theme(num - 1)
+        self._apply_theme()
+
+    def _apply_theme(self):
+        auto = (self.g["level_num"] - 1 + self.g["killed"] // eng.BG_EVERY) if self.g else 0
+        self.backdrop.set_theme(auto if self.theme_choice < 0 else self.theme_choice)
+
+    def _cycle(self, what):
+        if what == "mode":
+            self.mode_idx = (self.mode_idx + 1) % len(extras.MODES)
+        else:
+            self.theme_choice = (self.theme_choice + 2) % (len(theme.SKY_THEMES) + 1) - 1
+            self._apply_theme()
+        self.sfx.play("ui_click")
+
+    def start_review(self):
+        meta = review.review_meta()
+        if meta is None:
+            self.last_result = "No weak words yet. Play a level first."
+            self.state = "menu"
+            return
+        self.sfx.play("ui_click")
+        self.g = eng.new_level_game("words", 0, meta)
+        self.g["cannon_x"] = self.w / 2.0
+        self.state = "play"
+        self.last_result = ""
+        self._apply_theme()
 
     def return_to_menu(self):
         if self.g is not None:
@@ -193,9 +221,11 @@ class WortfallApp:
                 f"Words {len(self.g['level_seen'])}/{self.g['level_total']}  •  "
                 f"Score {self.g['score']}"
             )
+            played = self.g["keys_ok"] + self.g["keys_bad"] + self.g["missed"]
+            self.report = review.summary(self.g) if played else None
             self.g = None
-        self.state = "menu"
-        self.backdrop.set_theme(0)
+        self.state = "report" if self.report else "menu"
+        self._apply_theme()
         self.sfx.play("ui_click")
 
     def open_trainer(self, mode="learn", scope="sentences"):
@@ -272,6 +302,37 @@ class WortfallApp:
                 self.sfx.play("miss")
             self.speaker.speak(bare)
 
+    def _toggle_fullscreen(self):
+        self.fullscreen = not self.fullscreen
+        if self.fullscreen:
+            self.screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
+        else:
+            self.screen = pygame.display.set_mode((DEFAULT_W, DEFAULT_H), pygame.RESIZABLE)
+        self.w, self.h = self.screen.get_size()
+        self.backdrop.resize(self.w, self.h)
+        self.sfx.play("ui_click")
+
+    def start_category_batch(self, cat=None):
+        import word_store as _ws
+        if cat is None:
+            cat = self._filter_cats[self._filter_idx]
+        meta = lvlmod.build_category_level(cat, n=60)
+        if meta is None:
+            self.last_result = f"No words found for {cat}"
+            return
+        self.sfx.play("ui_click")
+        self.g = eng.new_level_game("words", 0, meta)
+        self.g["last_spawn"] = time.time() - 0.35
+        mode = extras.MODES[self.mode_idx]
+        self.g["mode"] = mode
+        if mode != "classic":
+            self.g["banner"] = (extras.MODE_HELP[mode], time.time() + 6.0, theme.CYAN)
+        self.g["cannon_x"] = self.w / 2.0
+        self.state = "play"
+        label = _ws.CEFR_LABELS.get(cat, cat.replace("_", " ").title())
+        self.last_result = f"Fresh batch: {label}"
+        self._apply_theme()
+
     # ------------------------------------------------------------ main loop
     def run(self):
         running = True
@@ -283,21 +344,26 @@ class WortfallApp:
             for event in pygame.event.get():
                 if event.type == pygame.QUIT:
                     running = False
+                elif event.type == pygame.KEYDOWN and event.key == pygame.K_F11:
+                    self._toggle_fullscreen()
                 elif event.type == pygame.VIDEORESIZE:
-                    self.w = max(MIN_W, event.w)
-                    self.h = max(MIN_H, event.h)
-                    self.screen = pygame.display.set_mode((self.w, self.h), pygame.RESIZABLE)
-                    self.backdrop.resize(self.w, self.h)
+                    if not self.fullscreen:
+                        self.w = max(MIN_W, event.w)
+                        self.h = max(MIN_H, event.h)
+                        self.screen = pygame.display.set_mode((self.w, self.h), pygame.RESIZABLE)
+                        self.backdrop.resize(self.w, self.h)
                 elif self.state == "menu":
                     running = self._handle_menu_event(event)
                 elif self.state == "play":
                     self._handle_play_event(event)
                 elif self.state == "trainer":
                     self._handle_trainer_event(event)
+                elif self.state == "report":
+                    self._handle_report_event(event)
 
             if self.state == "play" and self.g is not None and not self.g["help"] and not self.g.get("paused", False):
                 eng.update(self.g, dt, now, self.w, self.top_y, self.deck_y, use_script=self.use_urdu_script)
-                self.backdrop.set_theme(self.g["level_num"] - 1 + self.g["killed"] // eng.BG_EVERY)
+                self._apply_theme()
 
             self.draw_frame(now)
             pygame.display.flip()
@@ -306,9 +372,42 @@ class WortfallApp:
         self.speaker.stop()
         pygame.quit()
 
+    def _handle_report_event(self, event):
+        if event.type != pygame.KEYDOWN:
+            return
+        if event.key == pygame.K_r and review.WEAK:
+            self.report = None
+            self.start_review()
+        elif event.key in (pygame.K_RETURN, pygame.K_KP_ENTER, pygame.K_ESCAPE):
+            self.report = None
+            self.state = "menu"
+
+    def _draw_report(self):
+        r = self.report
+        box = pygame.Rect(0, 0, 720, 500)
+        box.center = (self.w // 2, self.h // 2)
+        ui.draw_panel(self.screen, box, fill=(22, 26, 44, 248), border=theme.GOLD, radius=18, border_w=2)
+
+        def line(text, y, size, color, bold=False):
+            s = ui.get_font(size, bold=bold).render(text, True, color)
+            self.screen.blit(s, s.get_rect(center=(box.centerx, box.y + y)))
+
+        line("SESSION REPORT", 40, 28, theme.GOLD, True)
+        line(f"Accuracy {r['accuracy']}%    Speed {r['wpm']} WPM    Score {r['score']}", 92, 20, theme.TEXT, True)
+        line(f"Typed {r['killed']}    Missed {r['missed']}    Best combo {r['combo']}", 126, 16, theme.TEXT_DIM)
+        line("Practise these" if r["words"] else "No weak words this round. Sehr gut!", 172, 16, theme.CYAN, True)
+        for i, (art, de, en, _, roman) in enumerate(r["words"]):
+            gloss = f"{en}  /  {roman}" if roman else en
+            line(f"{art} {de}  =  {gloss}".strip(), 208 + i * 34, 18, theme.TEXT)
+        keys = "R: review weak words    Enter: menu" if review.WEAK else "Enter: menu"
+        line(keys, 466, 15, theme.GREEN, True)
+
     def draw_frame(self, now):
         mouse = pygame.mouse.get_pos()
-        if self.state == "menu":
+        if self.state == "report":
+            self.backdrop.draw(self.screen, weather=False, deck_y=None)
+            self._draw_report()
+        elif self.state == "menu":
             self.backdrop.draw(self.screen, weather=False, deck_y=None)
             self._draw_menu(mouse, now)
         elif self.state == "play":
@@ -375,6 +474,22 @@ class WortfallApp:
                 self.sfx.play("ui_move")
             elif k in (pygame.K_RETURN, pygame.K_KP_ENTER, pygame.K_SPACE):
                 self.start_level(sec, nums[self.selected_level])
+            elif k == pygame.K_g:
+                self._cycle("mode")
+            elif k == pygame.K_t:
+                self._cycle("theme")
+            elif k == pygame.K_r:
+                self.start_review()
+            elif k == pygame.K_c:
+                import word_store as _ws
+                self._filter_idx = (self._filter_idx + 1) % len(self._filter_cats)
+                cat = self._filter_cats[self._filter_idx]
+                label = _ws.CEFR_LABELS.get(cat, cat.replace("_", " ").title())
+                cnt = len(_ws.words_for_category(cat))
+                self.last_result = f"Filter: {label} ({cnt:,} words)  •  Press N to play fresh batch"
+                self.sfx.play("ui_move")
+            elif k == pygame.K_n:
+                self.start_category_batch()
             elif k == pygame.K_m:
                 self.open_trainer("learn", "sentences")
             elif k == pygame.K_u:
@@ -427,6 +542,20 @@ class WortfallApp:
         elif tag == "toggle_sfx":
             self.sfx.toggle()
             self.sfx.play("ui_click")
+        elif tag in ("mode", "theme"):
+            self._cycle(tag)
+        elif tag == "filter_cat":
+            import word_store as _ws
+            self._filter_idx = (self._filter_idx + 1) % len(self._filter_cats)
+            cat = self._filter_cats[self._filter_idx]
+            label = _ws.CEFR_LABELS.get(cat, cat.replace("_", " ").title())
+            cnt = len(_ws.words_for_category(cat))
+            self.last_result = f"Filter: {label} ({cnt:,} words)  •  Press N to play fresh batch"
+            self.sfx.play("ui_move")
+        elif tag == "play_batch":
+            self.start_category_batch()
+        elif tag == "review":
+            self.start_review()
         elif tag == "trainer":
             self.open_trainer("learn", "sentences")
         elif tag == "prev_page":
@@ -447,9 +576,12 @@ class WortfallApp:
         self.level_cards = []
 
         # Header brand
+        import word_store as _ws
         title_s = ui.get_font(36, bold=True).render("WORTFALL", True, theme.GOLD)
         self.screen.blit(title_s, (pad_x, 20))
-        sub_s = ui.get_font(14, bold=False).render("German  •  English  •  Urdu", True, theme.TEXT_DIM)
+        sub_s = ui.get_font(14, bold=False).render(
+            f"German  •  English  •  Urdu  •  {_ws.total_count():,} words", True, theme.TEXT_DIM
+        )
         self.screen.blit(sub_s, (pad_x + 2, 62))
         # Glowing underline accent
         pygame.draw.rect(self.screen, theme.CYAN, (pad_x, 86, 86, 3), border_radius=2)
@@ -462,6 +594,7 @@ class WortfallApp:
             ("Voice" if self.speaker.enabled else "Muted", "sound_on" if self.speaker.enabled else "sound_off", "toggle_voice", 92, self.speaker.enabled, theme.CYAN),
             ("اردو Script" if self.use_urdu_script else "Roman Urdu", None, "toggle_script", 122, self.use_urdu_script, theme.GOLD),
             ("Merkhilfe", "book", "trainer", 124, False, theme.PURPLE),
+            (f"Review {len(review.WEAK)}", None, "review", 106, bool(review.WEAK), theme.ORANGE),
         ]
         for label, icon, tag, bw, active, acol in top_defs:
             rx -= bw
@@ -506,6 +639,43 @@ class WortfallApp:
             )
             btn.draw(self.screen, mouse)
             self.menu_buttons.append(btn)
+
+        tname = "Auto" if self.theme_choice < 0 else theme.SKY_THEMES[self.theme_choice]["name"]
+        for bx, label, tag in ((pad_x, f"Mode: {extras.MODES[self.mode_idx].title()} (G)", "mode"),
+                               (self.w - pad_x - 176, f"Theme: {tname} (T)", "theme")):
+            btn = ui.Button((bx, tab_y, 176, 36), label=label, tag=tag, font_size=13, radius=18,
+                            active=True, active_bg=(36, 60, 78), active_border=theme.CYAN)
+            btn.draw(self.screen, mouse)
+            self.menu_buttons.append(btn)
+
+        # 109k word-pool filter pills (right below Mode / above level grid)
+        cat = self._filter_cats[self._filter_idx]
+        clabel = _ws.CEFR_LABELS.get(cat, cat.replace("_", " ").title())
+        ccount = len(_ws.words_for_category(cat))
+        pool_btn = ui.Button(
+            (pad_x + 186, tab_y, 194, 36),
+            label=f"Pool: {clabel} ({ccount:,}) [C]",
+            tag="filter_cat",
+            font_size=12,
+            radius=18,
+            active=True,
+            active_bg=(46, 38, 72),
+            active_border=theme.PURPLE,
+        )
+        pool_btn.draw(self.screen, mouse)
+        self.menu_buttons.append(pool_btn)
+        batch_btn = ui.Button(
+            (self.w - pad_x - 176 - 140, tab_y, 130, 36),
+            label="Fresh Batch (N)",
+            tag="play_batch",
+            font_size=12,
+            radius=18,
+            active=True,
+            active_bg=(34, 66, 52),
+            active_border=theme.GREEN,
+        )
+        batch_btn.draw(self.screen, mouse)
+        self.menu_buttons.append(batch_btn)
 
         # Level card grid
         sec, nums = secs[self.section_idx]
@@ -642,7 +812,7 @@ class WortfallApp:
             ui.draw_panel(self.screen, t_rect, fill=(24, 34, 54, 230), border=theme.CYAN, radius=14, shadow=False)
             self.screen.blit(toast, toast.get_rect(center=t_rect.center))
         else:
-            hint = ui.get_font(12).render("Arrows navigate  •  Enter play  •  Tab section  •  M Merkhilfe  •  U Urdu script  •  Esc quit", True, theme.TEXT_MUTED)
+            hint = ui.get_font(12).render("Arrows navigate  •  Enter play  •  Tab section  •  R Review  •  M Merkhilfe  •  U Urdu script  •  Esc quit", True, theme.TEXT_MUTED)
             self.screen.blit(hint, hint.get_rect(midbottom=(self.w // 2, dock_rect.top - 8)))
 
     # ------------------------------------------------------------ PLAY events
@@ -686,6 +856,10 @@ class WortfallApp:
                 self.speaker.toggle()
             elif k == pygame.K_F3:
                 self.sfx.toggle()
+            elif k == pygame.K_SPACE:
+                for wd in g["words"]:
+                    if wd.listen:
+                        self.speaker.speak(f"{wd.art} {wd.de}".strip())
             elif event.unicode == "?":
                 if eng.reveal_current(g):
                     g["help"] = True
@@ -758,10 +932,12 @@ class WortfallApp:
             ang = g["aim_angle"]
             bx = cx + math.cos(ang) * 34
             by = cy + math.sin(ang) * 34
-            sight = pygame.Surface((self.w, self.h), pygame.SRCALPHA)
+            end = (tgt.x, tgt.y + tgt.h / 2 - 4)
+            ox, oy = int(min(bx, end[0])) - 2, int(min(by, end[1])) - 2
+            sight = pygame.Surface((int(abs(end[0] - bx)) + 5, int(abs(end[1] - by)) + 5), pygame.SRCALPHA)
             beam_col = theme.PINK if tgt.boss else theme.GOLD
-            pygame.draw.line(sight, (beam_col[0], beam_col[1], beam_col[2], 32), (bx, by), (tgt.x, tgt.y + tgt.h / 2 - 4), 2)
-            self.screen.blit(sight, (0, 0))
+            pygame.draw.line(sight, (beam_col[0], beam_col[1], beam_col[2], 32), (bx - ox, by - oy), (end[0] - ox, end[1] - oy), 2)
+            self.screen.blit(sight, (ox, oy))
 
         # Falling words (keep dying target visible while energy bolt flies toward it)
         for wd in g["words"]:
@@ -873,13 +1049,17 @@ class WortfallApp:
 
         ui.draw_panel(self.screen, rect, fill=fill, border=border, radius=15, border_w=2 if (is_target or wd.boss) else 1, shadow=True, glow=glow)
 
+        if wd.enemy or wd.boss:
+            kind = "boss" if wd.boss else {"racer": "dart", "drifter": "ghost", "tank": "tank"}[wd.enemy]
+            extras.draw_enemy(self.screen, kind, rect.centerx, rect.y - 24, now)
         if wd.enemy:
             label, col = enemies.TYPES[wd.enemy][:2]
             if wd.enemy == "tank" and not wd.shield:
                 label = "TANK  x3 · shield broken"
             pygame.draw.rect(self.screen, col, rect.inflate(6, 6), width=3 if wd.shield else 1, border_radius=18)
             tag = ui.get_font(13, bold=True).render(label, True, col)
-            self.screen.blit(tag, tag.get_rect(midbottom=(rect.centerx, rect.y - 5)))
+            self.screen.blit(tag, tag.get_rect(midbottom=(rect.centerx, rect.y - 40)))
+        hidden = wd.listen and not wd.revealed
 
         # Row 1: seq badge + article badge + German text
         de_font = ui.get_font(de_size, bold=True)
@@ -910,11 +1090,11 @@ class WortfallApp:
 
         # Article pill
         if wd.art:
-            acol = theme.ARTICLE_COLORS.get(wd.art.lower(), theme.CYAN)
+            acol = theme.CYAN if (hidden or wd.typed < wd.lead) else theme.ARTICLE_COLORS.get(wd.art.lower(), theme.CYAN)
             arect = pygame.Rect(x, row1_y - 11, art_w, 22)
             pygame.draw.rect(self.screen, (acol[0] // 5 + 16, acol[1] // 5 + 18, acol[2] // 5 + 24), arect, border_radius=6)
             pygame.draw.rect(self.screen, acol, arect, width=1, border_radius=6)
-            arts = art_font.render(wd.art, True, acol)
+            arts = art_font.render("?" if (hidden or wd.typed < wd.lead) else wd.art, True, acol)
             self.screen.blit(arts, arts.get_rect(center=arect.center))
             x += art_w + 8
 
@@ -932,8 +1112,8 @@ class WortfallApp:
 
         # Row 2: English + pulsing Urdu badge
         meta_font = ui.get_font(15)
-        en_s = meta_font.render(wd.en, True, theme.TEXT_DIM)
-        ur = wd.urdu_text(self.use_urdu_script)
+        en_s = meta_font.render("Listen... (SPACE)" if hidden else wd.en, True, theme.TEXT_DIM)
+        ur = "" if hidden else wd.urdu_text(self.use_urdu_script)
         pulse = 0.5 + 0.5 * math.sin(now * 3.4)
         ur_surf = None
         if ur:

@@ -17,8 +17,10 @@ import time
 import audio
 import config
 import enemies
+import extras
 import levels as lvlmod
 import mnemonics
+import review
 import sfx
 import theme
 import ui_widgets as ui
@@ -78,6 +80,7 @@ DONE = load_done()
 
 
 def save_progress():
+    review.save()
     try:
         config.APP_DIR.mkdir(parents=True, exist_ok=True)
         tmp = _progress_path().with_name("progress.json.tmp")
@@ -117,6 +120,9 @@ class FallingWord:
         self.seq = 0
         self.spawn_t = time.time()
         self.err_flash = 0.0
+        self.slipped = False
+        self.lead = 0
+        self.listen = False
         self.accent = theme.CYAN
         self.is_sentence = len(self.de) > 18 or " " in self.de
 
@@ -126,7 +132,7 @@ class FallingWord:
         return self.ur_roman or self.ur_script
 
     def typed_chars(self):
-        used, n = 0, 0
+        used, n = self.lead, 0
         for ch in self.de:
             step = len(keyof(ch))
             if used + step > self.typed:
@@ -170,8 +176,8 @@ def measure_word_card(wd, use_script=False, max_card_w=640):
     return de_size
 
 
-def new_level_game(section, num):
-    meta = lvlmod.SECTIONS[section][num]
+def new_level_game(section, num, meta=None):
+    meta = meta or lvlmod.SECTIONS[section][num]
     return {
         "section": section,
         "category": "sentences" if section == "sentences" else f"level{num}",
@@ -181,7 +187,12 @@ def new_level_game(section, num):
         "pool": list(meta["items"]),
         "pool_index": 0,
         "level_seen": set(),
-        "level_total": len(meta["items"]),
+        "level_total": len({keyof(e[1]) for e in meta["items"]}),
+        "mode": "classic",
+        "keys_ok": 0,
+        "keys_bad": 0,
+        "active_t": 0.0,
+        "session_weak": set(),
         "words": [],
         "bullets": [],
         "particles": [],
@@ -311,7 +322,7 @@ def place_word(g, wd, win_w, top_y, use_script):
             chosen_x = cand
             break
     wd.x = float(chosen_x)
-    wd.y = float(top_y + wd.h / 2 + 12)
+    wd.y = float(top_y + wd.h / 2 + 44)
     wd.accent = random.choice([theme.CYAN, theme.PURPLE, theme.ORANGE, theme.GOLD, theme.PINK])
     g["words"].append(wd)
     return True
@@ -344,6 +355,14 @@ def spawn(g, win_w, top_y, use_script):
     wd = FallingWord(entry, recall=False)
     if not sent:
         enemies.assign(wd, g["killed"])
+        if g["mode"] == "articles" and wd.art:
+            wd.lead = len(keyof(wd.art))
+            wd.key = keyof(wd.art) + wd.key
+        elif g["mode"] == "reverse":
+            wd.recall = True
+        elif g["mode"] == "listening":
+            wd.recall = wd.listen = True
+            audio.get_speaker().speak(f"{wd.art} {wd.de}".strip())
     place_word(g, wd, win_w, top_y, use_script)
     g["spawned"] += 1
 
@@ -383,6 +402,7 @@ def handle_char(g, ch, deck_y):
         g["target"] = tgt
     if tgt.key[tgt.typed:].startswith(c):
         tgt.typed += len(c)
+        g["keys_ok"] += 1
         g["combo"] += 1
         g["best_combo"] = max(g["best_combo"], g["combo"])
         if tgt.typed >= len(tgt.key) and tgt.shield:
@@ -415,6 +435,10 @@ def handle_char(g, ch, deck_y):
     else:
         g["combo"] = 0
         tgt.err_flash = 0.25
+        g["keys_bad"] += 1
+        if not tgt.slipped:
+            tgt.slipped = True
+            review.bump(g, tgt, 1)
         g["shake"] = max(g["shake"], 3.5)
         sfx.get_sfx().play("type_err")
         return False
@@ -426,6 +450,7 @@ def reveal_current(g):
         return False
     if tw.recall and not tw.revealed:
         tw.revealed = True
+        review.bump(g, tw, 2)
         MASTERY[tw.key] = 0
     return True
 
@@ -443,6 +468,7 @@ def update(g, dt, now, win_w, top_y, deck_y, use_script=False):
     # Keep word cards sized properly if window resized or script toggled
     play_h = max(240, deck_y - top_y)
     sent = g["section"] == "sentences"
+    g["active_t"] += dt
 
     # Auto-spawn
     interval = g["spawn_interval"]
@@ -473,6 +499,7 @@ def update(g, dt, now, win_w, top_y, deck_y, use_script=False):
         if wd.y + wd.h / 2 >= deck_y - 6:
             g["words"].remove(wd)
             g["missed"] += 1
+            review.bump(g, wd, 2)
             g["combo"] = 0
             if g["target"] is wd:
                 g["target"] = None
@@ -528,6 +555,8 @@ def update(g, dt, now, win_w, top_y, deck_y, use_script=False):
                 g["batch"].append(wd.as_entry())
                 g.setdefault("typed_words_in_cycle", set()).add(keyof(wd.de))
             recalled = wd.recall and not wd.revealed
+            if recalled and not wd.slipped:
+                review.bump(g, wd, -2)
             pts = len(wd.de) * 10 * (2 if recalled else 1) + g["combo"]
             pts *= enemies.score_mult(wd)
             g["score"] += pts

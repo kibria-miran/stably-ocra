@@ -86,3 +86,15 @@ wraps its level boxes and pages left/right when there are too many for one
 | `tools/audit_content.py` | reports word/sentence counts and level coverage |
 | `audio.py` / `config.py` | native sound playback and settings |
 | `wortfall.desktop` | desktop launcher |
+
+## Review
+
+Mistyped, missed or revealed words are saved in `~/.wortfall/weak.json`. Press `R` in the menu to practise them; a clean recall lowers their score. Leaving a level shows a session report.
+
+## v2 additions
+
+Menu: `G` cycles learning mode (Classic, Articles, Reverse, Listening), `T` cycles sky theme. Five new levels sit at the end of the Words list (press Left on level 1 to wrap). Enemy types: drone, dart (fast, x2), tank (armoured, type twice, x3), ghost (zigzag, x2).
+
+## Merged build
+
+Combines v2 (review `R`, session report, modes `G`, themes `T`, 5 word levels, enemy sprites) with the updated build (4 sentence modules, unlocking racer/drifter/tank enemies with shields).
